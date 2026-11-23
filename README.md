@@ -1,42 +1,28 @@
-# WNBA Box Scores (2018–2026)
+# WNBA Box Scores (2016–2026)
 
-Python scripts that pull every completed **WNBA regular-season** game from ESPN's public API and save the box scores as CSV files. There is one script per season, in the `Code/` folder, covering the **2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025 and 2026** seasons.
+Python scripts that pull every completed **WNBA regular-season** game from ESPN's public API and save the box scores as CSV files. There is one script per season, covering **2016 through 2026**.
 
 ## Repository layout
 
 ```
 Code/
-    wnba_boxscores_2018.py
-    wnba_boxscores_2019.py
-    wnba_boxscores_2020.py
-    wnba_boxscores_2021.py
-    wnba_boxscores_2022.py
-    wnba_boxscores_2023.py
-    wnba_boxscores_2024.py
-    wnba_boxscores_2025.py
+    wnba_boxscores_2016.py
+    wnba_boxscores_2017.py
+    ...
     wnba_boxscores_2026.py
-wnba_2018_csv/
+wnba_2016_csv/
     games.csv
     player_stats.csv
     team_stats.csv
-wnba_2019_csv/
+wnba_2017_csv/
     ...
-wnba_2020_csv/
-    ...
-wnba_2021_csv/
-    ...
-wnba_2022_csv/
-    ...
-wnba_2023_csv/
-    ...
-wnba_2024_csv/
-    ...
-wnba_2025_csv/
-    ...
+...
 wnba_2026_csv/
     ...
 README.md
 ```
+
+Each `Code/wnba_boxscores_<year>.py` writes its output to `wnba_<year>_csv/`.
 
 ## What it produces
 
@@ -62,18 +48,18 @@ pip install requests pandas
 
 ## Usage
 
-Run the script for the season you want:
+Run the script for a single season:
 
 ```bash
-python Code/wnba_boxscores_2018.py --season 2018 --out-dir wnba_2018_csv
-python Code/wnba_boxscores_2019.py --season 2019 --out-dir wnba_2019_csv
-python Code/wnba_boxscores_2020.py --season 2020 --out-dir wnba_2020_csv
-python Code/wnba_boxscores_2021.py --season 2021 --out-dir wnba_2021_csv
-python Code/wnba_boxscores_2022.py --season 2022 --out-dir wnba_2022_csv
-python Code/wnba_boxscores_2023.py --season 2023 --out-dir wnba_2023_csv
-python Code/wnba_boxscores_2024.py --season 2024 --out-dir wnba_2024_csv
 python Code/wnba_boxscores_2025.py --season 2025 --out-dir wnba_2025_csv
-python Code/wnba_boxscores_2026.py --season 2026 --out-dir wnba_2026_csv
+```
+
+Run every season in one go:
+
+```bash
+for y in $(seq 2016 2026); do
+  python Code/wnba_boxscores_$y.py --season $y --out-dir wnba_${y}_csv
+done
 ```
 
 Options:
@@ -89,6 +75,11 @@ Options:
 1. **Schedule:** requests ESPN's scoreboard endpoint one day at a time (Apr 15 – Oct 31 of the chosen season) and keeps only completed regular-season games. Preseason and playoff games are excluded.
 2. **Box scores:** requests ESPN's summary endpoint for each game and parses game, player and team stats.
 3. **Output:** writes the three CSV files. Games that fail to download are skipped and their IDs are printed at the end.
+
+## Notes
+
+- The 2020 season was shortened and played in a single location because of the pandemic, so it has far fewer games than other seasons.
+- ESPN's box score detail for older seasons can be less complete, so some stat columns may be empty for early years.
 
 ## Data source
 

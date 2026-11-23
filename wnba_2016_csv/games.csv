@@ -1,0 +1,205 @@
+﻿GameID,Date,Name,Away,AwayScore,Home,HomeScore,Venue,Attendance,Overtime
+400864357,2016-05-14,Dallas Wings at Indiana Fever,Dallas Wings,90,Indiana Fever,79,Gainbridge Fieldhouse,8569,False
+400864359,2016-05-14,New York Liberty at Washington Mystics,New York Liberty,87,Washington Mystics,76,Capital One Arena,11579,False
+400864361,2016-05-14,Phoenix Mercury at Minnesota Lynx,Phoenix Mercury,76,Minnesota Lynx,95,Target Center,9221,False
+400864370,2016-05-15,Connecticut Sun at Chicago Sky,Connecticut Sun,70,Chicago Sky,93,Allstate Arena,6719,False
+400864373,2016-05-15,Atlanta Dream at San Antonio Stars,Atlanta Dream,73,San Antonio Stars,63,Frost Bank Center,7572,True
+400864378,2016-05-15,Seattle Storm at Los Angeles Sparks,Seattle Storm,66,Los Angeles Sparks,96,crypto.com Arena,10591,False
+400864381,2016-05-15,Dallas Wings at New York Liberty,Dallas Wings,71,New York Liberty,79,Madison Square Garden,10120,False
+400864384,2016-05-18,Minnesota Lynx at Chicago Sky,Minnesota Lynx,97,Chicago Sky,80,Allstate Arena,5034,False
+400864387,2016-05-18,Dallas Wings at Washington Mystics,Dallas Wings,87,Washington Mystics,77,Capital One Arena,5618,False
+400864389,2016-05-18,Phoenix Mercury at Indiana Fever,Phoenix Mercury,93,Indiana Fever,97,Gainbridge Fieldhouse,6749,False
+400864393,2016-05-19,Connecticut Sun at San Antonio Stars,Connecticut Sun,72,San Antonio Stars,68,Frost Bank Center,6267,False
+400864397,2016-05-20,Los Angeles Sparks at Washington Mystics,Los Angeles Sparks,97,Washington Mystics,67,Capital One Arena,7807,False
+400864400,2016-05-20,Atlanta Dream at Indiana Fever,Atlanta Dream,85,Indiana Fever,94,Gainbridge Fieldhouse,7608,False
+400864403,2016-05-21,Seattle Storm at Phoenix Mercury,Seattle Storm,81,Phoenix Mercury,80,Mortgage Matchup Center,13048,False
+400864405,2016-05-21,Los Angeles Sparks at New York Liberty,Los Angeles Sparks,79,New York Liberty,72,Madison Square Garden,9417,True
+400864429,2016-05-21,Washington Mystics at Connecticut Sun,Washington Mystics,84,Connecticut Sun,76,Mohegan Sun Arena,6022,True
+400864432,2016-05-22,San Antonio Stars at Dallas Wings,San Antonio Stars,77,Dallas Wings,82,College Park Center,7275,False
+400864437,2016-05-22,Chicago Sky at Atlanta Dream,Chicago Sky,81,Atlanta Dream,87,State Farm Arena,6152,False
+400864439,2016-05-22,Minnesota Lynx at Seattle Storm,Minnesota Lynx,78,Seattle Storm,71,KeyArena,9686,False
+400864442,2016-05-24,Atlanta Dream at New York Liberty,Atlanta Dream,85,New York Liberty,79,Madison Square Garden,14503,True
+400864444,2016-05-24,Los Angeles Sparks at Chicago Sky,Los Angeles Sparks,93,Chicago Sky,80,Allstate Arena,5554,False
+400864447,2016-05-26,Minnesota Lynx at Phoenix Mercury,Minnesota Lynx,85,Phoenix Mercury,78,Mortgage Matchup Center,9368,False
+400864450,2016-05-26,Los Angeles Sparks at Connecticut Sun,Los Angeles Sparks,77,Connecticut Sun,72,Mohegan Sun Arena,4766,False
+400864452,2016-05-27,Washington Mystics at Seattle Storm,Washington Mystics,84,Seattle Storm,82,KeyArena,5239,True
+400864455,2016-05-28,Indiana Fever at Minnesota Lynx,Indiana Fever,71,Minnesota Lynx,74,Target Center,7503,False
+400864458,2016-05-28,Chicago Sky at San Antonio Stars,Chicago Sky,78,San Antonio Stars,79,Frost Bank Center,5210,False
+400864459,2016-05-28,Atlanta Dream at Dallas Wings,Atlanta Dream,102,Dallas Wings,93,College Park Center,4712,False
+400864463,2016-05-29,Connecticut Sun at Seattle Storm,Connecticut Sun,81,Seattle Storm,93,KeyArena,4456,False
+400864465,2016-05-29,Indiana Fever at Atlanta Dream,Indiana Fever,76,Atlanta Dream,85,State Farm Arena,5233,False
+400864466,2016-05-29,Chicago Sky at Dallas Wings,Chicago Sky,92,Dallas Wings,87,College Park Center,5297,False
+400864469,2016-05-29,Washington Mystics at Phoenix Mercury,Washington Mystics,77,Phoenix Mercury,93,Mortgage Matchup Center,9228,False
+400864362,2016-06-01,Chicago Sky at Washington Mystics,Chicago Sky,86,Washington Mystics,78,Capital One Arena,5649,False
+400864374,2016-06-01,Seattle Storm at Indiana Fever,Seattle Storm,75,Indiana Fever,85,Gainbridge Fieldhouse,6721,False
+400864472,2016-06-01,Minnesota Lynx at New York Liberty,Minnesota Lynx,79,New York Liberty,69,Madison Square Garden,7356,False
+400864474,2016-06-01,Connecticut Sun at Phoenix Mercury,Connecticut Sun,90,Phoenix Mercury,99,Mortgage Matchup Center,8412,False
+400864382,2016-06-03,San Antonio Stars at Los Angeles Sparks,San Antonio Stars,61,Los Angeles Sparks,68,crypto.com Arena,8341,False
+400864388,2016-06-03,Atlanta Dream at Connecticut Sun,Atlanta Dream,83,Connecticut Sun,77,Mohegan Sun Arena,4541,False
+400864390,2016-06-03,Indiana Fever at New York Liberty,Indiana Fever,59,New York Liberty,91,Madison Square Garden,8566,False
+400864396,2016-06-04,Washington Mystics at Chicago Sky,Washington Mystics,72,Chicago Sky,98,Allstate Arena,5489,False
+400864401,2016-06-04,Phoenix Mercury at Seattle Storm,Phoenix Mercury,81,Seattle Storm,95,KeyArena,6510,False
+400864406,2016-06-05,Dallas Wings at Minnesota Lynx,Dallas Wings,63,Minnesota Lynx,80,Target Center,7634,False
+400864430,2016-06-05,Los Angeles Sparks at San Antonio Stars,Los Angeles Sparks,74,San Antonio Stars,61,Frost Bank Center,5403,False
+400864441,2016-06-05,Indiana Fever at Connecticut Sun,Indiana Fever,88,Connecticut Sun,77,Mohegan Sun Arena,5346,False
+400864445,2016-06-05,Washington Mystics at Atlanta Dream,Washington Mystics,86,Atlanta Dream,79,State Farm Arena,3611,False
+400864448,2016-06-05,New York Liberty at Seattle Storm,New York Liberty,86,Seattle Storm,78,KeyArena,6240,False
+400864453,2016-06-08,Phoenix Mercury at Minnesota Lynx,Phoenix Mercury,81,Minnesota Lynx,89,Target Center,7207,False
+400864461,2016-06-08,New York Liberty at Los Angeles Sparks,New York Liberty,77,Los Angeles Sparks,100,crypto.com Arena,7103,False
+400864464,2016-06-09,Washington Mystics at Dallas Wings,Washington Mystics,87,Dallas Wings,79,College Park Center,4177,False
+400864467,2016-06-10,San Antonio Stars at Phoenix Mercury,San Antonio Stars,75,Phoenix Mercury,90,Mortgage Matchup Center,9048,False
+400864471,2016-06-10,Seattle Storm at Connecticut Sun,Seattle Storm,76,Connecticut Sun,77,Mohegan Sun Arena,8075,False
+400864475,2016-06-10,Chicago Sky at Indiana Fever,Chicago Sky,73,Indiana Fever,64,Gainbridge Fieldhouse,7533,False
+400864477,2016-06-10,Minnesota Lynx at Atlanta Dream,Minnesota Lynx,110,Atlanta Dream,78,State Farm Arena,5368,False
+400864479,2016-06-11,Minnesota Lynx at Washington Mystics,Minnesota Lynx,83,Washington Mystics,76,Capital One Arena,7751,False
+400864482,2016-06-12,New York Liberty at San Antonio Stars,New York Liberty,90,San Antonio Stars,75,Frost Bank Center,5219,False
+400864484,2016-06-12,Los Angeles Sparks at Dallas Wings,Los Angeles Sparks,97,Dallas Wings,73,College Park Center,5061,False
+400864487,2016-06-12,Connecticut Sun at Atlanta Dream,Connecticut Sun,87,Atlanta Dream,93,State Farm Arena,4486,False
+400864489,2016-06-12,Chicago Sky at Phoenix Mercury,Chicago Sky,80,Phoenix Mercury,86,Mortgage Matchup Center,9055,False
+400864494,2016-06-12,Seattle Storm at Indiana Fever,Seattle Storm,90,Indiana Fever,88,Gainbridge Fieldhouse,6724,False
+400864496,2016-06-14,Washington Mystics at Connecticut Sun,Washington Mystics,109,Connecticut Sun,106,Mohegan Sun Arena,4442,True
+400864497,2016-06-14,Dallas Wings at New York Liberty,Dallas Wings,88,New York Liberty,91,Madison Square Garden,7939,False
+400864498,2016-06-15,Indiana Fever at Minnesota Lynx,Indiana Fever,63,Minnesota Lynx,87,Target Center,7623,False
+400864499,2016-06-15,Seattle Storm at San Antonio Stars,Seattle Storm,70,San Antonio Stars,77,Frost Bank Center,3319,False
+400864500,2016-06-15,Chicago Sky at Los Angeles Sparks,Chicago Sky,85,Los Angeles Sparks,98,crypto.com Arena,7348,False
+400864501,2016-06-16,New York Liberty at Connecticut Sun,New York Liberty,80,Connecticut Sun,72,Mohegan Sun Arena,4786,False
+400864502,2016-06-17,Seattle Storm at Dallas Wings,Seattle Storm,79,Dallas Wings,88,College Park Center,4622,False
+400864503,2016-06-17,Chicago Sky at Atlanta Dream,Chicago Sky,97,Atlanta Dream,101,State Farm Arena,4560,True
+400864504,2016-06-18,Indiana Fever at San Antonio Stars,Indiana Fever,84,San Antonio Stars,75,Frost Bank Center,6107,False
+400864505,2016-06-18,Phoenix Mercury at Los Angeles Sparks,Phoenix Mercury,71,Los Angeles Sparks,77,crypto.com Arena,8964,False
+400864506,2016-06-18,Atlanta Dream at Washington Mystics,Atlanta Dream,65,Washington Mystics,95,Capital One Arena,6977,False
+400864507,2016-06-19,Dallas Wings at Phoenix Mercury,Dallas Wings,117,Phoenix Mercury,111,Mortgage Matchup Center,10235,True
+400864528,2016-06-19,San Antonio Stars at Connecticut Sun,San Antonio Stars,90,Connecticut Sun,93,Mohegan Sun Arena,5596,False
+400864529,2016-06-19,New York Liberty at Indiana Fever,New York Liberty,78,Indiana Fever,75,Gainbridge Fieldhouse,7440,True
+400864530,2016-06-19,Minnesota Lynx at Seattle Storm,Minnesota Lynx,96,Seattle Storm,84,KeyArena,5749,False
+400864531,2016-06-21,Minnesota Lynx at Los Angeles Sparks,Minnesota Lynx,72,Los Angeles Sparks,69,crypto.com Arena,9112,False
+400864532,2016-06-22,San Antonio Stars at Chicago Sky,San Antonio Stars,75,Chicago Sky,81,Allstate Arena,5744,False
+400864533,2016-06-22,Phoenix Mercury at Dallas Wings,Phoenix Mercury,90,Dallas Wings,100,College Park Center,6819,False
+400864534,2016-06-22,New York Liberty at Atlanta Dream,New York Liberty,90,Atlanta Dream,79,State Farm Arena,10345,True
+400864536,2016-06-22,Indiana Fever at Washington Mystics,Indiana Fever,62,Washington Mystics,76,Capital One Arena,4430,False
+400864537,2016-06-24,San Antonio Stars at Dallas Wings,San Antonio Stars,90,Dallas Wings,97,College Park Center,4027,True
+400864538,2016-06-24,Phoenix Mercury at Washington Mystics,Phoenix Mercury,91,Washington Mystics,79,Capital One Arena,5136,False
+400864539,2016-06-24,Chicago Sky at New York Liberty,Chicago Sky,79,New York Liberty,80,Madison Square Garden,10120,False
+400864540,2016-06-25,Los Angeles Sparks at Minnesota Lynx,Los Angeles Sparks,94,Minnesota Lynx,76,Target Center,13003,False
+400864541,2016-06-25,Connecticut Sun at Seattle Storm,Connecticut Sun,81,Seattle Storm,98,KeyArena,6568,False
+400864542,2016-06-26,Atlanta Dream at San Antonio Stars,Atlanta Dream,69,San Antonio Stars,73,Frost Bank Center,9439,False
+400864543,2016-06-26,Indiana Fever at Dallas Wings,Indiana Fever,92,Dallas Wings,87,College Park Center,5206,False
+400864544,2016-06-26,Phoenix Mercury at New York Liberty,Phoenix Mercury,104,New York Liberty,97,Madison Square Garden,9591,True
+400864545,2016-06-26,Minnesota Lynx at Washington Mystics,Minnesota Lynx,63,Washington Mystics,87,Capital One Arena,6322,False
+400864546,2016-06-26,Connecticut Sun at Los Angeles Sparks,Connecticut Sun,73,Los Angeles Sparks,80,crypto.com Arena,9441,False
+400864547,2016-06-29,Atlanta Dream at Seattle Storm,Atlanta Dream,81,Seattle Storm,84,KeyArena,4648,False
+400864548,2016-06-29,Dallas Wings at Los Angeles Sparks,Dallas Wings,84,Los Angeles Sparks,89,crypto.com Arena,7823,False
+400864549,2016-06-29,San Antonio Stars at Washington Mystics,San Antonio Stars,67,Washington Mystics,84,Capital One Arena,6314,False
+400864550,2016-06-29,Indiana Fever at Chicago Sky,Indiana Fever,95,Chicago Sky,83,Allstate Arena,11892,False
+400864551,2016-06-30,New York Liberty at Minnesota Lynx,New York Liberty,95,Minnesota Lynx,92,Target Center,7721,True
+400864552,2016-06-30,Connecticut Sun at Phoenix Mercury,Connecticut Sun,75,Phoenix Mercury,86,Mortgage Matchup Center,10551,False
+400864553,2016-06-30,Atlanta Dream at Los Angeles Sparks,Atlanta Dream,75,Los Angeles Sparks,84,crypto.com Arena,10215,False
+400864355,2016-07-01,San Antonio Stars at Indiana Fever,San Antonio Stars,87,Indiana Fever,85,Gainbridge Fieldhouse,7519,True
+400864554,2016-07-01,Dallas Wings at Seattle Storm,Dallas Wings,83,Seattle Storm,78,KeyArena,5365,False
+400864356,2016-07-02,Washington Mystics at Chicago Sky,Washington Mystics,84,Chicago Sky,86,Allstate Arena,5320,True
+400864358,2016-07-02,New York Liberty at Phoenix Mercury,New York Liberty,99,Phoenix Mercury,88,Mortgage Matchup Center,11606,False
+400864360,2016-07-03,San Antonio Stars at Minnesota Lynx,San Antonio Stars,68,Minnesota Lynx,91,Target Center,7534,False
+400864363,2016-07-03,Connecticut Sun at Dallas Wings,Connecticut Sun,86,Dallas Wings,83,College Park Center,5108,False
+400864365,2016-07-03,New York Liberty at Los Angeles Sparks,New York Liberty,67,Los Angeles Sparks,77,crypto.com Arena,10003,False
+400864366,2016-07-03,Phoenix Mercury at Atlanta Dream,Phoenix Mercury,95,Atlanta Dream,87,State Farm Arena,6557,False
+400864368,2016-07-05,Seattle Storm at Atlanta Dream,Seattle Storm,64,Atlanta Dream,77,State Farm Arena,3983,False
+400864371,2016-07-06,Chicago Sky at Minnesota Lynx,Chicago Sky,82,Minnesota Lynx,87,Target Center,7433,False
+400864375,2016-07-06,Phoenix Mercury at Dallas Wings,Phoenix Mercury,74,Dallas Wings,77,College Park Center,5480,False
+400864377,2016-07-06,Seattle Storm at New York Liberty,Seattle Storm,74,New York Liberty,78,Madison Square Garden,9852,False
+400864380,2016-07-07,Washington Mystics at San Antonio Stars,Washington Mystics,70,San Antonio Stars,77,Frost Bank Center,3701,False
+400864383,2016-07-07,Indiana Fever at Los Angeles Sparks,Indiana Fever,88,Los Angeles Sparks,94,crypto.com Arena,8224,False
+400864385,2016-07-07,Minnesota Lynx at Connecticut Sun,Minnesota Lynx,89,Connecticut Sun,93,Mohegan Sun Arena,6739,True
+400864392,2016-07-08,Dallas Wings at Atlanta Dream,Dallas Wings,90,Atlanta Dream,95,State Farm Arena,6745,True
+400864395,2016-07-09,Seattle Storm at San Antonio Stars,Seattle Storm,78,San Antonio Stars,68,Frost Bank Center,8955,False
+400864398,2016-07-09,New York Liberty at Chicago Sky,New York Liberty,88,Chicago Sky,85,Allstate Arena,5633,False
+400864399,2016-07-09,Indiana Fever at Phoenix Mercury,Indiana Fever,78,Phoenix Mercury,60,Mortgage Matchup Center,10371,False
+400864402,2016-07-10,Dallas Wings at Minnesota Lynx,Dallas Wings,56,Minnesota Lynx,93,Target Center,7613,False
+400864404,2016-07-10,Atlanta Dream at Connecticut Sun,Atlanta Dream,67,Connecticut Sun,63,Mohegan Sun Arena,5857,False
+400864407,2016-07-10,San Antonio Stars at New York Liberty,San Antonio Stars,65,New York Liberty,75,Madison Square Garden,9790,False
+400864431,2016-07-10,Phoenix Mercury at Chicago Sky,Phoenix Mercury,95,Chicago Sky,100,Allstate Arena,7021,False
+400864434,2016-07-10,Washington Mystics at Los Angeles Sparks,Washington Mystics,82,Los Angeles Sparks,93,crypto.com Arena,19076,False
+400864435,2016-07-10,Indiana Fever at Seattle Storm,Indiana Fever,93,Seattle Storm,82,KeyArena,5975,False
+400864438,2016-07-12,Minnesota Lynx at San Antonio Stars,Minnesota Lynx,81,San Antonio Stars,57,Frost Bank Center,11171,False
+400864443,2016-07-13,Atlanta Dream at New York Liberty,Atlanta Dream,62,New York Liberty,86,Madison Square Garden,11317,False
+400864446,2016-07-13,Connecticut Sun at Indiana Fever,Connecticut Sun,86,Indiana Fever,64,Gainbridge Fieldhouse,12272,False
+400864449,2016-07-13,Los Angeles Sparks at Chicago Sky,Los Angeles Sparks,77,Chicago Sky,67,Allstate Arena,16444,False
+400864451,2016-07-13,Washington Mystics at Phoenix Mercury,Washington Mystics,74,Phoenix Mercury,78,Mortgage Matchup Center,10628,False
+400864454,2016-07-15,Los Angeles Sparks at Connecticut Sun,Los Angeles Sparks,98,Connecticut Sun,92,Mohegan Sun Arena,6430,True
+400864456,2016-07-15,Atlanta Dream at Indiana Fever,Atlanta Dream,72,Indiana Fever,78,Gainbridge Fieldhouse,8612,False
+400864457,2016-07-16,New York Liberty at Minnesota Lynx,New York Liberty,70,Minnesota Lynx,88,Target Center,8123,False
+400864460,2016-07-16,Dallas Wings at Chicago Sky,Dallas Wings,77,Chicago Sky,84,Allstate Arena,6012,False
+400864462,2016-07-16,Washington Mystics at Seattle Storm,Washington Mystics,51,Seattle Storm,80,KeyArena,9686,False
+400864468,2016-07-17,San Antonio Stars at Phoenix Mercury,San Antonio Stars,64,Phoenix Mercury,83,Mortgage Matchup Center,11539,False
+400864470,2016-07-17,Connecticut Sun at New York Liberty,Connecticut Sun,76,New York Liberty,83,Madison Square Garden,9464,False
+400864473,2016-07-17,Los Angeles Sparks at Atlanta Dream,Los Angeles Sparks,74,Atlanta Dream,91,State Farm Arena,7551,False
+400864476,2016-07-17,Minnesota Lynx at Dallas Wings,Minnesota Lynx,98,Dallas Wings,97,College Park Center,5752,True
+400864478,2016-07-17,Chicago Sky at Seattle Storm,Chicago Sky,91,Seattle Storm,88,KeyArena,5318,False
+400864480,2016-07-20,Los Angeles Sparks at Indiana Fever,Los Angeles Sparks,82,Indiana Fever,92,Gainbridge Fieldhouse,7269,False
+400864481,2016-07-20,Chicago Sky at Phoenix Mercury,Chicago Sky,79,Phoenix Mercury,77,Mortgage Matchup Center,9318,False
+400864483,2016-07-20,New York Liberty at Washington Mystics,New York Liberty,88,Washington Mystics,81,Capital One Arena,12778,False
+400864485,2016-07-20,Connecticut Sun at Dallas Wings,Connecticut Sun,89,Dallas Wings,78,College Park Center,4873,False
+400864486,2016-07-20,Atlanta Dream at Minnesota Lynx,Atlanta Dream,65,Minnesota Lynx,83,Target Center,16132,False
+400864488,2016-07-20,San Antonio Stars at Seattle Storm,San Antonio Stars,69,Seattle Storm,83,KeyArena,9686,False
+400864490,2016-07-21,Indiana Fever at New York Liberty,Indiana Fever,82,New York Liberty,70,Madison Square Garden,11253,False
+400864491,2016-07-22,Los Angeles Sparks at Washington Mystics,Los Angeles Sparks,95,Washington Mystics,75,Capital One Arena,5455,False
+400864492,2016-07-22,Dallas Wings at Atlanta Dream,Dallas Wings,88,Atlanta Dream,93,McCamish Pavilion,4749,False
+400864493,2016-07-23,Seattle Storm at Minnesota Lynx,Seattle Storm,72,Minnesota Lynx,79,Target Center,12124,False
+400864495,2016-07-23,Connecticut Sun at Chicago Sky,Connecticut Sun,94,Chicago Sky,89,Allstate Arena,6893,False
+400864364,2016-08-26,Minnesota Lynx at Connecticut Sun,Minnesota Lynx,80,Connecticut Sun,84,Mohegan Sun Arena,7381,False
+400864367,2016-08-27,New York Liberty at San Antonio Stars,New York Liberty,84,San Antonio Stars,77,Frost Bank Center,6831,False
+400864369,2016-08-27,Atlanta Dream at Chicago Sky,Atlanta Dream,82,Chicago Sky,90,Allstate Arena,6016,False
+400864372,2016-08-27,Dallas Wings at Phoenix Mercury,Dallas Wings,72,Phoenix Mercury,98,Mortgage Matchup Center,11396,False
+400864376,2016-08-27,Los Angeles Sparks at Seattle Storm,Los Angeles Sparks,72,Seattle Storm,79,KeyArena,9481,False
+400864379,2016-08-27,Washington Mystics at Indiana Fever,Washington Mystics,92,Indiana Fever,69,Gainbridge Fieldhouse,8081,False
+400864386,2016-08-28,Connecticut Sun at Atlanta Dream,Connecticut Sun,73,Atlanta Dream,87,State Farm Arena,7055,False
+400864391,2016-08-28,Chicago Sky at Dallas Wings,Chicago Sky,92,Dallas Wings,85,College Park Center,5651,False
+400864394,2016-08-28,Seattle Storm at Minnesota Lynx,Seattle Storm,80,Minnesota Lynx,92,Target Center,11834,False
+400864535,2016-08-28,San Antonio Stars at Washington Mystics,San Antonio Stars,85,Washington Mystics,74,Capital One Arena,5509,False
+400864428,2016-08-29,Los Angeles Sparks at Phoenix Mercury,Los Angeles Sparks,66,Phoenix Mercury,70,Mortgage Matchup Center,11905,False
+400864433,2016-08-30,San Antonio Stars at Connecticut Sun,San Antonio Stars,62,Connecticut Sun,89,Mohegan Sun Arena,5291,False
+400864436,2016-08-30,Phoenix Mercury at Indiana Fever,Phoenix Mercury,79,Indiana Fever,65,Gainbridge Fieldhouse,7250,False
+400864342,2016-09-01,New York Liberty at Indiana Fever,New York Liberty,77,Indiana Fever,98,Gainbridge Fieldhouse,6524,False
+400864440,2016-09-01,Dallas Wings at Seattle Storm,Dallas Wings,66,Seattle Storm,78,KeyArena,6771,False
+400864343,2016-09-02,Los Angeles Sparks at San Antonio Stars,Los Angeles Sparks,70,San Antonio Stars,61,Frost Bank Center,3992,False
+400864344,2016-09-02,Phoenix Mercury at Connecticut Sun,Phoenix Mercury,74,Connecticut Sun,87,Mohegan Sun Arena,6709,False
+400864345,2016-09-03,Washington Mystics at Minnesota Lynx,Washington Mystics,69,Minnesota Lynx,75,Target Center,7523,False
+400864346,2016-09-03,Seattle Storm at Chicago Sky,Seattle Storm,88,Chicago Sky,92,Allstate Arena,5997,False
+400864347,2016-09-03,Los Angeles Sparks at Dallas Wings,Los Angeles Sparks,87,Dallas Wings,79,College Park Center,5176,False
+400864408,2016-09-03,Phoenix Mercury at New York Liberty,Phoenix Mercury,70,New York Liberty,92,Madison Square Garden,10026,False
+400864409,2016-09-04,Washington Mystics at Dallas Wings,Washington Mystics,88,Dallas Wings,83,College Park Center,5162,False
+400864410,2016-09-04,San Antonio Stars at Chicago Sky,San Antonio Stars,73,Chicago Sky,97,Allstate Arena,6034,False
+400864411,2016-09-04,Seattle Storm at Atlanta Dream,Seattle Storm,91,Atlanta Dream,82,State Farm Arena,5695,False
+400864412,2016-09-04,Indiana Fever at Los Angeles Sparks,Indiana Fever,81,Los Angeles Sparks,88,crypto.com Arena,11332,False
+400864413,2016-09-04,Connecticut Sun at Minnesota Lynx,Connecticut Sun,79,Minnesota Lynx,93,Target Center,7632,False
+400864414,2016-09-06,Phoenix Mercury at Atlanta Dream,Phoenix Mercury,87,Atlanta Dream,91,State Farm Arena,3625,False
+400864415,2016-09-07,Indiana Fever at San Antonio Stars,Indiana Fever,71,San Antonio Stars,69,Frost Bank Center,5838,False
+400864416,2016-09-07,Minnesota Lynx at Los Angeles Sparks,Minnesota Lynx,77,Los Angeles Sparks,74,crypto.com Arena,7224,False
+400864417,2016-09-07,Seattle Storm at New York Liberty,Seattle Storm,102,New York Liberty,78,Madison Square Garden,8159,False
+400864418,2016-09-07,Chicago Sky at Washington Mystics,Chicago Sky,81,Washington Mystics,118,Capital One Arena,5373,False
+400864419,2016-09-09,Atlanta Dream at Los Angeles Sparks,Atlanta Dream,86,Los Angeles Sparks,81,crypto.com Arena,6152,False
+400864420,2016-09-09,Seattle Storm at Washington Mystics,Seattle Storm,81,Washington Mystics,76,Capital One Arena,5564,False
+400864421,2016-09-09,Chicago Sky at Indiana Fever,Chicago Sky,88,Indiana Fever,95,Gainbridge Fieldhouse,10533,False
+400864422,2016-09-09,Connecticut Sun at New York Liberty,Connecticut Sun,82,New York Liberty,89,Madison Square Garden,9482,False
+400864423,2016-09-10,Dallas Wings at San Antonio Stars,Dallas Wings,92,San Antonio Stars,84,Frost Bank Center,7425,False
+400864424,2016-09-11,Chicago Sky at Connecticut Sun,Chicago Sky,96,Connecticut Sun,86,Mohegan Sun Arena,6620,False
+400864425,2016-09-11,Indiana Fever at Washington Mystics,Indiana Fever,80,Washington Mystics,73,Capital One Arena,6542,False
+400864426,2016-09-11,New York Liberty at Dallas Wings,New York Liberty,81,Dallas Wings,84,College Park Center,5662,False
+400864427,2016-09-11,Minnesota Lynx at San Antonio Stars,Minnesota Lynx,81,San Antonio Stars,76,Frost Bank Center,5705,False
+400864508,2016-09-11,Atlanta Dream at Phoenix Mercury,Atlanta Dream,75,Phoenix Mercury,86,Mortgage Matchup Center,9877,False
+400864509,2016-09-11,Los Angeles Sparks at Seattle Storm,Los Angeles Sparks,60,Seattle Storm,78,KeyArena,9348,False
+400864510,2016-09-13,Indiana Fever at Connecticut Sun,Indiana Fever,87,Connecticut Sun,89,Mohegan Sun Arena,4407,False
+400864511,2016-09-13,Washington Mystics at New York Liberty,Washington Mystics,75,New York Liberty,62,Madison Square Garden,8345,False
+400864512,2016-09-13,San Antonio Stars at Atlanta Dream,San Antonio Stars,71,Atlanta Dream,67,State Farm Arena,5312,False
+400864513,2016-09-14,Minnesota Lynx at Chicago Sky,Minnesota Lynx,97,Chicago Sky,98,Allstate Arena,6050,True
+400864514,2016-09-14,Phoenix Mercury at Los Angeles Sparks,Phoenix Mercury,85,Los Angeles Sparks,90,crypto.com Arena,9371,False
+400864515,2016-09-15,Washington Mystics at Atlanta Dream,Washington Mystics,91,Atlanta Dream,94,State Farm Arena,4404,False
+400864516,2016-09-16,Seattle Storm at Phoenix Mercury,Seattle Storm,62,Phoenix Mercury,86,Mortgage Matchup Center,10380,False
+400864517,2016-09-16,Dallas Wings at Connecticut Sun,Dallas Wings,74,Connecticut Sun,107,Mohegan Sun Arena,6228,False
+400864518,2016-09-16,Minnesota Lynx at Indiana Fever,Minnesota Lynx,82,Indiana Fever,75,Gainbridge Fieldhouse,8663,False
+400864519,2016-09-17,New York Liberty at Chicago Sky,New York Liberty,68,Chicago Sky,92,Allstate Arena,7295,False
+400864520,2016-09-17,San Antonio Stars at Los Angeles Sparks,San Antonio Stars,65,Los Angeles Sparks,71,crypto.com Arena,13519,False
+400864521,2016-09-18,Atlanta Dream at Minnesota Lynx,Atlanta Dream,87,Minnesota Lynx,95,Target Center,11663,False
+400864522,2016-09-18,Connecticut Sun at Washington Mystics,Connecticut Sun,87,Washington Mystics,78,Capital One Arena,8991,False
+400864523,2016-09-18,Dallas Wings at Indiana Fever,Dallas Wings,60,Indiana Fever,83,Gainbridge Fieldhouse,17704,False
+400864524,2016-09-18,Phoenix Mercury at San Antonio Stars,Phoenix Mercury,81,San Antonio Stars,65,Frost Bank Center,6397,False
+400864525,2016-09-18,Chicago Sky at Seattle Storm,Chicago Sky,75,Seattle Storm,88,KeyArena,12186,False
