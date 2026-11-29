@@ -1,20 +1,20 @@
-# WNBA Box Scores (2016–2026)
+# WNBA Box Scores (2002–2026)
 
-Python scripts that pull every completed **WNBA regular-season** game from ESPN's public API and save the box scores as CSV files. There is one script per season, covering **2016 through 2026**.
+Python scripts that pull every completed **WNBA regular-season** game from ESPN's public API and save the box scores as CSV files. There is one script per season, covering **2002 through 2026**.
 
 ## Repository layout
 
 ```
 Code/
-    wnba_boxscores_2016.py
-    wnba_boxscores_2017.py
+    wnba_boxscores_2002.py
+    wnba_boxscores_2003.py
     ...
     wnba_boxscores_2026.py
-wnba_2016_csv/
+wnba_2002_csv/
     games.csv
     player_stats.csv
     team_stats.csv
-wnba_2017_csv/
+wnba_2003_csv/
     ...
 ...
 wnba_2026_csv/
@@ -57,7 +57,7 @@ python Code/wnba_boxscores_2025.py --season 2025 --out-dir wnba_2025_csv
 Run every season in one go:
 
 ```bash
-for y in $(seq 2016 2026); do
+for y in $(seq 2002 2026); do
   python Code/wnba_boxscores_$y.py --season $y --out-dir wnba_${y}_csv
 done
 ```
@@ -79,7 +79,7 @@ Options:
 ## Notes
 
 - The 2020 season was shortened and played in a single location because of the pandemic, so it has far fewer games than other seasons.
-- ESPN's box score detail for older seasons can be less complete, so some stat columns may be empty for early years.
+- ESPN's box score detail for older seasons can be less complete. If ESPN has no player or team box scores for a season, the script prints a warning and skips that CSV, and some stat columns may be empty for early years.
 
 ## Data source
 
