@@ -1,0 +1,223 @@
+﻿GameID,Date,Name,Away,AwayScore,Home,HomeScore,Venue,Attendance,Overtime
+240520004,2004-05-20,San Antonio Silver Stars at Houston Comets,San Antonio Silver Stars,64,Houston Comets,55,,0,False
+240520011,2004-05-20,Sacramento Monarchs at Phoenix Mercury,Sacramento Monarchs,72,Phoenix Mercury,66,,0,False
+240520014,2004-05-21,Minnesota Lynx at Seattle Storm,Minnesota Lynx,85,Seattle Storm,88,KeyArena,0,False
+240521001,2004-05-21,Houston Comets at Charlotte Sting,Houston Comets,60,Charlotte Sting,53,,0,False
+240521005,2004-05-22,New York Liberty at Indiana Fever,New York Liberty,67,Indiana Fever,69,,0,False
+240522016,2004-05-22,Charlotte Sting at Washington Mystics,Charlotte Sting,71,Washington Mystics,68,Capital One Arena,0,False
+240522018,2004-05-22,Phoenix Mercury at Connecticut Sun,Phoenix Mercury,65,Connecticut Sun,58,Mohegan Sun Arena,0,False
+240522013,2004-05-23,Minnesota Lynx at Sacramento Monarchs,Minnesota Lynx,69,Sacramento Monarchs,61,,0,False
+240522014,2004-05-23,Los Angeles Sparks at Seattle Storm,Los Angeles Sparks,67,Seattle Storm,93,KeyArena,0,False
+240522017,2004-05-23,Detroit Shock at San Antonio Silver Stars,Detroit Shock,73,San Antonio Silver Stars,60,Frost Bank Center,0,False
+240523009,2004-05-23,Houston Comets at New York Liberty,Houston Comets,62,New York Liberty,68,Madison Square Garden,0,False
+240523005,2004-05-24,Washington Mystics at Indiana Fever,Washington Mystics,68,Indiana Fever,67,,0,False
+240525016,2004-05-25,Los Angeles Sparks at Washington Mystics,Los Angeles Sparks,95,Washington Mystics,79,,0,False
+240525018,2004-05-25,Houston Comets at Connecticut Sun,Houston Comets,68,Connecticut Sun,57,Mohegan Sun Arena,0,False
+240526009,2004-05-26,Detroit Shock at New York Liberty,Detroit Shock,52,New York Liberty,64,Madison Square Garden,0,False
+240526017,2004-05-27,Minnesota Lynx at San Antonio Silver Stars,Minnesota Lynx,44,San Antonio Silver Stars,56,Frost Bank Center,0,False
+240527018,2004-05-27,Los Angeles Sparks at Connecticut Sun,Los Angeles Sparks,73,Connecticut Sun,82,Mohegan Sun Arena,0,False
+240528001,2004-05-28,Indiana Fever at Charlotte Sting,Indiana Fever,41,Charlotte Sting,63,,0,False
+240528008,2004-05-29,Washington Mystics at Minnesota Lynx,Washington Mystics,62,Minnesota Lynx,73,Target Center,0,False
+240528011,2004-05-29,Seattle Storm at Phoenix Mercury,Seattle Storm,76,Phoenix Mercury,84,Mortgage Matchup Center,0,False
+240528017,2004-05-29,Sacramento Monarchs at San Antonio Silver Stars,Sacramento Monarchs,63,San Antonio Silver Stars,72,Frost Bank Center,0,False
+240529003,2004-05-29,Los Angeles Sparks at Detroit Shock,Los Angeles Sparks,63,Detroit Shock,60,The Palace of Auburn Hills,0,False
+240530004,2004-05-30,Sacramento Monarchs at Houston Comets,Sacramento Monarchs,57,Houston Comets,63,,0,False
+240530008,2004-05-30,New York Liberty at Minnesota Lynx,New York Liberty,68,Minnesota Lynx,64,Target Center,0,False
+240601001,2004-06-01,New York Liberty at Charlotte Sting,New York Liberty,63,Charlotte Sting,53,,0,False
+240601006,2004-06-02,Seattle Storm at Los Angeles Sparks,Seattle Storm,70,Los Angeles Sparks,73,crypto.com Arena,0,False
+240601011,2004-06-02,Houston Comets at Phoenix Mercury,Houston Comets,63,Phoenix Mercury,73,Mortgage Matchup Center,0,False
+240601017,2004-06-02,Indiana Fever at San Antonio Silver Stars,Indiana Fever,79,San Antonio Silver Stars,60,Frost Bank Center,0,False
+240602003,2004-06-02,Washington Mystics at Detroit Shock,Washington Mystics,65,Detroit Shock,63,The Palace of Auburn Hills,0,False
+240603013,2004-06-03,Los Angeles Sparks at Sacramento Monarchs,Los Angeles Sparks,51,Sacramento Monarchs,68,,0,False
+240603018,2004-06-03,Charlotte Sting at Connecticut Sun,Charlotte Sting,62,Connecticut Sun,71,Mohegan Sun Arena,0,False
+240603004,2004-06-04,New York Liberty at Houston Comets,New York Liberty,71,Houston Comets,62,,0,False
+240603008,2004-06-04,San Antonio Silver Stars at Minnesota Lynx,San Antonio Silver Stars,47,Minnesota Lynx,55,Target Center,0,False
+240603014,2004-06-04,Phoenix Mercury at Seattle Storm,Phoenix Mercury,45,Seattle Storm,72,KeyArena,0,False
+240604016,2004-06-04,Connecticut Sun at Washington Mystics,Connecticut Sun,72,Washington Mystics,63,Capital One Arena,0,False
+240605004,2004-06-05,Los Angeles Sparks at Houston Comets,Los Angeles Sparks,71,Houston Comets,75,,0,False
+240605005,2004-06-06,Charlotte Sting at Indiana Fever,Charlotte Sting,57,Indiana Fever,70,,0,False
+240605008,2004-06-06,Phoenix Mercury at Minnesota Lynx,Phoenix Mercury,68,Minnesota Lynx,76,Target Center,0,False
+240605013,2004-06-06,Seattle Storm at Sacramento Monarchs,Seattle Storm,65,Sacramento Monarchs,63,,0,False
+240605017,2004-06-06,New York Liberty at San Antonio Silver Stars,New York Liberty,62,San Antonio Silver Stars,57,Frost Bank Center,0,False
+240606018,2004-06-06,Detroit Shock at Connecticut Sun,Detroit Shock,74,Connecticut Sun,73,Mohegan Sun Arena,0,False
+240609011,2004-06-09,Connecticut Sun at Phoenix Mercury,Connecticut Sun,59,Phoenix Mercury,75,Mortgage Matchup Center,0,False
+240609004,2004-06-10,San Antonio Silver Stars at Houston Comets,San Antonio Silver Stars,47,Houston Comets,59,,0,False
+240609005,2004-06-10,Detroit Shock at Indiana Fever,Detroit Shock,83,Indiana Fever,79,,0,False
+240609006,2004-06-10,Charlotte Sting at Los Angeles Sparks,Charlotte Sting,68,Los Angeles Sparks,82,crypto.com Arena,0,False
+240611009,2004-06-11,Indiana Fever at New York Liberty,Indiana Fever,72,New York Liberty,68,Madison Square Garden,0,False
+240611016,2004-06-11,Detroit Shock at Washington Mystics,Detroit Shock,74,Washington Mystics,60,Capital One Arena,0,False
+240611006,2004-06-12,Minnesota Lynx at Los Angeles Sparks,Minnesota Lynx,55,Los Angeles Sparks,69,crypto.com Arena,0,False
+240611011,2004-06-12,Charlotte Sting at Phoenix Mercury,Charlotte Sting,59,Phoenix Mercury,51,Mortgage Matchup Center,0,False
+240611014,2004-06-12,Connecticut Sun at Seattle Storm,Connecticut Sun,63,Seattle Storm,68,KeyArena,0,False
+240612003,2004-06-12,Indiana Fever at Detroit Shock,Indiana Fever,68,Detroit Shock,72,The Palace of Auburn Hills,0,False
+240612013,2004-06-13,Connecticut Sun at Sacramento Monarchs,Connecticut Sun,83,Sacramento Monarchs,76,,0,False
+240612017,2004-06-13,Houston Comets at San Antonio Silver Stars,Houston Comets,69,San Antonio Silver Stars,66,Frost Bank Center,0,False
+240613016,2004-06-13,New York Liberty at Washington Mystics,New York Liberty,60,Washington Mystics,62,Capital One Arena,0,False
+240614006,2004-06-15,Connecticut Sun at Los Angeles Sparks,Connecticut Sun,74,Los Angeles Sparks,76,crypto.com Arena,0,False
+240615001,2004-06-15,San Antonio Silver Stars at Charlotte Sting,San Antonio Silver Stars,57,Charlotte Sting,59,,0,False
+240615009,2004-06-15,Seattle Storm at New York Liberty,Seattle Storm,86,New York Liberty,62,Madison Square Garden,0,False
+240616005,2004-06-17,Sacramento Monarchs at Indiana Fever,Sacramento Monarchs,50,Indiana Fever,63,,0,False
+240617016,2004-06-17,San Antonio Silver Stars at Washington Mystics,San Antonio Silver Stars,60,Washington Mystics,76,Capital One Arena,0,False
+240617008,2004-06-18,Sacramento Monarchs at Minnesota Lynx,Sacramento Monarchs,60,Minnesota Lynx,50,Target Center,0,False
+240618018,2004-06-18,Charlotte Sting at Connecticut Sun,Charlotte Sting,63,Connecticut Sun,58,Mohegan Sun Arena,0,False
+240618004,2004-06-19,Seattle Storm at Houston Comets,Seattle Storm,69,Houston Comets,63,,0,False
+240618011,2004-06-19,Los Angeles Sparks at Phoenix Mercury,Los Angeles Sparks,76,Phoenix Mercury,74,Mortgage Matchup Center,0,False
+240619013,2004-06-19,Detroit Shock at Sacramento Monarchs,Detroit Shock,84,Sacramento Monarchs,74,,0,False
+240619005,2004-06-20,New York Liberty at Indiana Fever,New York Liberty,65,Indiana Fever,70,,0,False
+240619008,2004-06-20,Houston Comets at Minnesota Lynx,Houston Comets,58,Minnesota Lynx,66,Target Center,0,False
+240619017,2004-06-20,Seattle Storm at San Antonio Silver Stars,Seattle Storm,74,San Antonio Silver Stars,61,Frost Bank Center,0,False
+240620001,2004-06-20,Los Angeles Sparks at Charlotte Sting,Los Angeles Sparks,63,Charlotte Sting,68,,0,False
+240620018,2004-06-20,Washington Mystics at Connecticut Sun,Washington Mystics,65,Connecticut Sun,75,Mohegan Sun Arena,0,False
+240622003,2004-06-22,Washington Mystics at Detroit Shock,Washington Mystics,78,Detroit Shock,72,The Palace of Auburn Hills,0,False
+240622009,2004-06-22,Los Angeles Sparks at New York Liberty,Los Angeles Sparks,65,New York Liberty,49,Madison Square Garden,0,False
+240622005,2004-06-23,Connecticut Sun at Indiana Fever,Connecticut Sun,63,Indiana Fever,58,,0,False
+240622011,2004-06-23,Minnesota Lynx at Phoenix Mercury,Minnesota Lynx,46,Phoenix Mercury,69,Mortgage Matchup Center,0,False
+240622014,2004-06-23,Houston Comets at Seattle Storm,Houston Comets,63,Seattle Storm,57,KeyArena,0,False
+240623001,2004-06-23,Detroit Shock at Charlotte Sting,Detroit Shock,65,Charlotte Sting,60,,0,False
+240624011,2004-06-25,New York Liberty at Phoenix Mercury,New York Liberty,60,Phoenix Mercury,72,Mortgage Matchup Center,0,False
+240624017,2004-06-25,Minnesota Lynx at San Antonio Silver Stars,Minnesota Lynx,57,San Antonio Silver Stars,70,Frost Bank Center,0,False
+240625018,2004-06-25,Detroit Shock at Connecticut Sun,Detroit Shock,67,Connecticut Sun,71,Mohegan Sun Arena,0,False
+240625005,2004-06-26,Los Angeles Sparks at Indiana Fever,Los Angeles Sparks,67,Indiana Fever,71,,0,False
+240625013,2004-06-26,Houston Comets at Sacramento Monarchs,Houston Comets,55,Sacramento Monarchs,61,,0,False
+240626001,2004-06-26,Indiana Fever at Charlotte Sting,Indiana Fever,37,Charlotte Sting,46,,0,False
+240626011,2004-06-27,San Antonio Silver Stars at Phoenix Mercury,San Antonio Silver Stars,80,Phoenix Mercury,72,Mortgage Matchup Center,0,False
+240626014,2004-06-27,New York Liberty at Seattle Storm,New York Liberty,67,Seattle Storm,62,KeyArena,0,False
+240627003,2004-06-27,Connecticut Sun at Detroit Shock,Connecticut Sun,74,Detroit Shock,72,The Palace of Auburn Hills,0,False
+240627004,2004-06-27,Washington Mystics at Houston Comets,Washington Mystics,67,Houston Comets,72,,0,False
+240627008,2004-06-27,Los Angeles Sparks at Minnesota Lynx,Los Angeles Sparks,83,Minnesota Lynx,67,Target Center,0,False
+240627013,2004-06-28,Phoenix Mercury at Sacramento Monarchs,Phoenix Mercury,57,Sacramento Monarchs,63,,0,False
+240629003,2004-06-29,Indiana Fever at Detroit Shock,Indiana Fever,69,Detroit Shock,68,The Palace of Auburn Hills,0,False
+240629006,2004-06-30,New York Liberty at Los Angeles Sparks,New York Liberty,65,Los Angeles Sparks,69,crypto.com Arena,0,False
+240629017,2004-06-30,Phoenix Mercury at San Antonio Silver Stars,Phoenix Mercury,77,San Antonio Silver Stars,65,Frost Bank Center,0,False
+240630018,2004-06-30,Washington Mystics at Connecticut Sun,Washington Mystics,69,Connecticut Sun,78,Mohegan Sun Arena,0,False
+240630008,2004-07-01,Houston Comets at Minnesota Lynx,Houston Comets,50,Minnesota Lynx,58,Target Center,0,False
+240701001,2004-07-01,Phoenix Mercury at Charlotte Sting,Phoenix Mercury,71,Charlotte Sting,59,,0,False
+240701013,2004-07-02,New York Liberty at Sacramento Monarchs,New York Liberty,47,Sacramento Monarchs,73,,0,False
+240701014,2004-07-02,San Antonio Silver Stars at Seattle Storm,San Antonio Silver Stars,52,Seattle Storm,76,KeyArena,0,False
+240701016,2004-07-02,Indiana Fever at Washington Mystics,Indiana Fever,64,Washington Mystics,69,Capital One Arena,0,False
+240702006,2004-07-03,San Antonio Silver Stars at Los Angeles Sparks,San Antonio Silver Stars,80,Los Angeles Sparks,87,crypto.com Arena,0,False
+240703004,2004-07-04,Charlotte Sting at Houston Comets,Charlotte Sting,62,Houston Comets,55,,0,False
+240703005,2004-07-04,Phoenix Mercury at Indiana Fever,Phoenix Mercury,60,Indiana Fever,61,,0,False
+240703008,2004-07-04,Detroit Shock at Minnesota Lynx,Detroit Shock,70,Minnesota Lynx,78,Target Center,0,False
+240703014,2004-07-04,Sacramento Monarchs at Seattle Storm,Sacramento Monarchs,61,Seattle Storm,75,KeyArena,0,False
+240706003,2004-07-06,Houston Comets at Detroit Shock,Houston Comets,63,Detroit Shock,82,The Palace of Auburn Hills,0,False
+240706009,2004-07-06,Sacramento Monarchs at New York Liberty,Sacramento Monarchs,66,New York Liberty,73,Madison Square Garden,0,False
+240706018,2004-07-06,Indiana Fever at Connecticut Sun,Indiana Fever,77,Connecticut Sun,79,Mohegan Sun Arena,0,False
+240707016,2004-07-07,Seattle Storm at Washington Mystics,Seattle Storm,69,Washington Mystics,72,Capital One Arena,0,False
+240707006,2004-07-08,Phoenix Mercury at Los Angeles Sparks,Phoenix Mercury,71,Los Angeles Sparks,73,crypto.com Arena,0,False
+240708001,2004-07-08,Seattle Storm at Charlotte Sting,Seattle Storm,67,Charlotte Sting,70,,0,False
+240708005,2004-07-09,Minnesota Lynx at Indiana Fever,Minnesota Lynx,56,Indiana Fever,58,,0,False
+240708009,2004-07-09,Washington Mystics at New York Liberty,Washington Mystics,71,New York Liberty,54,Madison Square Garden,0,False
+240709018,2004-07-09,Sacramento Monarchs at Connecticut Sun,Sacramento Monarchs,85,Connecticut Sun,70,Mohegan Sun Arena,0,False
+240709008,2004-07-10,Phoenix Mercury at Minnesota Lynx,Phoenix Mercury,59,Minnesota Lynx,61,Target Center,0,False
+240709017,2004-07-10,Los Angeles Sparks at San Antonio Silver Stars,Los Angeles Sparks,66,San Antonio Silver Stars,61,Frost Bank Center,0,False
+240710001,2004-07-10,Washington Mystics at Charlotte Sting,Washington Mystics,65,Charlotte Sting,67,,0,False
+240710003,2004-07-10,Seattle Storm at Detroit Shock,Seattle Storm,65,Detroit Shock,70,The Palace of Auburn Hills,0,False
+240710004,2004-07-11,Los Angeles Sparks at Houston Comets,Los Angeles Sparks,59,Houston Comets,56,,0,False
+240711005,2004-07-11,Connecticut Sun at Indiana Fever,Connecticut Sun,65,Indiana Fever,61,,0,False
+240711008,2004-07-11,Sacramento Monarchs at Minnesota Lynx,Sacramento Monarchs,73,Minnesota Lynx,83,Target Center,0,False
+240711009,2004-07-11,Phoenix Mercury at New York Liberty,Phoenix Mercury,69,New York Liberty,77,Madison Square Garden,0,False
+240712003,2004-07-12,Sacramento Monarchs at Detroit Shock,Sacramento Monarchs,67,Detroit Shock,51,The Palace of Auburn Hills,0,False
+240712014,2004-07-13,San Antonio Silver Stars at Seattle Storm,San Antonio Silver Stars,59,Seattle Storm,75,KeyArena,0,False
+240714005,2004-07-14,Houston Comets at Indiana Fever,Houston Comets,62,Indiana Fever,70,,0,False
+240714008,2004-07-14,Connecticut Sun at Minnesota Lynx,Connecticut Sun,63,Minnesota Lynx,66,Target Center,0,False
+240715009,2004-07-15,Minnesota Lynx at New York Liberty,Minnesota Lynx,69,New York Liberty,66,Madison Square Garden,0,False
+240715013,2004-07-15,Seattle Storm at Sacramento Monarchs,Seattle Storm,66,Sacramento Monarchs,63,,0,False
+240715016,2004-07-15,Charlotte Sting at Washington Mystics,Charlotte Sting,54,Washington Mystics,68,Capital One Arena,0,False
+240715004,2004-07-16,Detroit Shock at Houston Comets,Detroit Shock,61,Houston Comets,97,,0,False
+240715017,2004-07-16,Connecticut Sun at San Antonio Silver Stars,Connecticut Sun,67,San Antonio Silver Stars,78,Frost Bank Center,0,False
+240716005,2004-07-16,Detroit Shock at Indiana Fever,Detroit Shock,73,Indiana Fever,85,,0,False
+240717004,2004-07-18,Connecticut Sun at Houston Comets,Connecticut Sun,56,Houston Comets,72,,0,False
+240717006,2004-07-18,Sacramento Monarchs at Los Angeles Sparks,Sacramento Monarchs,79,Los Angeles Sparks,70,crypto.com Arena,0,False
+240717014,2004-07-18,Washington Mystics at Seattle Storm,Washington Mystics,83,Seattle Storm,85,KeyArena,0,False
+240718003,2004-07-18,San Antonio Silver Stars at Detroit Shock,San Antonio Silver Stars,71,Detroit Shock,77,The Palace of Auburn Hills,0,False
+240718009,2004-07-18,Charlotte Sting at New York Liberty,Charlotte Sting,58,New York Liberty,75,Madison Square Garden,0,False
+240718011,2004-07-19,Minnesota Lynx at Phoenix Mercury,Minnesota Lynx,63,Phoenix Mercury,60,Mortgage Matchup Center,0,False
+240718013,2004-07-19,Washington Mystics at Sacramento Monarchs,Washington Mystics,71,Sacramento Monarchs,81,,0,False
+240719006,2004-07-20,Indiana Fever at Los Angeles Sparks,Indiana Fever,51,Los Angeles Sparks,82,crypto.com Arena,0,False
+240720001,2004-07-20,New York Liberty at Charlotte Sting,New York Liberty,80,Charlotte Sting,74,,0,False
+240721003,2004-07-21,Connecticut Sun at Detroit Shock,Connecticut Sun,78,Detroit Shock,68,The Palace of Auburn Hills,0,False
+240721006,2004-07-21,Washington Mystics at Los Angeles Sparks,Washington Mystics,76,Los Angeles Sparks,96,crypto.com Arena,0,False
+240721011,2004-07-21,San Antonio Silver Stars at Phoenix Mercury,San Antonio Silver Stars,55,Phoenix Mercury,87,Mortgage Matchup Center,0,False
+240722014,2004-07-22,Indiana Fever at Seattle Storm,Indiana Fever,54,Seattle Storm,59,KeyArena,0,False
+240722013,2004-07-23,Phoenix Mercury at Sacramento Monarchs,Phoenix Mercury,71,Sacramento Monarchs,69,,0,False
+240722018,2004-07-23,Minnesota Lynx at Connecticut Sun,Minnesota Lynx,68,Connecticut Sun,52,Mohegan Sun Arena,0,False
+240723003,2004-07-23,Charlotte Sting at Detroit Shock,Charlotte Sting,53,Detroit Shock,63,The Palace of Auburn Hills,0,False
+240723016,2004-07-23,Minnesota Lynx at Washington Mystics,Minnesota Lynx,61,Washington Mystics,65,Capital One Arena,0,False
+240723006,2004-07-24,Houston Comets at Los Angeles Sparks,Houston Comets,67,Los Angeles Sparks,70,crypto.com Arena,0,False
+240724001,2004-07-24,Washington Mystics at Charlotte Sting,Washington Mystics,41,Charlotte Sting,70,,0,False
+240724009,2004-07-24,Detroit Shock at New York Liberty,Detroit Shock,69,New York Liberty,78,Madison Square Garden,0,False
+240724018,2004-07-24,San Antonio Silver Stars at Connecticut Sun,San Antonio Silver Stars,55,Connecticut Sun,69,Mohegan Sun Arena,0,False
+240724011,2004-07-25,Indiana Fever at Phoenix Mercury,Indiana Fever,56,Phoenix Mercury,71,Mortgage Matchup Center,0,False
+240724014,2004-07-25,Houston Comets at Seattle Storm,Houston Comets,63,Seattle Storm,67,KeyArena,0,False
+240725013,2004-07-26,Indiana Fever at Sacramento Monarchs,Indiana Fever,62,Sacramento Monarchs,71,,0,False
+240727004,2004-07-28,Seattle Storm at Houston Comets,Seattle Storm,55,Houston Comets,80,,0,False
+240728016,2004-07-28,Detroit Shock at Washington Mystics,Detroit Shock,73,Washington Mystics,65,Capital One Arena,0,False
+240728005,2004-07-29,Charlotte Sting at Indiana Fever,Charlotte Sting,63,Indiana Fever,53,,0,False
+240728008,2004-07-29,San Antonio Silver Stars at Minnesota Lynx,San Antonio Silver Stars,53,Minnesota Lynx,66,Target Center,0,False
+240729013,2004-07-30,Los Angeles Sparks at Sacramento Monarchs,Los Angeles Sparks,85,Sacramento Monarchs,80,,0,False
+240730003,2004-07-30,New York Liberty at Detroit Shock,New York Liberty,79,Detroit Shock,88,The Palace of Auburn Hills,0,False
+240730016,2004-07-30,Connecticut Sun at Washington Mystics,Connecticut Sun,68,Washington Mystics,69,Capital One Arena,0,False
+240730008,2004-07-31,Seattle Storm at Minnesota Lynx,Seattle Storm,70,Minnesota Lynx,55,Target Center,0,False
+240730017,2004-07-31,Phoenix Mercury at San Antonio Silver Stars,Phoenix Mercury,68,San Antonio Silver Stars,59,Frost Bank Center,0,False
+240731004,2004-07-31,Indiana Fever at Houston Comets,Indiana Fever,54,Houston Comets,62,,0,False
+240731009,2004-07-31,Connecticut Sun at New York Liberty,Connecticut Sun,66,New York Liberty,80,Madison Square Garden,0,False
+240731013,2004-08-01,Charlotte Sting at Sacramento Monarchs,Charlotte Sting,61,Sacramento Monarchs,62,,0,False
+240731017,2004-08-01,Los Angeles Sparks at San Antonio Silver Stars,Los Angeles Sparks,79,San Antonio Silver Stars,67,Frost Bank Center,0,False
+240801003,2004-08-01,Minnesota Lynx at Detroit Shock,Minnesota Lynx,59,Detroit Shock,58,The Palace of Auburn Hills,0,False
+240801016,2004-08-01,Phoenix Mercury at Washington Mystics,Phoenix Mercury,62,Washington Mystics,82,Capital One Arena,0,False
+240801014,2004-08-02,Charlotte Sting at Seattle Storm,Charlotte Sting,55,Seattle Storm,87,KeyArena,0,False
+240805096,2004-08-05,Team USA Team USA at Team WNBA Team WNBA,Team USA,74,Team WNBA,58,,0,False
+240901001,2004-09-01,Connecticut Sun at Charlotte Sting,Connecticut Sun,55,Charlotte Sting,62,,0,False
+240901003,2004-09-01,Phoenix Mercury at Detroit Shock,Phoenix Mercury,63,Detroit Shock,58,The Palace of Auburn Hills,0,False
+240901016,2004-09-01,Indiana Fever at Washington Mystics,Indiana Fever,75,Washington Mystics,58,Capital One Arena,0,False
+240901004,2004-09-02,Minnesota Lynx at Houston Comets,Minnesota Lynx,72,Houston Comets,64,,0,False
+240901006,2004-09-02,San Antonio Silver Stars at Los Angeles Sparks,San Antonio Silver Stars,69,Los Angeles Sparks,77,crypto.com Arena,0,False
+240901014,2004-09-02,Sacramento Monarchs at Seattle Storm,Sacramento Monarchs,73,Seattle Storm,65,KeyArena,0,False
+240902009,2004-09-02,Charlotte Sting at New York Liberty,Charlotte Sting,52,New York Liberty,56,Madison Square Garden,0,False
+240902013,2004-09-03,San Antonio Silver Stars at Sacramento Monarchs,San Antonio Silver Stars,64,Sacramento Monarchs,66,,0,False
+240903018,2004-09-03,New York Liberty at Connecticut Sun,New York Liberty,43,Connecticut Sun,61,Mohegan Sun Arena,0,False
+240903004,2004-09-04,Phoenix Mercury at Houston Comets,Phoenix Mercury,70,Houston Comets,60,,0,False
+240903006,2004-09-04,Seattle Storm at Los Angeles Sparks,Seattle Storm,81,Los Angeles Sparks,82,crypto.com Arena,0,False
+240903008,2004-09-04,Indiana Fever at Minnesota Lynx,Indiana Fever,69,Minnesota Lynx,61,Target Center,0,False
+240904001,2004-09-04,Detroit Shock at Charlotte Sting,Detroit Shock,66,Charlotte Sting,58,,0,False
+240904005,2004-09-05,Washington Mystics at Indiana Fever,Washington Mystics,42,Indiana Fever,69,,0,False
+240904011,2004-09-05,Seattle Storm at Phoenix Mercury,Seattle Storm,55,Phoenix Mercury,63,Mortgage Matchup Center,0,False
+240904017,2004-09-05,Sacramento Monarchs at San Antonio Silver Stars,Sacramento Monarchs,80,San Antonio Silver Stars,70,Frost Bank Center,0,False
+240907016,2004-09-07,Sacramento Monarchs at Washington Mystics,Sacramento Monarchs,63,Washington Mystics,67,Capital One Arena,0,False
+240908008,2004-09-09,Charlotte Sting at Minnesota Lynx,Charlotte Sting,72,Minnesota Lynx,68,Target Center,0,False
+240908011,2004-09-09,Los Angeles Sparks at Phoenix Mercury,Los Angeles Sparks,58,Phoenix Mercury,72,Mortgage Matchup Center,0,False
+240908014,2004-09-09,Detroit Shock at Seattle Storm,Detroit Shock,67,Seattle Storm,86,KeyArena,0,False
+240909001,2004-09-09,Sacramento Monarchs at Charlotte Sting,Sacramento Monarchs,69,Charlotte Sting,74,,0,False
+240909016,2004-09-09,New York Liberty at Washington Mystics,New York Liberty,59,Washington Mystics,71,Capital One Arena,0,False
+240909006,2004-09-10,Detroit Shock at Los Angeles Sparks,Detroit Shock,63,Los Angeles Sparks,81,crypto.com Arena,0,False
+240909017,2004-09-10,Houston Comets at San Antonio Silver Stars,Houston Comets,72,San Antonio Silver Stars,77,Frost Bank Center,0,False
+240910009,2004-09-10,Connecticut Sun at New York Liberty,Connecticut Sun,77,New York Liberty,66,Madison Square Garden,0,False
+240910005,2004-09-11,San Antonio Silver Stars at Indiana Fever,San Antonio Silver Stars,82,Indiana Fever,65,,0,False
+240910008,2004-09-11,Seattle Storm at Minnesota Lynx,Seattle Storm,61,Minnesota Lynx,64,Target Center,0,False
+240911001,2004-09-11,Minnesota Lynx at Charlotte Sting,Minnesota Lynx,50,Charlotte Sting,60,,0,False
+240911011,2004-09-12,Detroit Shock at Phoenix Mercury,Detroit Shock,80,Phoenix Mercury,72,Mortgage Matchup Center,0,False
+240912006,2004-09-12,Sacramento Monarchs at Los Angeles Sparks,Sacramento Monarchs,52,Los Angeles Sparks,65,crypto.com Arena,0,False
+240912009,2004-09-12,San Antonio Silver Stars at New York Liberty,San Antonio Silver Stars,62,New York Liberty,64,Madison Square Garden,0,False
+240912016,2004-09-12,Houston Comets at Washington Mystics,Houston Comets,63,Washington Mystics,75,Capital One Arena,0,False
+240912018,2004-09-12,Seattle Storm at Connecticut Sun,Seattle Storm,64,Connecticut Sun,71,Mohegan Sun Arena,0,False
+240913005,2004-09-14,Seattle Storm at Indiana Fever,Seattle Storm,76,Indiana Fever,70,,0,False
+240914003,2004-09-14,New York Liberty at Detroit Shock,New York Liberty,71,Detroit Shock,82,The Palace of Auburn Hills,0,False
+240914004,2004-09-15,Minnesota Lynx at Houston Comets,Minnesota Lynx,59,Houston Comets,70,,0,False
+240914006,2004-09-15,Phoenix Mercury at Los Angeles Sparks,Phoenix Mercury,60,Los Angeles Sparks,73,crypto.com Arena,0,False
+240915001,2004-09-15,Connecticut Sun at Charlotte Sting,Connecticut Sun,81,Charlotte Sting,67,,0,False
+240915014,2004-09-16,Phoenix Mercury at Seattle Storm,Phoenix Mercury,58,Seattle Storm,73,KeyArena,0,False
+240915017,2004-09-16,Washington Mystics at San Antonio Silver Stars,Washington Mystics,84,San Antonio Silver Stars,73,Frost Bank Center,0,False
+240916009,2004-09-16,Indiana Fever at New York Liberty,Indiana Fever,71,New York Liberty,77,Madison Square Garden,0,False
+240916004,2004-09-17,Sacramento Monarchs at Houston Comets,Sacramento Monarchs,71,Houston Comets,62,,0,False
+240917018,2004-09-17,New York Liberty at Connecticut Sun,New York Liberty,69,Connecticut Sun,66,Mohegan Sun Arena,0,False
+240917006,2004-09-18,Minnesota Lynx at Los Angeles Sparks,Minnesota Lynx,78,Los Angeles Sparks,66,crypto.com Arena,0,False
+240917011,2004-09-18,Washington Mystics at Phoenix Mercury,Washington Mystics,74,Phoenix Mercury,67,Mortgage Matchup Center,0,False
+240917017,2004-09-18,Charlotte Sting at San Antonio Silver Stars,Charlotte Sting,65,San Antonio Silver Stars,82,Frost Bank Center,0,False
+240918013,2004-09-19,Houston Comets at Sacramento Monarchs,Houston Comets,48,Sacramento Monarchs,68,,0,False
+240918014,2004-09-19,Los Angeles Sparks at Seattle Storm,Los Angeles Sparks,83,Seattle Storm,80,KeyArena,0,False
+240919003,2004-09-19,Charlotte Sting at Detroit Shock,Charlotte Sting,54,Detroit Shock,68,The Palace of Auburn Hills,0,False
+240919009,2004-09-19,Washington Mystics at New York Liberty,Washington Mystics,75,New York Liberty,79,Madison Square Garden,0,False
+240919018,2004-09-19,Indiana Fever at Connecticut Sun,Indiana Fever,60,Connecticut Sun,80,Mohegan Sun Arena,0,False
+240919011,2004-09-20,Houston Comets at Phoenix Mercury,Houston Comets,64,Phoenix Mercury,78,Mortgage Matchup Center,0,False
+240919013,2004-09-20,Minnesota Lynx at Sacramento Monarchs,Minnesota Lynx,63,Sacramento Monarchs,72,,0,False

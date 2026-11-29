@@ -1,0 +1,240 @@
+﻿GameID,Date,Name,Away,AwayScore,Home,HomeScore,Venue,Attendance,Overtime
+260520001,2006-05-20,Chicago Sky at Charlotte Sting,Chicago Sky,83,Charlotte Sting,82,,0,False
+260520005,2006-05-20,Detroit Shock at Indiana Fever,Detroit Shock,60,Indiana Fever,67,,0,False
+260520013,2006-05-20,Phoenix Mercury at Sacramento Monarchs,Phoenix Mercury,78,Sacramento Monarchs,105,,0,False
+260520018,2006-05-20,New York Liberty at Connecticut Sun,New York Liberty,74,Connecticut Sun,91,Mohegan Sun Arena,0,False
+260521004,2006-05-21,San Antonio Silver Stars at Houston Comets,San Antonio Silver Stars,79,Houston Comets,63,,0,False
+260521014,2006-05-22,Los Angeles Sparks at Seattle Storm,Los Angeles Sparks,67,Seattle Storm,90,KeyArena,0,False
+260523001,2006-05-23,Los Angeles Sparks at Charlotte Sting,Los Angeles Sparks,72,Charlotte Sting,65,,0,False
+260523016,2006-05-23,New York Liberty at Washington Mystics,New York Liberty,60,Washington Mystics,95,,0,False
+260523008,2006-05-24,Connecticut Sun at Minnesota Lynx,Connecticut Sun,81,Minnesota Lynx,69,Target Center,0,False
+260523014,2006-05-24,Houston Comets at Seattle Storm,Houston Comets,84,Seattle Storm,59,KeyArena,0,False
+260523017,2006-05-24,Indiana Fever at San Antonio Silver Stars,Indiana Fever,62,San Antonio Silver Stars,53,,0,False
+260523019,2006-05-24,Sacramento Monarchs at Chicago Sky,Sacramento Monarchs,76,Chicago Sky,63,,0,False
+260524003,2006-05-24,Minnesota Lynx at Detroit Shock,Minnesota Lynx,69,Detroit Shock,78,The Palace of Auburn Hills,0,False
+260525001,2006-05-25,Washington Mystics at Charlotte Sting,Washington Mystics,63,Charlotte Sting,73,,0,False
+260525011,2006-05-26,Seattle Storm at Phoenix Mercury,Seattle Storm,94,Phoenix Mercury,81,,0,False
+260525013,2006-05-26,Houston Comets at Sacramento Monarchs,Houston Comets,81,Sacramento Monarchs,66,,0,False
+260525017,2006-05-26,Los Angeles Sparks at San Antonio Silver Stars,Los Angeles Sparks,80,San Antonio Silver Stars,71,,0,False
+260526019,2006-05-27,Indiana Fever at Chicago Sky,Indiana Fever,75,Chicago Sky,60,,0,False
+260527016,2006-05-27,Minnesota Lynx at Washington Mystics,Minnesota Lynx,75,Washington Mystics,90,,0,False
+260527018,2006-05-27,Detroit Shock at Connecticut Sun,Detroit Shock,77,Connecticut Sun,73,Mohegan Sun Arena,0,True
+260530005,2006-05-30,New York Liberty at Indiana Fever,New York Liberty,70,Indiana Fever,91,,0,False
+260530019,2006-05-31,Los Angeles Sparks at Chicago Sky,Los Angeles Sparks,64,Chicago Sky,55,,0,False
+260531004,2006-06-01,Indiana Fever at Houston Comets,Indiana Fever,60,Houston Comets,73,,0,False
+260531008,2006-06-01,Los Angeles Sparks at Minnesota Lynx,Los Angeles Sparks,71,Minnesota Lynx,114,Target Center,0,False
+260531011,2006-06-01,San Antonio Silver Stars at Phoenix Mercury,San Antonio Silver Stars,82,Phoenix Mercury,76,,0,False
+260531013,2006-06-01,Seattle Storm at Sacramento Monarchs,Seattle Storm,66,Sacramento Monarchs,87,,0,False
+260601001,2006-06-01,Connecticut Sun at Charlotte Sting,Connecticut Sun,89,Charlotte Sting,65,,0,False
+260601003,2006-06-01,New York Liberty at Detroit Shock,New York Liberty,63,Detroit Shock,64,The Palace of Auburn Hills,0,False
+260602004,2006-06-03,Chicago Sky at Houston Comets,Chicago Sky,60,Houston Comets,71,,0,False
+260602008,2006-06-03,Indiana Fever at Minnesota Lynx,Indiana Fever,87,Minnesota Lynx,92,Target Center,0,False
+260602013,2006-06-03,San Antonio Silver Stars at Sacramento Monarchs,San Antonio Silver Stars,74,Sacramento Monarchs,71,,0,False
+260602014,2006-06-03,Phoenix Mercury at Seattle Storm,Phoenix Mercury,87,Seattle Storm,97,KeyArena,0,False
+260603009,2006-06-03,Los Angeles Sparks at New York Liberty,Los Angeles Sparks,79,New York Liberty,89,Madison Square Garden,0,True
+260603016,2006-06-03,Detroit Shock at Washington Mystics,Detroit Shock,68,Washington Mystics,92,,0,False
+260603018,2006-06-03,Charlotte Sting at Connecticut Sun,Charlotte Sting,71,Connecticut Sun,89,Mohegan Sun Arena,0,False
+260604004,2006-06-04,Minnesota Lynx at Houston Comets,Minnesota Lynx,62,Houston Comets,85,,0,False
+260604019,2006-06-04,Detroit Shock at Chicago Sky,Detroit Shock,81,Chicago Sky,66,,0,False
+260604014,2006-06-05,San Antonio Silver Stars at Seattle Storm,San Antonio Silver Stars,89,Seattle Storm,87,KeyArena,0,False
+260606016,2006-06-06,Houston Comets at Washington Mystics,Houston Comets,79,Washington Mystics,93,,0,False
+260606011,2006-06-07,Sacramento Monarchs at Phoenix Mercury,Sacramento Monarchs,76,Phoenix Mercury,90,,0,False
+260607005,2006-06-07,Washington Mystics at Indiana Fever,Washington Mystics,70,Indiana Fever,83,,0,False
+260607009,2006-06-07,Connecticut Sun at New York Liberty,Connecticut Sun,75,New York Liberty,60,Madison Square Garden,0,False
+260607006,2006-06-08,Detroit Shock at Los Angeles Sparks,Detroit Shock,78,Los Angeles Sparks,86,crypto.com Arena,0,False
+260607014,2006-06-08,Chicago Sky at Seattle Storm,Chicago Sky,73,Seattle Storm,86,KeyArena,0,False
+260609001,2006-06-09,Indiana Fever at Charlotte Sting,Indiana Fever,59,Charlotte Sting,70,,0,False
+260609018,2006-06-09,Seattle Storm at Connecticut Sun,Seattle Storm,81,Connecticut Sun,85,Mohegan Sun Arena,0,False
+260609004,2006-06-10,New York Liberty at Houston Comets,New York Liberty,62,Houston Comets,97,,0,False
+260609006,2006-06-10,Chicago Sky at Los Angeles Sparks,Chicago Sky,65,Los Angeles Sparks,73,crypto.com Arena,0,False
+260609011,2006-06-10,Detroit Shock at Phoenix Mercury,Detroit Shock,79,Phoenix Mercury,93,,0,False
+260609017,2006-06-10,Minnesota Lynx at San Antonio Silver Stars,Minnesota Lynx,86,San Antonio Silver Stars,79,,0,False
+260610013,2006-06-11,Chicago Sky at Sacramento Monarchs,Chicago Sky,70,Sacramento Monarchs,80,,0,False
+260610017,2006-06-11,New York Liberty at San Antonio Silver Stars,New York Liberty,71,San Antonio Silver Stars,67,,0,False
+260611005,2006-06-11,Seattle Storm at Indiana Fever,Seattle Storm,62,Indiana Fever,69,,0,False
+260611008,2006-06-11,Houston Comets at Minnesota Lynx,Houston Comets,62,Minnesota Lynx,75,Target Center,0,False
+260611018,2006-06-11,Washington Mystics at Connecticut Sun,Washington Mystics,71,Connecticut Sun,85,Mohegan Sun Arena,0,False
+260613009,2006-06-13,Indiana Fever at New York Liberty,Indiana Fever,80,New York Liberty,78,Madison Square Garden,0,True
+260613016,2006-06-13,Charlotte Sting at Washington Mystics,Charlotte Sting,70,Washington Mystics,87,,0,False
+260613006,2006-06-14,Phoenix Mercury at Los Angeles Sparks,Phoenix Mercury,84,Los Angeles Sparks,98,crypto.com Arena,0,False
+260614004,2006-06-15,Sacramento Monarchs at Houston Comets,Sacramento Monarchs,66,Houston Comets,73,,0,True
+260614008,2006-06-15,Seattle Storm at Minnesota Lynx,Seattle Storm,74,Minnesota Lynx,66,Target Center,0,False
+260615001,2006-06-15,Washington Mystics at Charlotte Sting,Washington Mystics,96,Charlotte Sting,77,,0,False
+260615019,2006-06-16,Seattle Storm at Chicago Sky,Seattle Storm,74,Chicago Sky,61,,0,False
+260616003,2006-06-16,Indiana Fever at Detroit Shock,Indiana Fever,63,Detroit Shock,71,The Palace of Auburn Hills,0,False
+260616009,2006-06-16,Houston Comets at New York Liberty,Houston Comets,72,New York Liberty,58,Madison Square Garden,0,False
+260616011,2006-06-17,Connecticut Sun at Phoenix Mercury,Connecticut Sun,86,Phoenix Mercury,91,,0,False
+260616017,2006-06-17,Minnesota Lynx at San Antonio Silver Stars,Minnesota Lynx,60,San Antonio Silver Stars,90,,0,False
+260617003,2006-06-17,Houston Comets at Detroit Shock,Houston Comets,55,Detroit Shock,71,The Palace of Auburn Hills,0,False
+260617013,2006-06-17,Seattle Storm at Sacramento Monarchs,Seattle Storm,74,Sacramento Monarchs,76,,0,False
+260617016,2006-06-17,New York Liberty at Washington Mystics,New York Liberty,70,Washington Mystics,88,,0,False
+260617006,2006-06-18,Connecticut Sun at Los Angeles Sparks,Connecticut Sun,70,Los Angeles Sparks,82,crypto.com Arena,0,False
+260617019,2006-06-18,San Antonio Silver Stars at Chicago Sky,San Antonio Silver Stars,69,Chicago Sky,65,,0,False
+260618005,2006-06-18,Charlotte Sting at Indiana Fever,Charlotte Sting,85,Indiana Fever,92,,0,True
+260618008,2006-06-18,Phoenix Mercury at Minnesota Lynx,Phoenix Mercury,82,Minnesota Lynx,94,Target Center,0,False
+260618006,2006-06-19,Sacramento Monarchs at Los Angeles Sparks,Sacramento Monarchs,69,Los Angeles Sparks,80,crypto.com Arena,0,False
+260620001,2006-06-20,Connecticut Sun at Charlotte Sting,Connecticut Sun,90,Charlotte Sting,66,,0,False
+260621005,2006-06-21,Chicago Sky at Indiana Fever,Chicago Sky,55,Indiana Fever,77,,0,False
+260621009,2006-06-21,Washington Mystics at New York Liberty,Washington Mystics,66,New York Liberty,72,Madison Square Garden,0,False
+260621006,2006-06-22,Houston Comets at Los Angeles Sparks,Houston Comets,55,Los Angeles Sparks,75,crypto.com Arena,0,False
+260621013,2006-06-22,San Antonio Silver Stars at Sacramento Monarchs,San Antonio Silver Stars,69,Sacramento Monarchs,75,,0,False
+260621014,2006-06-22,Phoenix Mercury at Seattle Storm,Phoenix Mercury,87,Seattle Storm,80,KeyArena,0,False
+260622001,2006-06-22,Detroit Shock at Charlotte Sting,Detroit Shock,86,Charlotte Sting,74,,0,False
+260622018,2006-06-22,Minnesota Lynx at Connecticut Sun,Minnesota Lynx,62,Connecticut Sun,79,Mohegan Sun Arena,0,False
+260623004,2006-06-24,Charlotte Sting at Houston Comets,Charlotte Sting,70,Houston Comets,85,,0,False
+260623011,2006-06-24,Indiana Fever at Phoenix Mercury,Indiana Fever,83,Phoenix Mercury,73,,0,False
+260623013,2006-06-24,Los Angeles Sparks at Sacramento Monarchs,Los Angeles Sparks,77,Sacramento Monarchs,63,,0,False
+260623014,2006-06-24,San Antonio Silver Stars at Seattle Storm,San Antonio Silver Stars,57,Seattle Storm,87,KeyArena,0,False
+260623019,2006-06-24,Connecticut Sun at Chicago Sky,Connecticut Sun,84,Chicago Sky,79,,0,False
+260624003,2006-06-24,Washington Mystics at Detroit Shock,Washington Mystics,86,Detroit Shock,92,The Palace of Auburn Hills,0,False
+260624008,2006-06-25,New York Liberty at Minnesota Lynx,New York Liberty,93,Minnesota Lynx,83,Target Center,0,False
+260625003,2006-06-25,Charlotte Sting at Detroit Shock,Charlotte Sting,61,Detroit Shock,71,The Palace of Auburn Hills,0,False
+260625004,2006-06-25,Seattle Storm at Houston Comets,Seattle Storm,74,Houston Comets,84,,0,False
+260625016,2006-06-25,Connecticut Sun at Washington Mystics,Connecticut Sun,80,Washington Mystics,87,,0,False
+260625006,2006-06-26,San Antonio Silver Stars at Los Angeles Sparks,San Antonio Silver Stars,80,Los Angeles Sparks,105,crypto.com Arena,0,False
+260625011,2006-06-26,Chicago Sky at Phoenix Mercury,Chicago Sky,77,Phoenix Mercury,90,,0,False
+260625013,2006-06-26,Indiana Fever at Sacramento Monarchs,Indiana Fever,61,Sacramento Monarchs,82,,0,False
+260627009,2006-06-27,Charlotte Sting at New York Liberty,Charlotte Sting,73,New York Liberty,67,Madison Square Garden,0,False
+260627016,2006-06-27,Indiana Fever at Washington Mystics,Indiana Fever,74,Washington Mystics,67,,0,False
+260627018,2006-06-27,Houston Comets at Connecticut Sun,Houston Comets,57,Connecticut Sun,73,Mohegan Sun Arena,0,False
+260627014,2006-06-28,Sacramento Monarchs at Seattle Storm,Sacramento Monarchs,53,Seattle Storm,68,KeyArena,0,False
+260627017,2006-06-28,Detroit Shock at San Antonio Silver Stars,Detroit Shock,63,San Antonio Silver Stars,59,,0,False
+260628011,2006-06-28,Minnesota Lynx at Phoenix Mercury,Minnesota Lynx,78,Phoenix Mercury,81,,0,False
+260628006,2006-06-29,Seattle Storm at Los Angeles Sparks,Seattle Storm,75,Los Angeles Sparks,67,crypto.com Arena,0,False
+260629004,2006-06-29,Washington Mystics at Houston Comets,Washington Mystics,76,Houston Comets,83,,0,False
+260629005,2006-06-29,Detroit Shock at Indiana Fever,Detroit Shock,56,Indiana Fever,66,,0,False
+260629013,2006-06-30,Minnesota Lynx at Sacramento Monarchs,Minnesota Lynx,78,Sacramento Monarchs,87,,0,False
+260629019,2006-06-30,Charlotte Sting at Chicago Sky,Charlotte Sting,69,Chicago Sky,75,,0,False
+260630009,2006-06-30,San Antonio Silver Stars at New York Liberty,San Antonio Silver Stars,91,New York Liberty,78,Madison Square Garden,0,False
+260630018,2006-06-30,Detroit Shock at Connecticut Sun,Detroit Shock,70,Connecticut Sun,64,Mohegan Sun Arena,0,False
+260630006,2006-07-01,Phoenix Mercury at Los Angeles Sparks,Phoenix Mercury,83,Los Angeles Sparks,85,crypto.com Arena,0,False
+260701001,2006-07-01,Sacramento Monarchs at Charlotte Sting,Sacramento Monarchs,65,Charlotte Sting,57,,0,False
+260701005,2006-07-01,Connecticut Sun at Indiana Fever,Connecticut Sun,76,Indiana Fever,66,,0,False
+260701006,2006-07-02,Washington Mystics at Los Angeles Sparks,Washington Mystics,75,Los Angeles Sparks,80,crypto.com Arena,0,False
+260701014,2006-07-02,Minnesota Lynx at Seattle Storm,Minnesota Lynx,75,Seattle Storm,92,KeyArena,0,False
+260701017,2006-07-02,Chicago Sky at San Antonio Silver Stars,Chicago Sky,57,San Antonio Silver Stars,69,,0,False
+260702004,2006-07-02,Sacramento Monarchs at Houston Comets,Sacramento Monarchs,62,Houston Comets,77,,0,False
+260702011,2006-07-03,Washington Mystics at Phoenix Mercury,Washington Mystics,81,Phoenix Mercury,78,,0,False
+260703006,2006-07-04,San Antonio Silver Stars at Los Angeles Sparks,San Antonio Silver Stars,85,Los Angeles Sparks,63,crypto.com Arena,0,False
+260705006,2006-07-06,Houston Comets at Los Angeles Sparks,Houston Comets,62,Los Angeles Sparks,74,crypto.com Arena,0,False
+260705008,2006-07-06,Washington Mystics at Minnesota Lynx,Washington Mystics,74,Minnesota Lynx,84,Target Center,0,False
+260706003,2006-07-06,Phoenix Mercury at Detroit Shock,Phoenix Mercury,91,Detroit Shock,76,The Palace of Auburn Hills,0,False
+260706009,2006-07-06,Sacramento Monarchs at New York Liberty,Sacramento Monarchs,79,New York Liberty,58,Madison Square Garden,0,False
+260706018,2006-07-06,Charlotte Sting at Connecticut Sun,Charlotte Sting,71,Connecticut Sun,76,Mohegan Sun Arena,0,False
+260707016,2006-07-07,Sacramento Monarchs at Washington Mystics,Sacramento Monarchs,73,Washington Mystics,60,,0,False
+260707006,2006-07-08,Indiana Fever at Los Angeles Sparks,Indiana Fever,60,Los Angeles Sparks,72,crypto.com Arena,0,False
+260707008,2006-07-08,Detroit Shock at Minnesota Lynx,Detroit Shock,92,Minnesota Lynx,80,Target Center,0,False
+260707017,2006-07-08,Houston Comets at San Antonio Silver Stars,Houston Comets,75,San Antonio Silver Stars,94,,0,False
+260707019,2006-07-08,New York Liberty at Chicago Sky,New York Liberty,73,Chicago Sky,78,,0,False
+260708018,2006-07-08,Phoenix Mercury at Connecticut Sun,Phoenix Mercury,77,Connecticut Sun,82,Mohegan Sun Arena,0,False
+260708006,2006-07-09,Charlotte Sting at Los Angeles Sparks,Charlotte Sting,64,Los Angeles Sparks,66,crypto.com Arena,0,False
+260709004,2006-07-09,Detroit Shock at Houston Comets,Detroit Shock,66,Houston Comets,60,,0,False
+260709008,2006-07-09,San Antonio Silver Stars at Minnesota Lynx,San Antonio Silver Stars,80,Minnesota Lynx,85,Target Center,0,False
+260709009,2006-07-09,Phoenix Mercury at New York Liberty,Phoenix Mercury,94,New York Liberty,88,Madison Square Garden,0,True
+260709016,2006-07-09,Chicago Sky at Washington Mystics,Chicago Sky,83,Washington Mystics,89,,0,False
+260709013,2006-07-10,Charlotte Sting at Sacramento Monarchs,Charlotte Sting,61,Sacramento Monarchs,70,,0,False
+260709014,2006-07-10,Indiana Fever at Seattle Storm,Indiana Fever,74,Seattle Storm,62,KeyArena,0,False
+260712098,2006-07-12,Western Conf West at Eastern Conf East,WEST,82,EAST,98,Madison Square Garden,0,False
+260714001,2006-07-14,San Antonio Silver Stars at Charlotte Sting,San Antonio Silver Stars,65,Charlotte Sting,81,,0,False
+260714011,2006-07-15,Los Angeles Sparks at Phoenix Mercury,Los Angeles Sparks,95,Phoenix Mercury,85,,0,False
+260714014,2006-07-15,New York Liberty at Seattle Storm,New York Liberty,66,Seattle Storm,86,KeyArena,0,False
+260714019,2006-07-15,Houston Comets at Chicago Sky,Houston Comets,82,Chicago Sky,77,,0,False
+260715001,2006-07-15,Indiana Fever at Charlotte Sting,Indiana Fever,65,Charlotte Sting,75,,0,False
+260715013,2006-07-15,Connecticut Sun at Sacramento Monarchs,Connecticut Sun,63,Sacramento Monarchs,69,,0,False
+260716003,2006-07-16,San Antonio Silver Stars at Detroit Shock,San Antonio Silver Stars,67,Detroit Shock,77,The Palace of Auburn Hills,0,False
+260716005,2006-07-16,Houston Comets at Indiana Fever,Houston Comets,56,Indiana Fever,60,,0,False
+260716008,2006-07-16,Los Angeles Sparks at Minnesota Lynx,Los Angeles Sparks,90,Minnesota Lynx,78,Target Center,0,False
+260716019,2006-07-16,Washington Mystics at Chicago Sky,Washington Mystics,83,Chicago Sky,75,,0,False
+260716011,2006-07-17,New York Liberty at Phoenix Mercury,New York Liberty,70,Phoenix Mercury,80,,0,False
+260716014,2006-07-17,Connecticut Sun at Seattle Storm,Connecticut Sun,92,Seattle Storm,83,KeyArena,0,False
+260718005,2006-07-18,Phoenix Mercury at Indiana Fever,Phoenix Mercury,65,Indiana Fever,71,,0,False
+260718014,2006-07-18,Sacramento Monarchs at Seattle Storm,Sacramento Monarchs,74,Seattle Storm,61,KeyArena,0,False
+260718006,2006-07-19,New York Liberty at Los Angeles Sparks,New York Liberty,62,Los Angeles Sparks,70,crypto.com Arena,0,False
+260718017,2006-07-19,Houston Comets at San Antonio Silver Stars,Houston Comets,64,San Antonio Silver Stars,67,,0,False
+260719003,2006-07-19,Charlotte Sting at Detroit Shock,Charlotte Sting,73,Detroit Shock,67,The Palace of Auburn Hills,0,False
+260719008,2006-07-19,Chicago Sky at Minnesota Lynx,Chicago Sky,82,Minnesota Lynx,90,Target Center,0,False
+260719016,2006-07-19,Phoenix Mercury at Washington Mystics,Phoenix Mercury,96,Washington Mystics,83,,0,False
+260720001,2006-07-20,Seattle Storm at Charlotte Sting,Seattle Storm,72,Charlotte Sting,86,,0,False
+260720013,2006-07-20,New York Liberty at Sacramento Monarchs,New York Liberty,62,Sacramento Monarchs,71,,0,False
+260720018,2006-07-20,Chicago Sky at Connecticut Sun,Chicago Sky,72,Connecticut Sun,86,Mohegan Sun Arena,0,False
+260720004,2006-07-21,Minnesota Lynx at Houston Comets,Minnesota Lynx,55,Houston Comets,78,,0,False
+260721003,2006-07-21,Los Angeles Sparks at Detroit Shock,Los Angeles Sparks,59,Detroit Shock,73,,0,False
+260721017,2006-07-22,Washington Mystics at San Antonio Silver Stars,Washington Mystics,80,San Antonio Silver Stars,77,,0,False
+260722001,2006-07-22,Phoenix Mercury at Charlotte Sting,Phoenix Mercury,78,Charlotte Sting,74,,0,False
+260722003,2006-07-22,Chicago Sky at Detroit Shock,Chicago Sky,70,Detroit Shock,89,The Palace of Auburn Hills,0,False
+260722005,2006-07-22,Los Angeles Sparks at Indiana Fever,Los Angeles Sparks,73,Indiana Fever,68,,0,False
+260722009,2006-07-22,Seattle Storm at New York Liberty,Seattle Storm,91,New York Liberty,54,Madison Square Garden,0,False
+260722008,2006-07-23,Sacramento Monarchs at Minnesota Lynx,Sacramento Monarchs,86,Minnesota Lynx,59,Target Center,0,False
+260722017,2006-07-23,Connecticut Sun at San Antonio Silver Stars,Connecticut Sun,79,San Antonio Silver Stars,61,,0,False
+260723016,2006-07-23,Seattle Storm at Washington Mystics,Seattle Storm,73,Washington Mystics,71,,0,False
+260724009,2006-07-24,Connecticut Sun at New York Liberty,Connecticut Sun,89,New York Liberty,71,Madison Square Garden,0,False
+260725001,2006-07-25,Minnesota Lynx at Charlotte Sting,Minnesota Lynx,70,Charlotte Sting,62,,0,False
+260725005,2006-07-25,Sacramento Monarchs at Indiana Fever,Sacramento Monarchs,60,Indiana Fever,75,,0,False
+260725018,2006-07-25,Washington Mystics at Connecticut Sun,Washington Mystics,73,Connecticut Sun,86,Mohegan Sun Arena,0,False
+260725004,2006-07-26,Los Angeles Sparks at Houston Comets,Los Angeles Sparks,56,Houston Comets,52,,0,False
+260725011,2006-07-26,Seattle Storm at Phoenix Mercury,Seattle Storm,91,Phoenix Mercury,85,,0,False
+260725019,2006-07-26,New York Liberty at Chicago Sky,New York Liberty,79,Chicago Sky,72,,0,False
+260726003,2006-07-26,Sacramento Monarchs at Detroit Shock,Sacramento Monarchs,71,Detroit Shock,91,The Palace of Auburn Hills,0,False
+260726017,2006-07-27,Los Angeles Sparks at San Antonio Silver Stars,Los Angeles Sparks,81,San Antonio Silver Stars,67,,0,False
+260727016,2006-07-27,Chicago Sky at Washington Mystics,Chicago Sky,74,Washington Mystics,92,,0,False
+260727004,2006-07-28,Phoenix Mercury at Houston Comets,Phoenix Mercury,95,Houston Comets,98,,0,False
+260727008,2006-07-28,Charlotte Sting at Minnesota Lynx,Charlotte Sting,81,Minnesota Lynx,68,Target Center,0,False
+260728018,2006-07-28,Sacramento Monarchs at Connecticut Sun,Sacramento Monarchs,68,Connecticut Sun,75,Mohegan Sun Arena,0,False
+260728014,2006-07-29,Detroit Shock at Seattle Storm,Detroit Shock,77,Seattle Storm,67,KeyArena,0,False
+260728017,2006-07-29,Phoenix Mercury at San Antonio Silver Stars,Phoenix Mercury,96,San Antonio Silver Stars,98,,0,False
+260728019,2006-07-29,Minnesota Lynx at Chicago Sky,Minnesota Lynx,65,Chicago Sky,83,,0,False
+260729001,2006-07-29,New York Liberty at Charlotte Sting,New York Liberty,85,Charlotte Sting,80,,0,False
+260729005,2006-07-29,Washington Mystics at Indiana Fever,Washington Mystics,74,Indiana Fever,67,,0,False
+260730009,2006-07-30,Minnesota Lynx at New York Liberty,Minnesota Lynx,69,New York Liberty,78,Madison Square Garden,0,False
+260730011,2006-07-30,Houston Comets at Phoenix Mercury,Houston Comets,82,Phoenix Mercury,80,,0,False
+260730016,2006-07-30,Charlotte Sting at Washington Mystics,Charlotte Sting,73,Washington Mystics,78,,0,False
+260730018,2006-07-30,San Antonio Silver Stars at Connecticut Sun,San Antonio Silver Stars,65,Connecticut Sun,72,Mohegan Sun Arena,0,False
+260730019,2006-07-30,Indiana Fever at Chicago Sky,Indiana Fever,69,Chicago Sky,64,,0,False
+260730013,2006-07-31,Detroit Shock at Sacramento Monarchs,Detroit Shock,61,Sacramento Monarchs,94,,0,False
+260730014,2006-07-31,Los Angeles Sparks at Seattle Storm,Los Angeles Sparks,71,Seattle Storm,70,KeyArena,0,False
+260801016,2006-08-01,Los Angeles Sparks at Washington Mystics,Los Angeles Sparks,74,Washington Mystics,84,,0,False
+260801018,2006-08-01,New York Liberty at Connecticut Sun,New York Liberty,52,Connecticut Sun,66,Mohegan Sun Arena,0,False
+260801003,2006-08-02,Indiana Fever at Detroit Shock,Indiana Fever,66,Detroit Shock,70,The Palace of Auburn Hills,0,False
+260801008,2006-08-02,Seattle Storm at Minnesota Lynx,Seattle Storm,77,Minnesota Lynx,75,Target Center,0,False
+260801013,2006-08-02,Houston Comets at Sacramento Monarchs,Houston Comets,62,Sacramento Monarchs,74,,0,False
+260801017,2006-08-02,Charlotte Sting at San Antonio Silver Stars,Charlotte Sting,68,San Antonio Silver Stars,65,,0,False
+260801019,2006-08-02,Phoenix Mercury at Chicago Sky,Phoenix Mercury,90,Chicago Sky,70,,0,False
+260803005,2006-08-03,Minnesota Lynx at Indiana Fever,Minnesota Lynx,59,Indiana Fever,69,,0,False
+260803009,2006-08-03,Detroit Shock at New York Liberty,Detroit Shock,67,New York Liberty,75,Madison Square Garden,0,False
+260803018,2006-08-03,Los Angeles Sparks at Connecticut Sun,Los Angeles Sparks,63,Connecticut Sun,72,Mohegan Sun Arena,0,False
+260803011,2006-08-04,Charlotte Sting at Phoenix Mercury,Charlotte Sting,84,Phoenix Mercury,112,,0,False
+260803014,2006-08-04,Washington Mystics at Seattle Storm,Washington Mystics,78,Seattle Storm,86,KeyArena,0,False
+260803017,2006-08-04,Sacramento Monarchs at San Antonio Silver Stars,Sacramento Monarchs,87,San Antonio Silver Stars,69,,0,False
+260804008,2006-08-05,Houston Comets at Minnesota Lynx,Houston Comets,77,Minnesota Lynx,73,Target Center,0,True
+260804019,2006-08-05,Detroit Shock at Chicago Sky,Detroit Shock,76,Chicago Sky,49,,0,False
+260805005,2006-08-05,San Antonio Silver Stars at Indiana Fever,San Antonio Silver Stars,70,Indiana Fever,76,,0,False
+260805009,2006-08-05,Chicago Sky at New York Liberty,Chicago Sky,69,New York Liberty,80,Madison Square Garden,0,False
+260805011,2006-08-06,Los Angeles Sparks at Phoenix Mercury,Los Angeles Sparks,80,Phoenix Mercury,96,,0,False
+260805013,2006-08-06,Washington Mystics at Sacramento Monarchs,Washington Mystics,95,Sacramento Monarchs,99,,0,True
+260805014,2006-08-06,Charlotte Sting at Seattle Storm,Charlotte Sting,81,Seattle Storm,87,KeyArena,0,False
+260806003,2006-08-06,New York Liberty at Detroit Shock,New York Liberty,53,Detroit Shock,65,The Palace of Auburn Hills,0,False
+260806004,2006-08-06,Connecticut Sun at Houston Comets,Connecticut Sun,86,Houston Comets,67,,0,False
+260806008,2006-08-06,San Antonio Silver Stars at Minnesota Lynx,San Antonio Silver Stars,68,Minnesota Lynx,82,Target Center,0,False
+260808001,2006-08-08,Houston Comets at Charlotte Sting,Houston Comets,57,Charlotte Sting,68,,0,False
+260808003,2006-08-08,Seattle Storm at Detroit Shock,Seattle Storm,81,Detroit Shock,79,The Palace of Auburn Hills,0,False
+260808009,2006-08-08,Indiana Fever at New York Liberty,Indiana Fever,77,New York Liberty,44,Madison Square Garden,0,False
+260808016,2006-08-08,San Antonio Silver Stars at Washington Mystics,San Antonio Silver Stars,79,Washington Mystics,91,,0,False
+260808019,2006-08-08,Connecticut Sun at Chicago Sky,Connecticut Sun,85,Chicago Sky,59,,0,False
+260808011,2006-08-09,Minnesota Lynx at Phoenix Mercury,Minnesota Lynx,68,Phoenix Mercury,99,,0,False
+260809005,2006-08-09,Connecticut Sun at Indiana Fever,Connecticut Sun,71,Indiana Fever,63,,0,False
+260809006,2006-08-09,Sacramento Monarchs at Los Angeles Sparks,Sacramento Monarchs,58,Los Angeles Sparks,69,crypto.com Arena,0,False
+260810003,2006-08-10,Chicago Sky at Detroit Shock,Chicago Sky,48,Detroit Shock,82,The Palace of Auburn Hills,0,False
+260810004,2006-08-11,Phoenix Mercury at Houston Comets,Phoenix Mercury,111,Houston Comets,110,,0,True
+260810013,2006-08-11,Minnesota Lynx at Sacramento Monarchs,Minnesota Lynx,66,Sacramento Monarchs,74,,0,False
+260810017,2006-08-11,Seattle Storm at San Antonio Silver Stars,Seattle Storm,65,San Antonio Silver Stars,75,,0,False
+260811009,2006-08-11,Charlotte Sting at New York Liberty,Charlotte Sting,62,New York Liberty,64,Madison Square Garden,0,False
+260811016,2006-08-11,Detroit Shock at Washington Mystics,Detroit Shock,66,Washington Mystics,78,,0,False
+260811018,2006-08-11,Indiana Fever at Connecticut Sun,Indiana Fever,87,Connecticut Sun,68,Mohegan Sun Arena,0,False
+260812001,2006-08-12,Chicago Sky at Charlotte Sting,Chicago Sky,57,Charlotte Sting,84,,0,False
+260812004,2006-08-12,Seattle Storm at Houston Comets,Seattle Storm,72,Houston Comets,89,,0,False
+260812017,2006-08-13,Phoenix Mercury at San Antonio Silver Stars,Phoenix Mercury,95,San Antonio Silver Stars,93,,0,False
+260813003,2006-08-13,Connecticut Sun at Detroit Shock,Connecticut Sun,65,Detroit Shock,88,The Palace of Auburn Hills,0,False
+260813005,2006-08-13,Chicago Sky at Indiana Fever,Chicago Sky,80,Indiana Fever,73,,0,False
+260813009,2006-08-13,Washington Mystics at New York Liberty,Washington Mystics,81,New York Liberty,93,Madison Square Garden,0,False
+260813006,2006-08-14,Minnesota Lynx at Los Angeles Sparks,Minnesota Lynx,59,Los Angeles Sparks,78,crypto.com Arena,0,False
+260813011,2006-08-14,Sacramento Monarchs at Phoenix Mercury,Sacramento Monarchs,71,Phoenix Mercury,81,,0,False

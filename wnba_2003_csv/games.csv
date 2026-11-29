@@ -1,0 +1,240 @@
+﻿GameID,Date,Name,Away,AwayScore,Home,HomeScore,Venue,Attendance,Overtime
+230522004,2003-05-23,Seattle Storm at Houston Comets,Seattle Storm,64,Houston Comets,75,,0,False
+230522011,2003-05-23,Sacramento Monarchs at Phoenix Mercury,Sacramento Monarchs,65,Phoenix Mercury,56,,0,False
+230523001,2003-05-23,Washington Mystics at Charlotte Sting,Washington Mystics,74,Charlotte Sting,70,,0,False
+230524018,2003-05-24,Los Angeles Sparks at Connecticut Sun,Los Angeles Sparks,82,Connecticut Sun,73,,0,False
+230524008,2003-05-25,Sacramento Monarchs at Minnesota Lynx,Sacramento Monarchs,71,Minnesota Lynx,72,,0,False
+230524011,2003-05-25,Houston Comets at Phoenix Mercury,Houston Comets,69,Phoenix Mercury,62,,0,False
+230524017,2003-05-25,Seattle Storm at San Antonio Silver Stars,Seattle Storm,56,San Antonio Silver Stars,65,,0,False
+230527002,2003-05-28,Los Angeles Sparks at Cleveland Rockers,Los Angeles Sparks,79,Cleveland Rockers,71,,0,False
+230528008,2003-05-29,Los Angeles Sparks at Minnesota Lynx,Los Angeles Sparks,83,Minnesota Lynx,80,,0,False
+230528011,2003-05-29,San Antonio Silver Stars at Phoenix Mercury,San Antonio Silver Stars,50,Phoenix Mercury,51,,0,False
+230529001,2003-05-29,Indiana Fever at Charlotte Sting,Indiana Fever,57,Charlotte Sting,66,,0,False
+230530004,2003-05-31,Connecticut Sun at Houston Comets,Connecticut Sun,91,Houston Comets,83,,0,False
+230530013,2003-05-31,Phoenix Mercury at Sacramento Monarchs,Phoenix Mercury,49,Sacramento Monarchs,69,,0,False
+230530014,2003-05-31,Los Angeles Sparks at Seattle Storm,Los Angeles Sparks,77,Seattle Storm,74,,0,False
+230530017,2003-05-31,Minnesota Lynx at San Antonio Silver Stars,Minnesota Lynx,75,San Antonio Silver Stars,65,,0,False
+230531002,2003-05-31,New York Liberty at Cleveland Rockers,New York Liberty,50,Cleveland Rockers,74,,0,False
+230531003,2003-05-31,Charlotte Sting at Detroit Shock,Charlotte Sting,70,Detroit Shock,67,,0,False
+230531005,2003-05-31,Washington Mystics at Indiana Fever,Washington Mystics,60,Indiana Fever,71,,0,False
+230601008,2003-06-01,Houston Comets at Minnesota Lynx,Houston Comets,64,Minnesota Lynx,68,,0,False
+230601009,2003-06-01,Washington Mystics at New York Liberty,Washington Mystics,57,New York Liberty,70,,0,False
+230601017,2003-06-01,Connecticut Sun at San Antonio Silver Stars,Connecticut Sun,83,San Antonio Silver Stars,64,,0,False
+230603004,2003-06-04,Phoenix Mercury at Houston Comets,Phoenix Mercury,51,Houston Comets,66,,0,False
+230603014,2003-06-04,Sacramento Monarchs at Seattle Storm,Sacramento Monarchs,56,Seattle Storm,70,,0,False
+230604001,2003-06-04,San Antonio Silver Stars at Charlotte Sting,San Antonio Silver Stars,52,Charlotte Sting,67,,0,False
+230605003,2003-06-05,Connecticut Sun at Detroit Shock,Connecticut Sun,89,Detroit Shock,103,,0,False
+230605006,2003-06-06,Sacramento Monarchs at Los Angeles Sparks,Sacramento Monarchs,61,Los Angeles Sparks,63,,0,False
+230605017,2003-06-06,Phoenix Mercury at San Antonio Silver Stars,Phoenix Mercury,55,San Antonio Silver Stars,70,,0,False
+230606001,2003-06-06,Houston Comets at Charlotte Sting,Houston Comets,58,Charlotte Sting,69,,0,False
+230606016,2003-06-06,Cleveland Rockers at Washington Mystics,Cleveland Rockers,63,Washington Mystics,53,,0,False
+230606008,2003-06-07,New York Liberty at Minnesota Lynx,New York Liberty,70,Minnesota Lynx,60,,0,False
+230607002,2003-06-07,Charlotte Sting at Cleveland Rockers,Charlotte Sting,57,Cleveland Rockers,67,,0,False
+230607018,2003-06-07,Houston Comets at Connecticut Sun,Houston Comets,58,Connecticut Sun,65,,0,False
+230607005,2003-06-08,New York Liberty at Indiana Fever,New York Liberty,66,Indiana Fever,86,,0,False
+230607013,2003-06-08,Los Angeles Sparks at Sacramento Monarchs,Los Angeles Sparks,79,Sacramento Monarchs,61,,0,False
+230607014,2003-06-08,Phoenix Mercury at Seattle Storm,Phoenix Mercury,57,Seattle Storm,66,,0,False
+230607017,2003-06-08,Detroit Shock at San Antonio Silver Stars,Detroit Shock,74,San Antonio Silver Stars,55,,0,False
+230610009,2003-06-10,Cleveland Rockers at New York Liberty,Cleveland Rockers,65,New York Liberty,73,,0,False
+230610016,2003-06-10,San Antonio Silver Stars at Washington Mystics,San Antonio Silver Stars,72,Washington Mystics,79,,0,False
+230610004,2003-06-11,Sacramento Monarchs at Houston Comets,Sacramento Monarchs,66,Houston Comets,71,,0,False
+230610006,2003-06-11,Minnesota Lynx at Los Angeles Sparks,Minnesota Lynx,75,Los Angeles Sparks,76,,0,False
+230610014,2003-06-11,Indiana Fever at Seattle Storm,Indiana Fever,51,Seattle Storm,78,,0,False
+230612011,2003-06-12,Charlotte Sting at Phoenix Mercury,Charlotte Sting,58,Phoenix Mercury,50,,0,False
+230612006,2003-06-13,Indiana Fever at Los Angeles Sparks,Indiana Fever,66,Los Angeles Sparks,74,,0,False
+230612013,2003-06-13,Minnesota Lynx at Sacramento Monarchs,Minnesota Lynx,55,Sacramento Monarchs,68,,0,False
+230613018,2003-06-13,Washington Mystics at Connecticut Sun,Washington Mystics,70,Connecticut Sun,84,,0,False
+230614002,2003-06-14,Connecticut Sun at Cleveland Rockers,Connecticut Sun,56,Cleveland Rockers,84,,0,False
+230614009,2003-06-14,Los Angeles Sparks at New York Liberty,Los Angeles Sparks,67,New York Liberty,60,,0,False
+230614016,2003-06-14,Detroit Shock at Washington Mystics,Detroit Shock,93,Washington Mystics,56,,0,False
+230614011,2003-06-15,Houston Comets at Phoenix Mercury,Houston Comets,61,Phoenix Mercury,76,,0,False
+230614013,2003-06-15,Indiana Fever at Sacramento Monarchs,Indiana Fever,79,Sacramento Monarchs,67,,0,False
+230614014,2003-06-15,Minnesota Lynx at Seattle Storm,Minnesota Lynx,77,Seattle Storm,72,,0,False
+230614017,2003-06-15,Charlotte Sting at San Antonio Silver Stars,Charlotte Sting,52,San Antonio Silver Stars,62,,0,False
+230617003,2003-06-17,Los Angeles Sparks at Detroit Shock,Los Angeles Sparks,78,Detroit Shock,87,,0,False
+230617009,2003-06-17,Sacramento Monarchs at New York Liberty,Sacramento Monarchs,61,New York Liberty,70,,0,False
+230617011,2003-06-17,Seattle Storm at Phoenix Mercury,Seattle Storm,61,Phoenix Mercury,60,,0,False
+230617005,2003-06-18,Charlotte Sting at Indiana Fever,Charlotte Sting,60,Indiana Fever,71,,0,False
+230617008,2003-06-18,Houston Comets at Minnesota Lynx,Houston Comets,77,Minnesota Lynx,68,,0,False
+230618016,2003-06-18,Sacramento Monarchs at Washington Mystics,Sacramento Monarchs,69,Washington Mystics,61,,0,False
+230618018,2003-06-18,Cleveland Rockers at Connecticut Sun,Cleveland Rockers,57,Connecticut Sun,70,,0,False
+230619006,2003-06-20,Seattle Storm at Los Angeles Sparks,Seattle Storm,69,Los Angeles Sparks,67,,0,False
+230620001,2003-06-20,Minnesota Lynx at Charlotte Sting,Minnesota Lynx,72,Charlotte Sting,76,,0,False
+230620002,2003-06-20,Washington Mystics at Cleveland Rockers,Washington Mystics,74,Cleveland Rockers,79,,0,False
+230620003,2003-06-20,New York Liberty at Detroit Shock,New York Liberty,83,Detroit Shock,88,,18765,False
+230620005,2003-06-21,Connecticut Sun at Indiana Fever,Connecticut Sun,74,Indiana Fever,84,,0,False
+230620017,2003-06-21,Houston Comets at San Antonio Silver Stars,Houston Comets,69,San Antonio Silver Stars,76,,0,False
+230621004,2003-06-22,Cleveland Rockers at Houston Comets,Cleveland Rockers,62,Houston Comets,63,,0,False
+230621008,2003-06-22,Indiana Fever at Minnesota Lynx,Indiana Fever,58,Minnesota Lynx,66,,0,False
+230621011,2003-06-22,Los Angeles Sparks at Phoenix Mercury,Los Angeles Sparks,54,Phoenix Mercury,48,,0,False
+230621013,2003-06-22,Seattle Storm at Sacramento Monarchs,Seattle Storm,64,Sacramento Monarchs,69,,0,False
+230622009,2003-06-22,Charlotte Sting at New York Liberty,Charlotte Sting,57,New York Liberty,69,,0,False
+230622018,2003-06-22,Detroit Shock at Connecticut Sun,Detroit Shock,82,Connecticut Sun,73,,0,False
+230622014,2003-06-23,San Antonio Silver Stars at Seattle Storm,San Antonio Silver Stars,53,Seattle Storm,93,,0,False
+230624003,2003-06-24,Indiana Fever at Detroit Shock,Indiana Fever,60,Detroit Shock,68,,0,False
+230624016,2003-06-24,Connecticut Sun at Washington Mystics,Connecticut Sun,65,Washington Mystics,63,,0,False
+230624004,2003-06-25,Los Angeles Sparks at Houston Comets,Los Angeles Sparks,71,Houston Comets,62,,0,False
+230624013,2003-06-25,San Antonio Silver Stars at Sacramento Monarchs,San Antonio Silver Stars,60,Sacramento Monarchs,57,,0,False
+230625001,2003-06-25,Cleveland Rockers at Charlotte Sting,Cleveland Rockers,50,Charlotte Sting,61,,0,False
+230625009,2003-06-25,Phoenix Mercury at New York Liberty,Phoenix Mercury,64,New York Liberty,70,,0,False
+230626017,2003-06-26,Los Angeles Sparks at San Antonio Silver Stars,Los Angeles Sparks,67,San Antonio Silver Stars,58,,0,False
+230626018,2003-06-26,Indiana Fever at Connecticut Sun,Indiana Fever,94,Connecticut Sun,90,,0,False
+230627002,2003-06-27,Seattle Storm at Cleveland Rockers,Seattle Storm,71,Cleveland Rockers,59,,0,False
+230627009,2003-06-27,Detroit Shock at New York Liberty,Detroit Shock,75,New York Liberty,69,,0,False
+230627008,2003-06-28,Phoenix Mercury at Minnesota Lynx,Phoenix Mercury,59,Minnesota Lynx,67,,0,False
+230628001,2003-06-28,Connecticut Sun at Charlotte Sting,Connecticut Sun,55,Charlotte Sting,69,,0,False
+230628003,2003-06-28,Phoenix Mercury at Detroit Shock,Phoenix Mercury,68,Detroit Shock,65,,0,False
+230628004,2003-06-28,San Antonio Silver Stars at Houston Comets,San Antonio Silver Stars,49,Houston Comets,64,,0,False
+230628005,2003-06-29,Seattle Storm at Indiana Fever,Seattle Storm,70,Indiana Fever,79,,0,False
+230628006,2003-06-29,Sacramento Monarchs at Los Angeles Sparks,Sacramento Monarchs,69,Los Angeles Sparks,60,,0,False
+230629002,2003-06-29,Indiana Fever at Cleveland Rockers,Indiana Fever,53,Cleveland Rockers,66,,0,False
+230629016,2003-06-29,Minnesota Lynx at Washington Mystics,Minnesota Lynx,59,Washington Mystics,50,,0,False
+230630001,2003-06-30,Seattle Storm at Charlotte Sting,Seattle Storm,83,Charlotte Sting,71,,0,False
+230701003,2003-07-01,San Antonio Silver Stars at Detroit Shock,San Antonio Silver Stars,88,Detroit Shock,99,,0,False
+230701004,2003-07-01,Minnesota Lynx at Houston Comets,Minnesota Lynx,69,Houston Comets,71,,0,False
+230701009,2003-07-02,Connecticut Sun at New York Liberty,Connecticut Sun,64,New York Liberty,90,,0,False
+230702018,2003-07-02,Cleveland Rockers at Connecticut Sun,Cleveland Rockers,57,Connecticut Sun,64,,0,False
+230702005,2003-07-03,Phoenix Mercury at Indiana Fever,Phoenix Mercury,68,Indiana Fever,79,,0,False
+230702013,2003-07-03,Washington Mystics at Sacramento Monarchs,Washington Mystics,62,Sacramento Monarchs,83,,0,False
+230703003,2003-07-03,Charlotte Sting at Detroit Shock,Charlotte Sting,92,Detroit Shock,79,,0,False
+230703014,2003-07-04,Washington Mystics at Seattle Storm,Washington Mystics,72,Seattle Storm,76,,0,False
+230704018,2003-07-04,Sacramento Monarchs at Connecticut Sun,Sacramento Monarchs,67,Connecticut Sun,69,,0,False
+230705001,2003-07-05,Sacramento Monarchs at Charlotte Sting,Sacramento Monarchs,65,Charlotte Sting,67,,0,False
+230705004,2003-07-06,Washington Mystics at Houston Comets,Washington Mystics,54,Houston Comets,76,,0,False
+230705006,2003-07-06,Seattle Storm at Los Angeles Sparks,Seattle Storm,75,Los Angeles Sparks,84,,0,False
+230705008,2003-07-06,Cleveland Rockers at Minnesota Lynx,Cleveland Rockers,79,Minnesota Lynx,71,,0,False
+230705017,2003-07-06,Phoenix Mercury at San Antonio Silver Stars,Phoenix Mercury,70,San Antonio Silver Stars,81,,0,False
+230706005,2003-07-06,Detroit Shock at Indiana Fever,Detroit Shock,54,Indiana Fever,85,,0,False
+230706018,2003-07-06,New York Liberty at Connecticut Sun,New York Liberty,58,Connecticut Sun,62,,0,False
+230707016,2003-07-07,Charlotte Sting at Washington Mystics,Charlotte Sting,62,Washington Mystics,56,,0,False
+230707006,2003-07-08,Cleveland Rockers at Los Angeles Sparks,Cleveland Rockers,75,Los Angeles Sparks,81,,0,False
+230708003,2003-07-08,Connecticut Sun at Detroit Shock,Connecticut Sun,50,Detroit Shock,66,,0,False
+230708004,2003-07-09,Indiana Fever at Houston Comets,Indiana Fever,56,Houston Comets,60,,0,False
+230708008,2003-07-09,Sacramento Monarchs at Minnesota Lynx,Sacramento Monarchs,59,Minnesota Lynx,77,,0,False
+230709016,2003-07-10,Los Angeles Sparks at Washington Mystics,Los Angeles Sparks,97,Washington Mystics,91,,0,False
+230710001,2003-07-10,Detroit Shock at Charlotte Sting,Detroit Shock,58,Charlotte Sting,65,,0,False
+230710011,2003-07-10,Cleveland Rockers at Phoenix Mercury,Cleveland Rockers,68,Phoenix Mercury,67,,0,False
+230710013,2003-07-10,San Antonio Silver Stars at Sacramento Monarchs,San Antonio Silver Stars,76,Sacramento Monarchs,89,,0,False
+230710005,2003-07-11,New York Liberty at Indiana Fever,New York Liberty,69,Indiana Fever,76,,0,False
+230710008,2003-07-11,Connecticut Sun at Minnesota Lynx,Connecticut Sun,75,Minnesota Lynx,83,,0,False
+230712098,2003-07-12,Western Conf West at Eastern Conf East,WEST,84,EAST,75,,0,False
+230715002,2003-07-15,Sacramento Monarchs at Cleveland Rockers,Sacramento Monarchs,66,Cleveland Rockers,57,,0,False
+230715009,2003-07-15,Washington Mystics at New York Liberty,Washington Mystics,77,New York Liberty,64,,0,False
+230715006,2003-07-16,Phoenix Mercury at Los Angeles Sparks,Phoenix Mercury,77,Los Angeles Sparks,80,,0,False
+230715014,2003-07-16,Houston Comets at Seattle Storm,Houston Comets,55,Seattle Storm,69,,0,False
+230716008,2003-07-16,San Antonio Silver Stars at Minnesota Lynx,San Antonio Silver Stars,78,Minnesota Lynx,85,,0,False
+230716005,2003-07-17,Detroit Shock at Indiana Fever,Detroit Shock,70,Indiana Fever,68,,0,False
+230717002,2003-07-17,Minnesota Lynx at Cleveland Rockers,Minnesota Lynx,61,Cleveland Rockers,70,,0,False
+230717016,2003-07-17,Charlotte Sting at Washington Mystics,Charlotte Sting,60,Washington Mystics,68,,0,False
+230717017,2003-07-18,Sacramento Monarchs at San Antonio Silver Stars,Sacramento Monarchs,62,San Antonio Silver Stars,60,,0,False
+230717018,2003-07-18,Seattle Storm at Connecticut Sun,Seattle Storm,67,Connecticut Sun,65,,0,False
+230718003,2003-07-18,Seattle Storm at Detroit Shock,Seattle Storm,61,Detroit Shock,74,,0,False
+230718009,2003-07-18,Charlotte Sting at New York Liberty,Charlotte Sting,48,New York Liberty,56,,0,False
+230718006,2003-07-19,Houston Comets at Los Angeles Sparks,Houston Comets,79,Los Angeles Sparks,74,,0,False
+230719002,2003-07-19,Detroit Shock at Cleveland Rockers,Detroit Shock,58,Cleveland Rockers,57,,0,False
+230719011,2003-07-20,Connecticut Sun at Phoenix Mercury,Connecticut Sun,75,Phoenix Mercury,67,,0,False
+230719013,2003-07-20,Houston Comets at Sacramento Monarchs,Houston Comets,74,Sacramento Monarchs,71,,0,False
+230719017,2003-07-20,Washington Mystics at San Antonio Silver Stars,Washington Mystics,85,San Antonio Silver Stars,77,,0,False
+230720001,2003-07-20,Cleveland Rockers at Charlotte Sting,Cleveland Rockers,59,Charlotte Sting,57,,0,False
+230720008,2003-07-20,Seattle Storm at Minnesota Lynx,Seattle Storm,58,Minnesota Lynx,69,,0,False
+230720009,2003-07-20,Indiana Fever at New York Liberty,Indiana Fever,65,New York Liberty,73,,0,False
+230720006,2003-07-21,Connecticut Sun at Los Angeles Sparks,Connecticut Sun,76,Los Angeles Sparks,73,,0,False
+230722003,2003-07-22,Cleveland Rockers at Detroit Shock,Cleveland Rockers,71,Detroit Shock,74,,0,False
+230722006,2003-07-22,Washington Mystics at Los Angeles Sparks,Washington Mystics,73,Los Angeles Sparks,77,,0,False
+230723014,2003-07-23,New York Liberty at Seattle Storm,New York Liberty,65,Seattle Storm,75,,0,False
+230723018,2003-07-23,Minnesota Lynx at Connecticut Sun,Minnesota Lynx,70,Connecticut Sun,84,,0,False
+230723005,2003-07-24,San Antonio Silver Stars at Indiana Fever,San Antonio Silver Stars,47,Indiana Fever,81,,0,False
+230724001,2003-07-24,Detroit Shock at Charlotte Sting,Detroit Shock,61,Charlotte Sting,67,,0,False
+230724006,2003-07-24,Phoenix Mercury at Los Angeles Sparks,Phoenix Mercury,65,Los Angeles Sparks,82,,0,False
+230724013,2003-07-25,New York Liberty at Sacramento Monarchs,New York Liberty,53,Sacramento Monarchs,67,,0,False
+230724016,2003-07-25,Indiana Fever at Washington Mystics,Indiana Fever,80,Washington Mystics,75,,0,False
+230725008,2003-07-26,San Antonio Silver Stars at Minnesota Lynx,San Antonio Silver Stars,54,Minnesota Lynx,81,,0,False
+230725014,2003-07-26,Phoenix Mercury at Seattle Storm,Phoenix Mercury,53,Seattle Storm,82,,0,False
+230726002,2003-07-26,Washington Mystics at Cleveland Rockers,Washington Mystics,78,Cleveland Rockers,89,,0,False
+230726004,2003-07-26,New York Liberty at Houston Comets,New York Liberty,53,Houston Comets,61,,0,False
+230726018,2003-07-26,Charlotte Sting at Connecticut Sun,Charlotte Sting,70,Connecticut Sun,74,,0,False
+230726005,2003-07-27,Minnesota Lynx at Indiana Fever,Minnesota Lynx,70,Indiana Fever,65,,0,False
+230726013,2003-07-27,Seattle Storm at Sacramento Monarchs,Seattle Storm,63,Sacramento Monarchs,76,,0,False
+230727003,2003-07-27,Washington Mystics at Detroit Shock,Washington Mystics,71,Detroit Shock,81,,0,False
+230727017,2003-07-27,Cleveland Rockers at San Antonio Silver Stars,Cleveland Rockers,55,San Antonio Silver Stars,64,,0,False
+230729002,2003-07-29,Detroit Shock at Cleveland Rockers,Detroit Shock,77,Cleveland Rockers,65,,0,False
+230729016,2003-07-29,Indiana Fever at Washington Mystics,Indiana Fever,92,Washington Mystics,91,,0,False
+230729004,2003-07-30,Minnesota Lynx at Houston Comets,Minnesota Lynx,58,Houston Comets,73,,0,False
+230729011,2003-07-30,New York Liberty at Phoenix Mercury,New York Liberty,59,Phoenix Mercury,66,,0,False
+230730006,2003-07-30,San Antonio Silver Stars at Los Angeles Sparks,San Antonio Silver Stars,70,Los Angeles Sparks,62,,0,False
+230731013,2003-08-01,Los Angeles Sparks at Sacramento Monarchs,Los Angeles Sparks,75,Sacramento Monarchs,83,,0,False
+230731014,2003-08-01,Charlotte Sting at Seattle Storm,Charlotte Sting,54,Seattle Storm,69,,0,False
+230801002,2003-08-01,Phoenix Mercury at Cleveland Rockers,Phoenix Mercury,56,Cleveland Rockers,73,,0,False
+230801009,2003-08-01,Detroit Shock at New York Liberty,Detroit Shock,62,New York Liberty,60,,0,False
+230801018,2003-08-01,Washington Mystics at Connecticut Sun,Washington Mystics,48,Connecticut Sun,45,,0,False
+230801017,2003-08-02,Houston Comets at San Antonio Silver Stars,Houston Comets,53,San Antonio Silver Stars,63,,0,False
+230802003,2003-08-02,Indiana Fever at Detroit Shock,Indiana Fever,58,Detroit Shock,72,,0,False
+230802004,2003-08-03,San Antonio Silver Stars at Houston Comets,San Antonio Silver Stars,55,Houston Comets,64,,0,False
+230802006,2003-08-03,Charlotte Sting at Los Angeles Sparks,Charlotte Sting,84,Los Angeles Sparks,73,,0,False
+230802008,2003-08-03,Seattle Storm at Minnesota Lynx,Seattle Storm,71,Minnesota Lynx,73,,0,False
+230803009,2003-08-03,Cleveland Rockers at New York Liberty,Cleveland Rockers,48,New York Liberty,60,,0,False
+230803016,2003-08-03,Phoenix Mercury at Washington Mystics,Phoenix Mercury,70,Washington Mystics,69,,0,False
+230803018,2003-08-03,Indiana Fever at Connecticut Sun,Indiana Fever,55,Connecticut Sun,66,,0,False
+230803013,2003-08-04,Charlotte Sting at Sacramento Monarchs,Charlotte Sting,60,Sacramento Monarchs,76,,0,False
+230804008,2003-08-05,Phoenix Mercury at Minnesota Lynx,Phoenix Mercury,56,Minnesota Lynx,61,,0,False
+230805009,2003-08-05,San Antonio Silver Stars at New York Liberty,San Antonio Silver Stars,60,New York Liberty,69,,0,False
+230805004,2003-08-06,Sacramento Monarchs at Houston Comets,Sacramento Monarchs,47,Houston Comets,74,,0,False
+230805018,2003-08-06,Detroit Shock at Connecticut Sun,Detroit Shock,78,Connecticut Sun,61,,0,False
+230806016,2003-08-06,Detroit Shock at Washington Mystics,Detroit Shock,81,Washington Mystics,92,,0,False
+230806011,2003-08-07,Minnesota Lynx at Phoenix Mercury,Minnesota Lynx,49,Phoenix Mercury,56,,0,False
+230806014,2003-08-07,Los Angeles Sparks at Seattle Storm,Los Angeles Sparks,56,Seattle Storm,92,,0,False
+230807001,2003-08-07,New York Liberty at Charlotte Sting,New York Liberty,54,Charlotte Sting,65,,0,False
+230807005,2003-08-08,Houston Comets at Indiana Fever,Houston Comets,68,Indiana Fever,55,,0,False
+230807017,2003-08-08,Sacramento Monarchs at San Antonio Silver Stars,Sacramento Monarchs,86,San Antonio Silver Stars,61,,0,False
+230808003,2003-08-08,Houston Comets at Detroit Shock,Houston Comets,66,Detroit Shock,56,,0,False
+230808011,2003-08-09,Los Angeles Sparks at Phoenix Mercury,Los Angeles Sparks,67,Phoenix Mercury,64,,0,False
+230808014,2003-08-09,Minnesota Lynx at Seattle Storm,Minnesota Lynx,65,Seattle Storm,68,,0,False
+230809001,2003-08-09,Connecticut Sun at Charlotte Sting,Connecticut Sun,68,Charlotte Sting,69,,0,False
+230809016,2003-08-09,New York Liberty at Washington Mystics,New York Liberty,65,Washington Mystics,56,,0,False
+230809005,2003-08-10,Cleveland Rockers at Indiana Fever,Cleveland Rockers,66,Indiana Fever,62,,0,False
+230809013,2003-08-10,Minnesota Lynx at Sacramento Monarchs,Minnesota Lynx,77,Sacramento Monarchs,73,,0,False
+230809017,2003-08-10,Los Angeles Sparks at San Antonio Silver Stars,Los Angeles Sparks,52,San Antonio Silver Stars,69,,0,False
+230810002,2003-08-10,Indiana Fever at Cleveland Rockers,Indiana Fever,67,Cleveland Rockers,71,,0,False
+230810003,2003-08-10,New York Liberty at Detroit Shock,New York Liberty,87,Detroit Shock,90,,0,False
+230810004,2003-08-11,Phoenix Mercury at Houston Comets,Phoenix Mercury,46,Houston Comets,69,,0,False
+230812018,2003-08-12,New York Liberty at Connecticut Sun,New York Liberty,74,Connecticut Sun,73,,0,False
+230812005,2003-08-13,Washington Mystics at Indiana Fever,Washington Mystics,84,Indiana Fever,80,,0,False
+230812014,2003-08-13,San Antonio Silver Stars at Seattle Storm,San Antonio Silver Stars,87,Seattle Storm,77,,0,False
+230813011,2003-08-14,Detroit Shock at Phoenix Mercury,Detroit Shock,78,Phoenix Mercury,76,,0,False
+230814001,2003-08-14,Washington Mystics at Charlotte Sting,Washington Mystics,76,Charlotte Sting,69,,0,False
+230814008,2003-08-15,Los Angeles Sparks at Minnesota Lynx,Los Angeles Sparks,87,Minnesota Lynx,83,,0,False
+230815011,2003-08-16,Seattle Storm at Phoenix Mercury,Seattle Storm,50,Phoenix Mercury,64,,0,False
+230815013,2003-08-16,Detroit Shock at Sacramento Monarchs,Detroit Shock,63,Sacramento Monarchs,75,,0,False
+230816004,2003-08-16,Los Angeles Sparks at Houston Comets,Los Angeles Sparks,64,Houston Comets,63,,0,False
+230816009,2003-08-16,Connecticut Sun at New York Liberty,Connecticut Sun,84,New York Liberty,71,,0,False
+230816016,2003-08-16,Cleveland Rockers at Washington Mystics,Cleveland Rockers,72,Washington Mystics,68,,0,False
+230816005,2003-08-17,Charlotte Sting at Indiana Fever,Charlotte Sting,63,Indiana Fever,69,,0,False
+230816011,2003-08-17,Sacramento Monarchs at Phoenix Mercury,Sacramento Monarchs,65,Phoenix Mercury,61,,0,False
+230816017,2003-08-17,Minnesota Lynx at San Antonio Silver Stars,Minnesota Lynx,73,San Antonio Silver Stars,64,,0,False
+230817002,2003-08-17,New York Liberty at Cleveland Rockers,New York Liberty,71,Cleveland Rockers,54,,0,False
+230817014,2003-08-18,Detroit Shock at Seattle Storm,Detroit Shock,95,Seattle Storm,86,,0,False
+230818009,2003-08-18,Houston Comets at New York Liberty,Houston Comets,64,New York Liberty,67,,0,False
+230819002,2003-08-19,Connecticut Sun at Cleveland Rockers,Connecticut Sun,52,Cleveland Rockers,69,,0,False
+230819004,2003-08-20,Seattle Storm at Houston Comets,Seattle Storm,47,Houston Comets,52,,0,False
+230820001,2003-08-20,Indiana Fever at Charlotte Sting,Indiana Fever,50,Charlotte Sting,80,,0,False
+230820011,2003-08-21,Minnesota Lynx at Phoenix Mercury,Minnesota Lynx,69,Phoenix Mercury,66,,0,False
+230820017,2003-08-21,Seattle Storm at San Antonio Silver Stars,Seattle Storm,70,San Antonio Silver Stars,78,,0,False
+230821003,2003-08-22,Cleveland Rockers at Detroit Shock,Cleveland Rockers,56,Detroit Shock,71,The Palace of Auburn Hills,0,False
+230821006,2003-08-22,Minnesota Lynx at Los Angeles Sparks,Minnesota Lynx,65,Los Angeles Sparks,88,,0,False
+230821013,2003-08-22,Houston Comets at Sacramento Monarchs,Houston Comets,54,Sacramento Monarchs,62,,0,False
+230821016,2003-08-22,New York Liberty at Washington Mystics,New York Liberty,65,Washington Mystics,60,,0,False
+230822009,2003-08-22,Indiana Fever at New York Liberty,Indiana Fever,64,New York Liberty,51,,0,False
+230822018,2003-08-22,Charlotte Sting at Connecticut Sun,Charlotte Sting,55,Connecticut Sun,63,,0,False
+230822011,2003-08-23,San Antonio Silver Stars at Phoenix Mercury,San Antonio Silver Stars,62,Phoenix Mercury,89,,0,False
+230823016,2003-08-23,Connecticut Sun at Washington Mystics,Connecticut Sun,74,Washington Mystics,67,,0,False
+230823005,2003-08-24,Cleveland Rockers at Indiana Fever,Cleveland Rockers,46,Indiana Fever,59,,0,False
+230823006,2003-08-24,San Antonio Silver Stars at Los Angeles Sparks,San Antonio Silver Stars,70,Los Angeles Sparks,83,,0,False
+230823008,2003-08-24,Detroit Shock at Minnesota Lynx,Detroit Shock,86,Minnesota Lynx,77,,0,False
+230823013,2003-08-24,Phoenix Mercury at Sacramento Monarchs,Phoenix Mercury,54,Sacramento Monarchs,61,,0,False
+230823014,2003-08-24,Houston Comets at Seattle Storm,Houston Comets,64,Seattle Storm,71,,0,False
+230824001,2003-08-24,New York Liberty at Charlotte Sting,New York Liberty,59,Charlotte Sting,61,,0,False
+230825002,2003-08-25,Charlotte Sting at Cleveland Rockers,Charlotte Sting,66,Cleveland Rockers,75,,0,False
+230825003,2003-08-25,Washington Mystics at Detroit Shock,Washington Mystics,60,Detroit Shock,68,,0,False
+230825005,2003-08-26,Connecticut Sun at Indiana Fever,Connecticut Sun,72,Indiana Fever,62,,0,False
+230825006,2003-08-26,Houston Comets at Los Angeles Sparks,Houston Comets,64,Los Angeles Sparks,67,,0,False
+230825014,2003-08-26,Sacramento Monarchs at Seattle Storm,Sacramento Monarchs,57,Seattle Storm,70,,0,False

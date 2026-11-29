@@ -1,0 +1,239 @@
+﻿GameID,Date,Name,Away,AwayScore,Home,HomeScore,Venue,Attendance,Overtime
+280517003,2008-05-17,Houston Comets at Detroit Shock,Houston Comets,66,Detroit Shock,85,The Palace of Auburn Hills,0,False
+280517005,2008-05-17,Washington Mystics at Indiana Fever,Washington Mystics,53,Indiana Fever,64,,0,False
+280517011,2008-05-17,Los Angeles Sparks at Phoenix Mercury,Los Angeles Sparks,99,Phoenix Mercury,94,,0,False
+280517018,2008-05-17,Atlanta Dream at Connecticut Sun,Atlanta Dream,67,Connecticut Sun,100,Mohegan Sun Arena,0,False
+280517013,2008-05-18,San Antonio Silver Stars at Sacramento Monarchs,San Antonio Silver Stars,64,Sacramento Monarchs,73,,0,False
+280517014,2008-05-18,Chicago Sky at Seattle Storm,Chicago Sky,61,Seattle Storm,67,KeyArena,0,False
+280518008,2008-05-18,Detroit Shock at Minnesota Lynx,Detroit Shock,70,Minnesota Lynx,84,Target Center,0,False
+280518009,2008-05-18,Connecticut Sun at New York Liberty,Connecticut Sun,77,New York Liberty,63,Madison Square Garden,0,False
+280520014,2008-05-21,Sacramento Monarchs at Seattle Storm,Sacramento Monarchs,62,Seattle Storm,74,KeyArena,0,False
+280520017,2008-05-21,Phoenix Mercury at San Antonio Silver Stars,Phoenix Mercury,76,San Antonio Silver Stars,81,,0,False
+280521003,2008-05-21,Indiana Fever at Detroit Shock,Indiana Fever,71,Detroit Shock,76,The Palace of Auburn Hills,0,False
+280522009,2008-05-22,Washington Mystics at New York Liberty,Washington Mystics,60,New York Liberty,79,Madison Square Garden,0,False
+280522011,2008-05-23,Seattle Storm at Phoenix Mercury,Seattle Storm,87,Phoenix Mercury,83,,0,False
+280522019,2008-05-23,Sacramento Monarchs at Chicago Sky,Sacramento Monarchs,77,Chicago Sky,87,,0,False
+280523020,2008-05-23,Detroit Shock at Atlanta Dream,Detroit Shock,88,Atlanta Dream,76,,0,False
+280524017,2008-05-24,Seattle Storm at San Antonio Silver Stars,Seattle Storm,72,San Antonio Silver Stars,87,,0,False
+280524018,2008-05-24,Sacramento Monarchs at Connecticut Sun,Sacramento Monarchs,64,Connecticut Sun,87,Mohegan Sun Arena,0,False
+280525003,2008-05-25,New York Liberty at Detroit Shock,New York Liberty,62,Detroit Shock,72,The Palace of Auburn Hills,0,False
+280525016,2008-05-25,Houston Comets at Washington Mystics,Houston Comets,66,Washington Mystics,69,,0,False
+280525020,2008-05-25,Los Angeles Sparks at Atlanta Dream,Los Angeles Sparks,74,Atlanta Dream,56,,0,False
+280527016,2008-05-27,Atlanta Dream at Washington Mystics,Atlanta Dream,74,Washington Mystics,80,,0,False
+280527018,2008-05-27,Indiana Fever at Connecticut Sun,Indiana Fever,75,Connecticut Sun,46,Mohegan Sun Arena,0,False
+280527004,2008-05-28,Minnesota Lynx at Houston Comets,Minnesota Lynx,98,Houston Comets,92,,0,True
+280529005,2008-05-29,Los Angeles Sparks at Indiana Fever,Los Angeles Sparks,78,Indiana Fever,82,,0,True
+280529019,2008-05-30,Minnesota Lynx at Chicago Sky,Minnesota Lynx,75,Chicago Sky,69,,0,False
+280530018,2008-05-30,New York Liberty at Connecticut Sun,New York Liberty,84,Connecticut Sun,89,Mohegan Sun Arena,0,False
+280530013,2008-05-31,Houston Comets at Sacramento Monarchs,Houston Comets,66,Sacramento Monarchs,73,,0,False
+280530014,2008-05-31,San Antonio Silver Stars at Seattle Storm,San Antonio Silver Stars,57,Seattle Storm,78,KeyArena,0,False
+280531005,2008-05-31,Detroit Shock at Indiana Fever,Detroit Shock,74,Indiana Fever,65,,0,False
+280531016,2008-05-31,Los Angeles Sparks at Washington Mystics,Los Angeles Sparks,70,Washington Mystics,59,,0,False
+280531008,2008-06-01,Phoenix Mercury at Minnesota Lynx,Phoenix Mercury,83,Minnesota Lynx,94,Target Center,0,False
+280601019,2008-06-01,Connecticut Sun at Chicago Sky,Connecticut Sun,75,Chicago Sky,73,,0,False
+280601014,2008-06-02,Houston Comets at Seattle Storm,Houston Comets,63,Seattle Storm,64,KeyArena,0,False
+280603009,2008-06-03,Seattle Storm at New York Liberty,Seattle Storm,63,New York Liberty,77,Madison Square Garden,0,False
+280603020,2008-06-03,Minnesota Lynx at Atlanta Dream,Minnesota Lynx,85,Atlanta Dream,81,,0,False
+280603004,2008-06-04,San Antonio Silver Stars at Houston Comets,San Antonio Silver Stars,72,Houston Comets,75,,7059,False
+280603011,2008-06-04,Washington Mystics at Phoenix Mercury,Washington Mystics,93,Phoenix Mercury,98,,0,False
+280603019,2008-06-04,Los Angeles Sparks at Chicago Sky,Los Angeles Sparks,81,Chicago Sky,77,,0,True
+280604003,2008-06-04,Seattle Storm at Detroit Shock,Seattle Storm,67,Detroit Shock,77,The Palace of Auburn Hills,0,False
+280606009,2008-06-06,Houston Comets at New York Liberty,Houston Comets,73,New York Liberty,81,Madison Square Garden,0,False
+280606018,2008-06-06,Minnesota Lynx at Connecticut Sun,Minnesota Lynx,77,Connecticut Sun,78,Mohegan Sun Arena,0,False
+280606020,2008-06-06,Chicago Sky at Atlanta Dream,Chicago Sky,86,Atlanta Dream,72,,0,False
+280606006,2008-06-07,Phoenix Mercury at Los Angeles Sparks,Phoenix Mercury,85,Los Angeles Sparks,79,crypto.com Arena,0,False
+280606013,2008-06-07,Detroit Shock at Sacramento Monarchs,Detroit Shock,84,Sacramento Monarchs,70,,0,False
+280606017,2008-06-07,Washington Mystics at San Antonio Silver Stars,Washington Mystics,52,San Antonio Silver Stars,63,,0,False
+280607005,2008-06-07,Houston Comets at Indiana Fever,Houston Comets,75,Indiana Fever,84,,0,False
+280607014,2008-06-08,Detroit Shock at Seattle Storm,Detroit Shock,67,Seattle Storm,75,KeyArena,0,False
+280607019,2008-06-08,Atlanta Dream at Chicago Sky,Atlanta Dream,70,Chicago Sky,91,,0,False
+280608008,2008-06-08,San Antonio Silver Stars at Minnesota Lynx,San Antonio Silver Stars,78,Minnesota Lynx,90,Target Center,0,False
+280608009,2008-06-08,Sacramento Monarchs at New York Liberty,Sacramento Monarchs,70,New York Liberty,63,Madison Square Garden,0,False
+280608018,2008-06-08,Washington Mystics at Connecticut Sun,Washington Mystics,79,Connecticut Sun,87,Mohegan Sun Arena,0,False
+280610008,2008-06-10,Connecticut Sun at Minnesota Lynx,Connecticut Sun,75,Minnesota Lynx,66,Target Center,0,False
+280611016,2008-06-11,Sacramento Monarchs at Washington Mystics,Sacramento Monarchs,79,Washington Mystics,76,,0,False
+280611020,2008-06-11,New York Liberty at Atlanta Dream,New York Liberty,81,Atlanta Dream,77,,0,False
+280611006,2008-06-12,Detroit Shock at Los Angeles Sparks,Detroit Shock,73,Los Angeles Sparks,80,crypto.com Arena,0,False
+280611014,2008-06-12,Phoenix Mercury at Seattle Storm,Phoenix Mercury,77,Seattle Storm,83,KeyArena,0,False
+280611017,2008-06-12,Indiana Fever at San Antonio Silver Stars,Indiana Fever,53,San Antonio Silver Stars,64,,0,False
+280612008,2008-06-13,Sacramento Monarchs at Minnesota Lynx,Sacramento Monarchs,82,Minnesota Lynx,78,Target Center,0,False
+280613020,2008-06-13,Indiana Fever at Atlanta Dream,Indiana Fever,76,Atlanta Dream,67,,0,False
+280613006,2008-06-14,Connecticut Sun at Los Angeles Sparks,Connecticut Sun,93,Los Angeles Sparks,98,,0,True
+280613017,2008-06-14,Seattle Storm at San Antonio Silver Stars,Seattle Storm,69,San Antonio Silver Stars,74,,0,False
+280613019,2008-06-14,Washington Mystics at Chicago Sky,Washington Mystics,64,Chicago Sky,57,,0,False
+280614009,2008-06-14,Minnesota Lynx at New York Liberty,Minnesota Lynx,76,New York Liberty,77,Madison Square Garden,0,False
+280614011,2008-06-14,Detroit Shock at Phoenix Mercury,Detroit Shock,89,Phoenix Mercury,79,,0,False
+280614004,2008-06-15,Seattle Storm at Houston Comets,Seattle Storm,60,Houston Comets,68,,0,False
+280614013,2008-06-15,Los Angeles Sparks at Sacramento Monarchs,Los Angeles Sparks,74,Sacramento Monarchs,66,,0,False
+280615005,2008-06-15,San Antonio Silver Stars at Indiana Fever,San Antonio Silver Stars,70,Indiana Fever,60,,0,False
+280616004,2008-06-17,Atlanta Dream at Houston Comets,Atlanta Dream,79,Houston Comets,88,,0,False
+280616014,2008-06-17,Connecticut Sun at Seattle Storm,Connecticut Sun,74,Seattle Storm,67,KeyArena,0,False
+280618005,2008-06-18,New York Liberty at Indiana Fever,New York Liberty,69,Indiana Fever,83,,0,False
+280618020,2008-06-18,San Antonio Silver Stars at Atlanta Dream,San Antonio Silver Stars,81,Atlanta Dream,66,,0,False
+280618004,2008-06-19,Washington Mystics at Houston Comets,Washington Mystics,67,Houston Comets,63,,0,False
+280618006,2008-06-19,Chicago Sky at Los Angeles Sparks,Chicago Sky,67,Los Angeles Sparks,80,crypto.com Arena,0,False
+280618011,2008-06-19,Connecticut Sun at Phoenix Mercury,Connecticut Sun,81,Phoenix Mercury,102,,0,False
+280620003,2008-06-20,Minnesota Lynx at Detroit Shock,Minnesota Lynx,93,Detroit Shock,98,The Palace of Auburn Hills,0,True
+280620016,2008-06-20,Atlanta Dream at Washington Mystics,Atlanta Dream,61,Washington Mystics,72,,0,False
+280620011,2008-06-21,Chicago Sky at Phoenix Mercury,Chicago Sky,105,Phoenix Mercury,112,,0,True
+280620013,2008-06-21,Connecticut Sun at Sacramento Monarchs,Connecticut Sun,72,Sacramento Monarchs,56,,0,False
+280620014,2008-06-21,Indiana Fever at Seattle Storm,Indiana Fever,70,Seattle Storm,78,KeyArena,0,False
+280620017,2008-06-21,Los Angeles Sparks at San Antonio Silver Stars,Los Angeles Sparks,75,San Antonio Silver Stars,77,,0,False
+280621008,2008-06-22,Houston Comets at Minnesota Lynx,Houston Comets,72,Minnesota Lynx,65,Target Center,0,False
+280622009,2008-06-22,Phoenix Mercury at New York Liberty,Phoenix Mercury,72,New York Liberty,105,Madison Square Garden,0,False
+280622020,2008-06-22,Detroit Shock at Atlanta Dream,Detroit Shock,97,Atlanta Dream,76,,0,False
+280622006,2008-06-23,Indiana Fever at Los Angeles Sparks,Indiana Fever,63,Los Angeles Sparks,77,crypto.com Arena,0,False
+280622013,2008-06-23,Chicago Sky at Sacramento Monarchs,Chicago Sky,70,Sacramento Monarchs,82,,0,False
+280624005,2008-06-24,Sacramento Monarchs at Indiana Fever,Sacramento Monarchs,73,Indiana Fever,78,,0,False
+280624016,2008-06-24,Phoenix Mercury at Washington Mystics,Phoenix Mercury,98,Washington Mystics,90,,0,False
+280624018,2008-06-24,Detroit Shock at Connecticut Sun,Detroit Shock,68,Connecticut Sun,85,Mohegan Sun Arena,0,False
+280624006,2008-06-25,Seattle Storm at Los Angeles Sparks,Seattle Storm,62,Los Angeles Sparks,76,crypto.com Arena,0,False
+280624008,2008-06-25,New York Liberty at Minnesota Lynx,New York Liberty,69,Minnesota Lynx,91,Target Center,0,False
+280624017,2008-06-25,Houston Comets at San Antonio Silver Stars,Houston Comets,82,San Antonio Silver Stars,81,,0,True
+280626003,2008-06-26,Connecticut Sun at Detroit Shock,Connecticut Sun,61,Detroit Shock,70,The Palace of Auburn Hills,0,False
+280626009,2008-06-26,Indiana Fever at New York Liberty,Indiana Fever,96,New York Liberty,102,Madison Square Garden,0,True
+280626004,2008-06-27,San Antonio Silver Stars at Houston Comets,San Antonio Silver Stars,71,Houston Comets,77,,0,False
+280626006,2008-06-27,Washington Mystics at Los Angeles Sparks,Washington Mystics,77,Los Angeles Sparks,74,crypto.com Arena,0,True
+280626008,2008-06-27,Sacramento Monarchs at Minnesota Lynx,Sacramento Monarchs,76,Minnesota Lynx,80,Target Center,0,False
+280626019,2008-06-27,Phoenix Mercury at Chicago Sky,Phoenix Mercury,89,Chicago Sky,79,,0,False
+280627018,2008-06-27,Atlanta Dream at Connecticut Sun,Atlanta Dream,101,Connecticut Sun,109,Mohegan Sun Arena,0,True
+280628004,2008-06-29,Indiana Fever at Houston Comets,Indiana Fever,61,Houston Comets,75,,0,False
+280628013,2008-06-29,New York Liberty at Sacramento Monarchs,New York Liberty,78,Sacramento Monarchs,82,,0,False
+280628017,2008-06-29,Minnesota Lynx at San Antonio Silver Stars,Minnesota Lynx,65,San Antonio Silver Stars,73,,0,False
+280628019,2008-06-29,Detroit Shock at Chicago Sky,Detroit Shock,59,Chicago Sky,76,,0,False
+280629003,2008-06-29,Atlanta Dream at Detroit Shock,Atlanta Dream,92,Detroit Shock,100,The Palace of Auburn Hills,0,False
+280629018,2008-06-29,Phoenix Mercury at Connecticut Sun,Phoenix Mercury,87,Connecticut Sun,80,Mohegan Sun Arena,0,False
+280629014,2008-06-30,Washington Mystics at Seattle Storm,Washington Mystics,49,Seattle Storm,64,KeyArena,0,False
+280701006,2008-07-01,New York Liberty at Los Angeles Sparks,New York Liberty,89,Los Angeles Sparks,78,crypto.com Arena,0,False
+280701018,2008-07-01,Houston Comets at Connecticut Sun,Houston Comets,68,Connecticut Sun,78,Mohegan Sun Arena,0,False
+280701020,2008-07-01,Phoenix Mercury at Atlanta Dream,Phoenix Mercury,97,Atlanta Dream,79,,0,False
+280701008,2008-07-02,Chicago Sky at Minnesota Lynx,Chicago Sky,73,Minnesota Lynx,71,Target Center,0,False
+280701013,2008-07-02,Washington Mystics at Sacramento Monarchs,Washington Mystics,81,Sacramento Monarchs,87,,0,False
+280701017,2008-07-02,Detroit Shock at San Antonio Silver Stars,Detroit Shock,72,San Antonio Silver Stars,79,,0,True
+280702005,2008-07-02,Chicago Sky at Indiana Fever,Chicago Sky,67,Indiana Fever,74,,0,False
+280703020,2008-07-03,Houston Comets at Atlanta Dream,Houston Comets,72,Atlanta Dream,65,,0,False
+280703006,2008-07-04,Minnesota Lynx at Los Angeles Sparks,Minnesota Lynx,88,Los Angeles Sparks,70,crypto.com Arena,8587,False
+280703014,2008-07-04,New York Liberty at Seattle Storm,New York Liberty,71,Seattle Storm,84,KeyArena,0,False
+280703017,2008-07-04,Sacramento Monarchs at San Antonio Silver Stars,Sacramento Monarchs,67,San Antonio Silver Stars,68,,0,False
+280705004,2008-07-05,Sacramento Monarchs at Houston Comets,Sacramento Monarchs,65,Houston Comets,73,,0,False
+280705005,2008-07-05,Connecticut Sun at Indiana Fever,Connecticut Sun,74,Indiana Fever,81,,0,False
+280705020,2008-07-05,Chicago Sky at Atlanta Dream,Chicago Sky,84,Atlanta Dream,91,,0,False
+280705011,2008-07-06,New York Liberty at Phoenix Mercury,New York Liberty,93,Phoenix Mercury,83,,0,False
+280705014,2008-07-06,Minnesota Lynx at Seattle Storm,Minnesota Lynx,71,Seattle Storm,96,KeyArena,0,False
+280706016,2008-07-06,San Antonio Silver Stars at Washington Mystics,San Antonio Silver Stars,83,Washington Mystics,75,,0,False
+280706006,2008-07-07,Phoenix Mercury at Los Angeles Sparks,Phoenix Mercury,80,Los Angeles Sparks,91,crypto.com Arena,0,False
+280708003,2008-07-08,Connecticut Sun at Detroit Shock,Connecticut Sun,82,Detroit Shock,88,The Palace of Auburn Hills,0,False
+280708011,2008-07-08,Houston Comets at Phoenix Mercury,Houston Comets,94,Phoenix Mercury,99,,0,False
+280708016,2008-07-08,Indiana Fever at Washington Mystics,Indiana Fever,48,Washington Mystics,50,,0,False
+280708013,2008-07-09,Seattle Storm at Sacramento Monarchs,Seattle Storm,79,Sacramento Monarchs,64,,0,False
+280708017,2008-07-09,New York Liberty at San Antonio Silver Stars,New York Liberty,79,San Antonio Silver Stars,83,,0,False
+280709006,2008-07-10,Houston Comets at Los Angeles Sparks,Houston Comets,74,Los Angeles Sparks,82,crypto.com Arena,0,True
+280709008,2008-07-10,Atlanta Dream at Minnesota Lynx,Atlanta Dream,73,Minnesota Lynx,67,Target Center,0,False
+280710014,2008-07-10,Phoenix Mercury at Seattle Storm,Phoenix Mercury,78,Seattle Storm,89,KeyArena,0,False
+280710019,2008-07-10,San Antonio Silver Stars at Chicago Sky,San Antonio Silver Stars,75,Chicago Sky,67,,0,False
+280710013,2008-07-11,Los Angeles Sparks at Sacramento Monarchs,Los Angeles Sparks,69,Sacramento Monarchs,87,,0,False
+280711003,2008-07-11,Washington Mystics at Detroit Shock,Washington Mystics,66,Detroit Shock,79,The Palace of Auburn Hills,0,False
+280711017,2008-07-12,Atlanta Dream at San Antonio Silver Stars,Atlanta Dream,74,San Antonio Silver Stars,82,,0,False
+280712005,2008-07-12,Chicago Sky at Indiana Fever,Chicago Sky,57,Indiana Fever,66,,0,False
+280712009,2008-07-12,Detroit Shock at New York Liberty,Detroit Shock,64,New York Liberty,74,Madison Square Garden,0,False
+280712008,2008-07-13,Houston Comets at Minnesota Lynx,Houston Comets,71,Minnesota Lynx,85,Target Center,0,False
+280712013,2008-07-13,Phoenix Mercury at Sacramento Monarchs,Phoenix Mercury,97,Sacramento Monarchs,105,,0,False
+280712014,2008-07-13,Los Angeles Sparks at Seattle Storm,Los Angeles Sparks,52,Seattle Storm,70,KeyArena,0,False
+280713016,2008-07-13,Connecticut Sun at Washington Mystics,Connecticut Sun,64,Washington Mystics,69,,0,False
+280713019,2008-07-13,Atlanta Dream at Chicago Sky,Atlanta Dream,66,Chicago Sky,79,,0,False
+280714006,2008-07-15,San Antonio Silver Stars at Los Angeles Sparks,San Antonio Silver Stars,62,Los Angeles Sparks,75,crypto.com Arena,0,False
+280715018,2008-07-15,New York Liberty at Connecticut Sun,New York Liberty,77,Connecticut Sun,71,Mohegan Sun Arena,0,False
+280715011,2008-07-16,San Antonio Silver Stars at Phoenix Mercury,San Antonio Silver Stars,97,Phoenix Mercury,87,,0,False
+280716003,2008-07-16,Chicago Sky at Detroit Shock,Chicago Sky,63,Detroit Shock,66,The Palace of Auburn Hills,0,False
+280716005,2008-07-16,Atlanta Dream at Indiana Fever,Atlanta Dream,81,Indiana Fever,77,,0,False
+280717004,2008-07-17,Minnesota Lynx at Houston Comets,Minnesota Lynx,88,Houston Comets,96,,0,False
+280717009,2008-07-17,Washington Mystics at New York Liberty,Washington Mystics,56,New York Liberty,77,Madison Square Garden,0,False
+280717011,2008-07-18,Los Angeles Sparks at Phoenix Mercury,Los Angeles Sparks,92,Phoenix Mercury,99,,0,False
+280718005,2008-07-18,Seattle Storm at Indiana Fever,Seattle Storm,65,Indiana Fever,59,,0,False
+280718016,2008-07-18,Detroit Shock at Washington Mystics,Detroit Shock,99,Washington Mystics,62,,0,False
+280718013,2008-07-19,Atlanta Dream at Sacramento Monarchs,Atlanta Dream,73,Sacramento Monarchs,77,,0,False
+280718019,2008-07-19,Connecticut Sun at Chicago Sky,Connecticut Sun,65,Chicago Sky,73,,0,False
+280719009,2008-07-19,Indiana Fever at New York Liberty,Indiana Fever,71,New York Liberty,55,,0,False
+280719004,2008-07-20,Los Angeles Sparks at Houston Comets,Los Angeles Sparks,72,Houston Comets,75,,0,True
+280719011,2008-07-20,Atlanta Dream at Phoenix Mercury,Atlanta Dream,84,Phoenix Mercury,110,,0,False
+280719017,2008-07-20,Minnesota Lynx at San Antonio Silver Stars,Minnesota Lynx,87,San Antonio Silver Stars,74,,0,False
+280720003,2008-07-20,Sacramento Monarchs at Detroit Shock,Sacramento Monarchs,88,Detroit Shock,85,The Palace of Auburn Hills,0,False
+280720016,2008-07-20,Seattle Storm at Washington Mystics,Seattle Storm,57,Washington Mystics,89,,0,False
+280720018,2008-07-20,Chicago Sky at Connecticut Sun,Chicago Sky,67,Connecticut Sun,74,Mohegan Sun Arena,0,False
+280722003,2008-07-22,Los Angeles Sparks at Detroit Shock,Los Angeles Sparks,84,Detroit Shock,81,The Palace of Auburn Hills,0,False
+280722008,2008-07-22,Seattle Storm at Minnesota Lynx,Seattle Storm,76,Minnesota Lynx,73,Target Center,0,False
+280722020,2008-07-22,Sacramento Monarchs at Atlanta Dream,Sacramento Monarchs,79,Atlanta Dream,66,,0,False
+280722004,2008-07-23,Phoenix Mercury at Houston Comets,Phoenix Mercury,92,Houston Comets,94,,0,False
+280722019,2008-07-23,Indiana Fever at Chicago Sky,Indiana Fever,60,Chicago Sky,68,,0,False
+280723016,2008-07-23,New York Liberty at Washington Mystics,New York Liberty,80,Washington Mystics,73,,0,False
+280724005,2008-07-24,Minnesota Lynx at Indiana Fever,Minnesota Lynx,84,Indiana Fever,80,,0,True
+280724013,2008-07-24,Phoenix Mercury at Sacramento Monarchs,Phoenix Mercury,74,Sacramento Monarchs,83,,0,False
+280724017,2008-07-24,Chicago Sky at San Antonio Silver Stars,Chicago Sky,67,San Antonio Silver Stars,78,,0,False
+280724018,2008-07-24,Los Angeles Sparks at Connecticut Sun,Los Angeles Sparks,61,Connecticut Sun,87,Mohegan Sun Arena,0,False
+280724004,2008-07-25,Detroit Shock at Houston Comets,Detroit Shock,61,Houston Comets,79,,0,False
+280725009,2008-07-25,Los Angeles Sparks at New York Liberty,Los Angeles Sparks,68,New York Liberty,69,Madison Square Garden,0,False
+280725020,2008-07-25,Washington Mystics at Atlanta Dream,Washington Mystics,81,Atlanta Dream,75,,0,False
+280725008,2008-07-26,San Antonio Silver Stars at Minnesota Lynx,San Antonio Silver Stars,68,Minnesota Lynx,78,Target Center,0,False
+280725011,2008-07-26,Seattle Storm at Phoenix Mercury,Seattle Storm,80,Phoenix Mercury,94,,0,False
+280726004,2008-07-27,Chicago Sky at Houston Comets,Chicago Sky,65,Houston Comets,79,,0,False
+280726013,2008-07-27,Indiana Fever at Sacramento Monarchs,Indiana Fever,62,Sacramento Monarchs,70,,0,False
+280727003,2008-07-27,San Antonio Silver Stars at Detroit Shock,San Antonio Silver Stars,76,Detroit Shock,64,The Palace of Auburn Hills,0,False
+280727008,2008-07-27,Los Angeles Sparks at Minnesota Lynx,Los Angeles Sparks,92,Minnesota Lynx,84,Target Center,0,True
+280727016,2008-07-27,Connecticut Sun at Washington Mystics,Connecticut Sun,82,Washington Mystics,60,,0,False
+280727020,2008-07-27,New York Liberty at Atlanta Dream,New York Liberty,86,Atlanta Dream,76,,0,False
+280727011,2008-07-28,Indiana Fever at Phoenix Mercury,Indiana Fever,88,Phoenix Mercury,84,,0,False
+280727014,2008-07-28,Sacramento Monarchs at Seattle Storm,Sacramento Monarchs,71,Seattle Storm,77,KeyArena,0,False
+280828005,2008-08-28,Connecticut Sun at Indiana Fever,Connecticut Sun,84,Indiana Fever,58,,0,False
+280828009,2008-08-28,Chicago Sky at New York Liberty,Chicago Sky,69,New York Liberty,60,Madison Square Garden,0,False
+280828006,2008-08-29,Sacramento Monarchs at Los Angeles Sparks,Sacramento Monarchs,63,Los Angeles Sparks,78,crypto.com Arena,0,False
+280828011,2008-08-29,San Antonio Silver Stars at Phoenix Mercury,San Antonio Silver Stars,77,Phoenix Mercury,55,,0,False
+280828014,2008-08-29,Houston Comets at Seattle Storm,Houston Comets,49,Seattle Storm,66,KeyArena,0,False
+280829003,2008-08-29,New York Liberty at Detroit Shock,New York Liberty,69,Detroit Shock,83,The Palace of Auburn Hills,0,False
+280829016,2008-08-29,Chicago Sky at Washington Mystics,Chicago Sky,79,Washington Mystics,75,,0,False
+280829020,2008-08-29,Connecticut Sun at Atlanta Dream,Connecticut Sun,98,Atlanta Dream,72,,0,False
+280830005,2008-08-30,Atlanta Dream at Indiana Fever,Atlanta Dream,72,Indiana Fever,87,,0,False
+280830006,2008-08-31,San Antonio Silver Stars at Los Angeles Sparks,San Antonio Silver Stars,53,Los Angeles Sparks,58,crypto.com Arena,0,False
+280830008,2008-08-31,Washington Mystics at Minnesota Lynx,Washington Mystics,78,Minnesota Lynx,92,Target Center,0,False
+280830013,2008-08-31,Houston Comets at Sacramento Monarchs,Houston Comets,65,Sacramento Monarchs,80,,0,False
+280831018,2008-08-31,Seattle Storm at Connecticut Sun,Seattle Storm,76,Connecticut Sun,80,Mohegan Sun Arena,0,False
+280831019,2008-08-31,Detroit Shock at Chicago Sky,Detroit Shock,81,Chicago Sky,82,,0,True
+280901006,2008-09-02,Minnesota Lynx at Los Angeles Sparks,Minnesota Lynx,58,Los Angeles Sparks,82,crypto.com Arena,0,False
+280902016,2008-09-02,Indiana Fever at Washington Mystics,Indiana Fever,79,Washington Mystics,68,,0,False
+280902020,2008-09-02,Seattle Storm at Atlanta Dream,Seattle Storm,83,Atlanta Dream,69,,0,False
+280902004,2008-09-03,New York Liberty at Houston Comets,New York Liberty,90,Houston Comets,87,,0,True
+280903011,2008-09-04,Minnesota Lynx at Phoenix Mercury,Minnesota Lynx,96,Phoenix Mercury,103,,0,False
+280904019,2008-09-05,Seattle Storm at Chicago Sky,Seattle Storm,70,Chicago Sky,62,,0,False
+280905003,2008-09-05,Indiana Fever at Detroit Shock,Indiana Fever,68,Detroit Shock,90,The Palace of Auburn Hills,0,False
+280905009,2008-09-05,Atlanta Dream at New York Liberty,Atlanta Dream,71,New York Liberty,82,Madison Square Garden,0,False
+280905018,2008-09-05,Chicago Sky at Connecticut Sun,Chicago Sky,75,Connecticut Sun,80,Mohegan Sun Arena,0,False
+280905011,2008-09-06,Sacramento Monarchs at Phoenix Mercury,Sacramento Monarchs,69,Phoenix Mercury,81,,0,False
+280905017,2008-09-06,Los Angeles Sparks at San Antonio Silver Stars,Los Angeles Sparks,58,San Antonio Silver Stars,76,,0,False
+280906016,2008-09-06,Detroit Shock at Washington Mystics,Detroit Shock,84,Washington Mystics,69,,0,False
+280906004,2008-09-07,Los Angeles Sparks at Houston Comets,Los Angeles Sparks,84,Houston Comets,66,,0,False
+280906014,2008-09-07,Minnesota Lynx at Seattle Storm,Minnesota Lynx,88,Seattle Storm,96,KeyArena,0,False
+280907009,2008-09-07,Chicago Sky at New York Liberty,Chicago Sky,61,New York Liberty,69,Madison Square Garden,0,False
+280907018,2008-09-07,San Antonio Silver Stars at Connecticut Sun,San Antonio Silver Stars,85,Connecticut Sun,73,Mohegan Sun Arena,0,False
+280907011,2008-09-08,Houston Comets at Phoenix Mercury,Houston Comets,74,Phoenix Mercury,99,,0,False
+280907013,2008-09-08,Minnesota Lynx at Sacramento Monarchs,Minnesota Lynx,71,Sacramento Monarchs,78,,0,False
+280908020,2008-09-08,Indiana Fever at Atlanta Dream,Indiana Fever,81,Atlanta Dream,77,,0,False
+280909003,2008-09-09,Phoenix Mercury at Detroit Shock,Phoenix Mercury,78,Detroit Shock,89,The Palace of Auburn Hills,0,False
+280909009,2008-09-09,San Antonio Silver Stars at New York Liberty,San Antonio Silver Stars,82,New York Liberty,76,Madison Square Garden,0,False
+280909004,2008-09-10,Connecticut Sun at Houston Comets,Connecticut Sun,68,Houston Comets,75,,0,False
+280909008,2008-09-10,Indiana Fever at Minnesota Lynx,Indiana Fever,76,Minnesota Lynx,86,Target Center,0,False
+280909013,2008-09-10,Seattle Storm at Sacramento Monarchs,Seattle Storm,74,Sacramento Monarchs,77,,0,False
+280909019,2008-09-10,Washington Mystics at Chicago Sky,Washington Mystics,59,Chicago Sky,78,,0,False
+280911003,2008-09-11,Washington Mystics at Detroit Shock,Washington Mystics,66,Detroit Shock,78,The Palace of Auburn Hills,0,False
+280911005,2008-09-11,New York Liberty at Indiana Fever,New York Liberty,59,Indiana Fever,74,,0,False
+280911006,2008-09-12,Atlanta Dream at Los Angeles Sparks,Atlanta Dream,83,Los Angeles Sparks,72,crypto.com Arena,0,False
+280911017,2008-09-12,Connecticut Sun at San Antonio Silver Stars,Connecticut Sun,74,San Antonio Silver Stars,78,,0,False
+280912008,2008-09-13,Phoenix Mercury at Minnesota Lynx,Phoenix Mercury,96,Minnesota Lynx,87,Target Center,0,False
+280912014,2008-09-13,Atlanta Dream at Seattle Storm,Atlanta Dream,72,Seattle Storm,77,KeyArena,0,False
+280912019,2008-09-13,New York Liberty at Chicago Sky,New York Liberty,69,Chicago Sky,62,,0,False
+280913018,2008-09-13,Washington Mystics at Connecticut Sun,Washington Mystics,81,Connecticut Sun,87,Mohegan Sun Arena,0,False
+280913017,2008-09-14,Sacramento Monarchs at San Antonio Silver Stars,Sacramento Monarchs,69,San Antonio Silver Stars,77,,0,False
+280914005,2008-09-14,Phoenix Mercury at Indiana Fever,Phoenix Mercury,89,Indiana Fever,103,,0,False
+280914006,2008-09-14,Seattle Storm at Los Angeles Sparks,Seattle Storm,48,Los Angeles Sparks,65,crypto.com Arena,0,False
+280914009,2008-09-14,Detroit Shock at New York Liberty,Detroit Shock,61,New York Liberty,59,Madison Square Garden,0,False
+280914016,2008-09-14,Minnesota Lynx at Washington Mystics,Minnesota Lynx,96,Washington Mystics,70,,0,False
+280914019,2008-09-14,Houston Comets at Chicago Sky,Houston Comets,79,Chicago Sky,76,,0,False
+280915004,2008-09-16,Sacramento Monarchs at Houston Comets,Sacramento Monarchs,81,Houston Comets,90,,5586,False

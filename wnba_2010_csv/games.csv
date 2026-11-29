@@ -1,0 +1,206 @@
+﻿GameID,Date,Name,Away,AwayScore,Home,HomeScore,Venue,Attendance,Overtime
+300515005,2010-05-15,Washington Mystics at Indiana Fever,Washington Mystics,72,Indiana Fever,65,,0,False
+300515011,2010-05-15,Los Angeles Sparks at Phoenix Mercury,Los Angeles Sparks,77,Phoenix Mercury,78,,0,False
+300515018,2010-05-15,Chicago Sky at Connecticut Sun,Chicago Sky,61,Connecticut Sun,74,Mohegan Sun Arena,0,False
+300515003,2010-05-16,Minnesota Lynx at Tulsa Shock,Minnesota Lynx,80,Tulsa Shock,74,,0,False
+300515017,2010-05-16,Atlanta Dream at San Antonio Silver Stars,Atlanta Dream,75,San Antonio Silver Stars,70,,0,False
+300516008,2010-05-16,Washington Mystics at Minnesota Lynx,Washington Mystics,87,Minnesota Lynx,76,Target Center,0,False
+300516009,2010-05-16,Chicago Sky at New York Liberty,Chicago Sky,82,New York Liberty,85,Madison Square Garden,0,False
+300516020,2010-05-16,Indiana Fever at Atlanta Dream,Indiana Fever,62,Atlanta Dream,66,,0,False
+300516014,2010-05-17,Los Angeles Sparks at Seattle Storm,Los Angeles Sparks,67,Seattle Storm,81,KeyArena,0,False
+300519014,2010-05-20,Minnesota Lynx at Seattle Storm,Minnesota Lynx,76,Seattle Storm,79,KeyArena,0,False
+300520003,2010-05-20,San Antonio Silver Stars at Tulsa Shock,San Antonio Silver Stars,83,Tulsa Shock,74,,0,False
+300521016,2010-05-21,New York Liberty at Washington Mystics,New York Liberty,61,Washington Mystics,77,,0,False
+300521020,2010-05-21,Connecticut Sun at Atlanta Dream,Connecticut Sun,82,Atlanta Dream,97,,0,False
+300522011,2010-05-23,Seattle Storm at Phoenix Mercury,Seattle Storm,95,Phoenix Mercury,89,,0,True
+300522017,2010-05-23,Los Angeles Sparks at San Antonio Silver Stars,Los Angeles Sparks,81,San Antonio Silver Stars,88,,0,False
+300522019,2010-05-23,Indiana Fever at Chicago Sky,Indiana Fever,92,Chicago Sky,86,,0,True
+300523005,2010-05-23,Chicago Sky at Indiana Fever,Chicago Sky,61,Indiana Fever,69,,0,False
+300523008,2010-05-23,Tulsa Shock at Minnesota Lynx,Tulsa Shock,94,Minnesota Lynx,82,Target Center,0,False
+300523009,2010-05-23,Atlanta Dream at New York Liberty,Atlanta Dream,86,New York Liberty,77,Madison Square Garden,0,False
+300523018,2010-05-23,Washington Mystics at Connecticut Sun,Washington Mystics,65,Connecticut Sun,80,Mohegan Sun Arena,0,False
+300525003,2010-05-25,Phoenix Mercury at Tulsa Shock,Phoenix Mercury,110,Tulsa Shock,96,,0,False
+300525014,2010-05-26,Washington Mystics at Seattle Storm,Washington Mystics,76,Seattle Storm,82,KeyArena,0,False
+300527018,2010-05-27,Minnesota Lynx at Connecticut Sun,Minnesota Lynx,79,Connecticut Sun,105,Mohegan Sun Arena,0,False
+300527019,2010-05-28,Seattle Storm at Chicago Sky,Seattle Storm,75,Chicago Sky,84,,0,False
+300528006,2010-05-29,Washington Mystics at Los Angeles Sparks,Washington Mystics,75,Los Angeles Sparks,81,crypto.com Arena,0,False
+300528011,2010-05-29,Atlanta Dream at Phoenix Mercury,Atlanta Dream,96,Phoenix Mercury,93,,0,False
+300528017,2010-05-29,New York Liberty at San Antonio Silver Stars,New York Liberty,77,San Antonio Silver Stars,71,,0,False
+300529003,2010-05-30,Indiana Fever at Tulsa Shock,Indiana Fever,74,Tulsa Shock,79,,0,False
+300529008,2010-05-30,Chicago Sky at Minnesota Lynx,Chicago Sky,73,Minnesota Lynx,58,Target Center,0,False
+300530016,2010-05-30,Connecticut Sun at Washington Mystics,Connecticut Sun,65,Washington Mystics,69,,0,False
+300530017,2010-05-30,Seattle Storm at San Antonio Silver Stars,Seattle Storm,84,San Antonio Silver Stars,56,,0,False
+300530006,2010-05-31,Atlanta Dream at Los Angeles Sparks,Atlanta Dream,101,Los Angeles Sparks,82,crypto.com Arena,0,False
+300601008,2010-06-01,Phoenix Mercury at Minnesota Lynx,Phoenix Mercury,82,Minnesota Lynx,92,Target Center,0,False
+300601014,2010-06-02,Atlanta Dream at Seattle Storm,Atlanta Dream,72,Seattle Storm,90,KeyArena,0,False
+300603005,2010-06-03,San Antonio Silver Stars at Indiana Fever,San Antonio Silver Stars,57,Indiana Fever,79,,0,False
+300604018,2010-06-04,New York Liberty at Connecticut Sun,New York Liberty,68,Connecticut Sun,75,Mohegan Sun Arena,0,False
+300604020,2010-06-04,Chicago Sky at Atlanta Dream,Chicago Sky,80,Atlanta Dream,70,,0,False
+300604003,2010-06-05,Minnesota Lynx at Tulsa Shock,Minnesota Lynx,79,Tulsa Shock,92,,0,False
+300604011,2010-06-05,Los Angeles Sparks at Phoenix Mercury,Los Angeles Sparks,89,Phoenix Mercury,90,,0,False
+300605005,2010-06-05,New York Liberty at Indiana Fever,New York Liberty,73,Indiana Fever,78,,0,False
+300605016,2010-06-05,Atlanta Dream at Washington Mystics,Atlanta Dream,86,Washington Mystics,79,,0,True
+300605006,2010-06-06,Seattle Storm at Los Angeles Sparks,Seattle Storm,79,Los Angeles Sparks,75,crypto.com Arena,0,False
+300605019,2010-06-06,Tulsa Shock at Chicago Sky,Tulsa Shock,70,Chicago Sky,95,,0,False
+300606008,2010-06-06,Indiana Fever at Minnesota Lynx,Indiana Fever,89,Minnesota Lynx,51,Target Center,0,False
+300606018,2010-06-06,San Antonio Silver Stars at Connecticut Sun,San Antonio Silver Stars,68,Connecticut Sun,81,Mohegan Sun Arena,0,False
+300606014,2010-06-07,Phoenix Mercury at Seattle Storm,Phoenix Mercury,74,Seattle Storm,97,KeyArena,0,False
+300608006,2010-06-09,Phoenix Mercury at Los Angeles Sparks,Phoenix Mercury,91,Los Angeles Sparks,92,crypto.com Arena,0,False
+300608019,2010-06-09,New York Liberty at Chicago Sky,New York Liberty,85,Chicago Sky,70,,0,False
+300610011,2010-06-11,Minnesota Lynx at Phoenix Mercury,Minnesota Lynx,88,Phoenix Mercury,99,,0,False
+300611009,2010-06-11,Atlanta Dream at New York Liberty,Atlanta Dream,79,New York Liberty,91,Madison Square Garden,0,False
+300611018,2010-06-11,Indiana Fever at Connecticut Sun,Indiana Fever,77,Connecticut Sun,86,Mohegan Sun Arena,0,False
+300611014,2010-06-12,Los Angeles Sparks at Seattle Storm,Los Angeles Sparks,60,Seattle Storm,82,KeyArena,0,False
+300611017,2010-06-12,Tulsa Shock at San Antonio Silver Stars,Tulsa Shock,75,San Antonio Silver Stars,87,,0,False
+300611019,2010-06-12,Washington Mystics at Chicago Sky,Washington Mystics,95,Chicago Sky,78,,0,False
+300612016,2010-06-12,New York Liberty at Washington Mystics,New York Liberty,65,Washington Mystics,82,,0,False
+300612011,2010-06-13,Tulsa Shock at Phoenix Mercury,Tulsa Shock,84,Phoenix Mercury,116,,0,False
+300613005,2010-06-13,Connecticut Sun at Indiana Fever,Connecticut Sun,67,Indiana Fever,77,,0,False
+300613006,2010-06-13,Minnesota Lynx at Los Angeles Sparks,Minnesota Lynx,84,Los Angeles Sparks,88,crypto.com Arena,0,False
+300613020,2010-06-13,San Antonio Silver Stars at Atlanta Dream,San Antonio Silver Stars,83,Atlanta Dream,90,,0,False
+300615019,2010-06-16,Atlanta Dream at Chicago Sky,Atlanta Dream,93,Chicago Sky,86,,0,False
+300617005,2010-06-17,Seattle Storm at Indiana Fever,Seattle Storm,65,Indiana Fever,72,,0,False
+300618009,2010-06-18,Seattle Storm at New York Liberty,Seattle Storm,92,New York Liberty,84,Madison Square Garden,0,False
+300618006,2010-06-19,Connecticut Sun at Los Angeles Sparks,Connecticut Sun,78,Los Angeles Sparks,75,crypto.com Arena,0,False
+300618008,2010-06-19,Tulsa Shock at Minnesota Lynx,Tulsa Shock,67,Minnesota Lynx,78,Target Center,0,False
+300618011,2010-06-19,San Antonio Silver Stars at Phoenix Mercury,San Antonio Silver Stars,108,Phoenix Mercury,105,,0,False
+300619005,2010-06-19,Atlanta Dream at Indiana Fever,Atlanta Dream,91,Indiana Fever,94,,0,False
+300619016,2010-06-19,Chicago Sky at Washington Mystics,Chicago Sky,61,Washington Mystics,65,,0,True
+300619003,2010-06-20,Minnesota Lynx at Tulsa Shock,Minnesota Lynx,92,Tulsa Shock,78,,0,False
+300620011,2010-06-20,Connecticut Sun at Phoenix Mercury,Connecticut Sun,96,Phoenix Mercury,94,,0,False
+300620014,2010-06-21,San Antonio Silver Stars at Seattle Storm,San Antonio Silver Stars,61,Seattle Storm,82,KeyArena,0,False
+300622009,2010-06-22,Minnesota Lynx at New York Liberty,Minnesota Lynx,75,New York Liberty,68,Madison Square Garden,0,False
+300622018,2010-06-22,Chicago Sky at Connecticut Sun,Chicago Sky,86,Connecticut Sun,77,Mohegan Sun Arena,0,False
+300623020,2010-06-23,Tulsa Shock at Atlanta Dream,Tulsa Shock,90,Atlanta Dream,96,,0,False
+300624016,2010-06-24,Los Angeles Sparks at Washington Mystics,Los Angeles Sparks,53,Washington Mystics,68,,0,False
+300625018,2010-06-25,Phoenix Mercury at Connecticut Sun,Phoenix Mercury,79,Connecticut Sun,82,Mohegan Sun Arena,0,False
+300625003,2010-06-26,New York Liberty at Tulsa Shock,New York Liberty,92,Tulsa Shock,78,,0,False
+300625014,2010-06-26,Indiana Fever at Seattle Storm,Indiana Fever,81,Seattle Storm,85,KeyArena,0,False
+300625019,2010-06-26,Washington Mystics at Chicago Sky,Washington Mystics,72,Chicago Sky,79,,0,False
+300626017,2010-06-27,Minnesota Lynx at San Antonio Silver Stars,Minnesota Lynx,66,San Antonio Silver Stars,80,,0,False
+300627003,2010-06-27,Seattle Storm at Tulsa Shock,Seattle Storm,83,Tulsa Shock,72,,0,False
+300627009,2010-06-27,Connecticut Sun at New York Liberty,Connecticut Sun,68,New York Liberty,77,Madison Square Garden,0,False
+300627016,2010-06-27,Phoenix Mercury at Washington Mystics,Phoenix Mercury,85,Washington Mystics,95,,0,False
+300627019,2010-06-27,Indiana Fever at Chicago Sky,Indiana Fever,70,Chicago Sky,64,,0,False
+300627020,2010-06-27,Los Angeles Sparks at Atlanta Dream,Los Angeles Sparks,81,Atlanta Dream,89,,0,False
+300629016,2010-06-29,Indiana Fever at Washington Mystics,Indiana Fever,65,Washington Mystics,68,,0,False
+300629020,2010-06-29,Phoenix Mercury at Atlanta Dream,Phoenix Mercury,88,Atlanta Dream,94,,0,False
+300629003,2010-06-30,Connecticut Sun at Tulsa Shock,Connecticut Sun,101,Tulsa Shock,89,,0,False
+300629006,2010-06-30,New York Liberty at Los Angeles Sparks,New York Liberty,80,Los Angeles Sparks,68,crypto.com Arena,0,False
+300629014,2010-06-30,San Antonio Silver Stars at Seattle Storm,San Antonio Silver Stars,72,Seattle Storm,86,KeyArena,0,False
+300701020,2010-07-01,Minnesota Lynx at Atlanta Dream,Minnesota Lynx,58,Atlanta Dream,76,,0,False
+300701006,2010-07-02,San Antonio Silver Stars at Los Angeles Sparks,San Antonio Silver Stars,63,Los Angeles Sparks,73,crypto.com Arena,0,False
+300701011,2010-07-02,Washington Mystics at Phoenix Mercury,Washington Mystics,107,Phoenix Mercury,104,,0,False
+300701019,2010-07-02,Connecticut Sun at Chicago Sky,Connecticut Sun,80,Chicago Sky,92,,0,False
+300703006,2010-07-03,Seattle Storm at Los Angeles Sparks,Seattle Storm,75,Los Angeles Sparks,62,crypto.com Arena,0,False
+300703020,2010-07-03,Chicago Sky at Atlanta Dream,Chicago Sky,88,Atlanta Dream,82,,0,False
+300703003,2010-07-04,Washington Mystics at Tulsa Shock,Washington Mystics,69,Tulsa Shock,54,,0,False
+300703011,2010-07-04,New York Liberty at Phoenix Mercury,New York Liberty,82,Phoenix Mercury,97,,0,False
+300706014,2010-07-06,New York Liberty at Seattle Storm,New York Liberty,70,Seattle Storm,78,KeyArena,0,False
+300706006,2010-07-07,Phoenix Mercury at Los Angeles Sparks,Phoenix Mercury,98,Los Angeles Sparks,89,crypto.com Arena,0,False
+300706017,2010-07-07,Connecticut Sun at San Antonio Silver Stars,Connecticut Sun,66,San Antonio Silver Stars,79,,0,False
+300706019,2010-07-07,Indiana Fever at Chicago Sky,Indiana Fever,58,Chicago Sky,51,,0,False
+300707020,2010-07-07,Connecticut Sun at Atlanta Dream,Connecticut Sun,103,Atlanta Dream,108,,0,True
+300708005,2010-07-08,Tulsa Shock at Indiana Fever,Tulsa Shock,72,Indiana Fever,100,,0,False
+300708008,2010-07-09,San Antonio Silver Stars at Minnesota Lynx,San Antonio Silver Stars,66,Minnesota Lynx,89,Target Center,0,False
+300710096,2010-07-10,Team USA Team USA at Team WNBA Team WNBA,Team USA,99,Team WNBA,72,Mohegan Sun Arena,0,False
+300711009,2010-07-11,Chicago Sky at New York Liberty,Chicago Sky,54,New York Liberty,57,Madison Square Garden,0,False
+300713003,2010-07-13,Los Angeles Sparks at Tulsa Shock,Los Angeles Sparks,87,Tulsa Shock,71,,0,False
+300714005,2010-07-14,Connecticut Sun at Indiana Fever,Connecticut Sun,77,Indiana Fever,68,,0,False
+300714008,2010-07-14,Atlanta Dream at Minnesota Lynx,Atlanta Dream,81,Minnesota Lynx,83,Target Center,0,False
+300714011,2010-07-14,Seattle Storm at Phoenix Mercury,Seattle Storm,111,Phoenix Mercury,107,,0,True
+300714019,2010-07-14,San Antonio Silver Stars at Chicago Sky,San Antonio Silver Stars,61,Chicago Sky,88,,0,False
+300715009,2010-07-15,Washington Mystics at New York Liberty,Washington Mystics,67,New York Liberty,75,Madison Square Garden,0,False
+300716005,2010-07-16,Atlanta Dream at Indiana Fever,Atlanta Dream,70,Indiana Fever,89,,0,False
+300716017,2010-07-17,Tulsa Shock at San Antonio Silver Stars,Tulsa Shock,75,San Antonio Silver Stars,70,,0,False
+300716019,2010-07-17,Los Angeles Sparks at Chicago Sky,Los Angeles Sparks,68,Chicago Sky,80,,0,False
+300717008,2010-07-17,Seattle Storm at Minnesota Lynx,Seattle Storm,73,Minnesota Lynx,71,Target Center,0,False
+300717018,2010-07-17,Atlanta Dream at Connecticut Sun,Atlanta Dream,80,Connecticut Sun,96,Mohegan Sun Arena,0,False
+300717011,2010-07-18,Tulsa Shock at Phoenix Mercury,Tulsa Shock,88,Phoenix Mercury,97,,0,False
+300718009,2010-07-18,Indiana Fever at New York Liberty,Indiana Fever,84,New York Liberty,81,Madison Square Garden,0,True
+300718016,2010-07-18,Chicago Sky at Washington Mystics,Chicago Sky,61,Washington Mystics,59,,0,False
+300718017,2010-07-18,Los Angeles Sparks at San Antonio Silver Stars,Los Angeles Sparks,73,San Antonio Silver Stars,83,,0,False
+300720006,2010-07-20,Tulsa Shock at Los Angeles Sparks,Tulsa Shock,83,Los Angeles Sparks,86,crypto.com Arena,0,True
+300720017,2010-07-20,Seattle Storm at San Antonio Silver Stars,Seattle Storm,80,San Antonio Silver Stars,74,,0,False
+300720018,2010-07-21,New York Liberty at Connecticut Sun,New York Liberty,82,Connecticut Sun,74,Mohegan Sun Arena,0,True
+300721016,2010-07-21,Atlanta Dream at Washington Mystics,Atlanta Dream,72,Washington Mystics,82,,0,False
+300722005,2010-07-22,Los Angeles Sparks at Indiana Fever,Los Angeles Sparks,57,Indiana Fever,76,,0,False
+300722003,2010-07-23,Phoenix Mercury at Tulsa Shock,Phoenix Mercury,123,Tulsa Shock,91,,0,False
+300722008,2010-07-23,San Antonio Silver Stars at Minnesota Lynx,San Antonio Silver Stars,74,Minnesota Lynx,72,Target Center,0,False
+300723019,2010-07-24,New York Liberty at Chicago Sky,New York Liberty,79,Chicago Sky,71,,0,False
+300724016,2010-07-24,Indiana Fever at Washington Mystics,Indiana Fever,78,Washington Mystics,73,,0,False
+300724018,2010-07-24,Los Angeles Sparks at Connecticut Sun,Los Angeles Sparks,89,Connecticut Sun,80,Mohegan Sun Arena,0,False
+300724008,2010-07-25,Phoenix Mercury at Minnesota Lynx,Phoenix Mercury,127,Minnesota Lynx,124,Target Center,0,True
+300724017,2010-07-25,Chicago Sky at San Antonio Silver Stars,Chicago Sky,75,San Antonio Silver Stars,72,,0,False
+300725020,2010-07-25,New York Liberty at Atlanta Dream,New York Liberty,75,Atlanta Dream,82,,0,False
+300725014,2010-07-26,Tulsa Shock at Seattle Storm,Tulsa Shock,59,Seattle Storm,75,KeyArena,0,False
+300727003,2010-07-27,Atlanta Dream at Tulsa Shock,Atlanta Dream,105,Tulsa Shock,89,,0,False
+300727005,2010-07-27,Chicago Sky at Indiana Fever,Chicago Sky,74,Indiana Fever,78,,0,False
+300727009,2010-07-27,San Antonio Silver Stars at New York Liberty,San Antonio Silver Stars,72,New York Liberty,77,Madison Square Garden,0,False
+300727018,2010-07-27,Washington Mystics at Connecticut Sun,Washington Mystics,78,Connecticut Sun,88,Mohegan Sun Arena,0,False
+300727008,2010-07-28,Los Angeles Sparks at Minnesota Lynx,Los Angeles Sparks,71,Minnesota Lynx,58,Target Center,0,False
+300727014,2010-07-28,Phoenix Mercury at Seattle Storm,Phoenix Mercury,85,Seattle Storm,91,KeyArena,0,False
+300729016,2010-07-29,San Antonio Silver Stars at Washington Mystics,San Antonio Silver Stars,79,Washington Mystics,75,,0,False
+300729011,2010-07-30,Minnesota Lynx at Phoenix Mercury,Minnesota Lynx,92,Phoenix Mercury,110,,0,False
+300730005,2010-07-30,Washington Mystics at Indiana Fever,Washington Mystics,77,Indiana Fever,73,,0,False
+300730009,2010-07-30,Los Angeles Sparks at New York Liberty,Los Angeles Sparks,79,New York Liberty,88,Madison Square Garden,0,False
+300730018,2010-07-30,Atlanta Dream at Connecticut Sun,Atlanta Dream,94,Connecticut Sun,62,Mohegan Sun Arena,0,False
+300730003,2010-07-31,San Antonio Silver Stars at Tulsa Shock,San Antonio Silver Stars,101,Tulsa Shock,85,,0,False
+300730014,2010-07-31,Chicago Sky at Seattle Storm,Chicago Sky,60,Seattle Storm,80,KeyArena,0,False
+300801008,2010-08-01,Seattle Storm at Minnesota Lynx,Seattle Storm,71,Minnesota Lynx,72,Target Center,0,False
+300801009,2010-08-01,Connecticut Sun at New York Liberty,Connecticut Sun,67,New York Liberty,71,Madison Square Garden,0,False
+300801011,2010-08-01,Chicago Sky at Phoenix Mercury,Chicago Sky,96,Phoenix Mercury,97,,0,False
+300801016,2010-08-01,Tulsa Shock at Washington Mystics,Tulsa Shock,62,Washington Mystics,87,,0,False
+300801020,2010-08-01,Indiana Fever at Atlanta Dream,Indiana Fever,74,Atlanta Dream,90,,0,False
+300803005,2010-08-03,New York Liberty at Indiana Fever,New York Liberty,82,Indiana Fever,72,,0,False
+300803020,2010-08-03,Washington Mystics at Atlanta Dream,Washington Mystics,86,Atlanta Dream,78,,0,False
+300803003,2010-08-04,Seattle Storm at Tulsa Shock,Seattle Storm,75,Tulsa Shock,84,,0,False
+300803008,2010-08-04,Connecticut Sun at Minnesota Lynx,Connecticut Sun,103,Minnesota Lynx,111,Target Center,0,True
+300803017,2010-08-04,Phoenix Mercury at San Antonio Silver Stars,Phoenix Mercury,103,San Antonio Silver Stars,92,,0,False
+300804006,2010-08-05,Chicago Sky at Los Angeles Sparks,Chicago Sky,77,Los Angeles Sparks,82,crypto.com Arena,0,False
+300805014,2010-08-06,Connecticut Sun at Seattle Storm,Connecticut Sun,82,Seattle Storm,83,KeyArena,0,False
+300806005,2010-08-06,Atlanta Dream at Indiana Fever,Atlanta Dream,93,Indiana Fever,95,,0,False
+300806009,2010-08-06,Washington Mystics at New York Liberty,Washington Mystics,77,New York Liberty,85,Madison Square Garden,0,False
+300806006,2010-08-07,Tulsa Shock at Los Angeles Sparks,Tulsa Shock,70,Los Angeles Sparks,77,crypto.com Arena,0,False
+300806011,2010-08-07,San Antonio Silver Stars at Phoenix Mercury,San Antonio Silver Stars,87,Phoenix Mercury,103,,0,False
+300807019,2010-08-07,Minnesota Lynx at Chicago Sky,Minnesota Lynx,87,Chicago Sky,82,,0,True
+300807014,2010-08-08,Tulsa Shock at Seattle Storm,Tulsa Shock,65,Seattle Storm,111,KeyArena,0,False
+300808008,2010-08-08,New York Liberty at Minnesota Lynx,New York Liberty,74,Minnesota Lynx,72,Target Center,0,False
+300808011,2010-08-08,Indiana Fever at Phoenix Mercury,Indiana Fever,104,Phoenix Mercury,82,,0,False
+300808018,2010-08-08,Washington Mystics at Connecticut Sun,Washington Mystics,67,Connecticut Sun,76,Mohegan Sun Arena,0,False
+300808006,2010-08-09,San Antonio Silver Stars at Los Angeles Sparks,San Antonio Silver Stars,92,Los Angeles Sparks,83,crypto.com Arena,0,False
+300810016,2010-08-10,Connecticut Sun at Washington Mystics,Connecticut Sun,74,Washington Mystics,84,,0,False
+300810020,2010-08-10,Seattle Storm at Atlanta Dream,Seattle Storm,80,Atlanta Dream,70,,0,False
+300810006,2010-08-11,Indiana Fever at Los Angeles Sparks,Indiana Fever,82,Los Angeles Sparks,76,crypto.com Arena,0,False
+300810017,2010-08-11,Minnesota Lynx at San Antonio Silver Stars,Minnesota Lynx,73,San Antonio Silver Stars,66,,0,False
+300810019,2010-08-11,Phoenix Mercury at Chicago Sky,Phoenix Mercury,82,Chicago Sky,91,,0,False
+300812008,2010-08-13,Los Angeles Sparks at Minnesota Lynx,Los Angeles Sparks,78,Minnesota Lynx,77,Target Center,0,False
+300813005,2010-08-13,Phoenix Mercury at Indiana Fever,Phoenix Mercury,90,Indiana Fever,110,,0,False
+300813016,2010-08-13,Minnesota Lynx at Washington Mystics,Minnesota Lynx,58,Washington Mystics,61,,0,False
+300813018,2010-08-13,Seattle Storm at Connecticut Sun,Seattle Storm,68,Connecticut Sun,88,Mohegan Sun Arena,0,False
+300813020,2010-08-13,New York Liberty at Atlanta Dream,New York Liberty,90,Atlanta Dream,83,,0,False
+300813017,2010-08-14,Tulsa Shock at San Antonio Silver Stars,Tulsa Shock,74,San Antonio Silver Stars,94,,0,False
+300814009,2010-08-14,Phoenix Mercury at New York Liberty,Phoenix Mercury,69,New York Liberty,107,Madison Square Garden,0,False
+300814003,2010-08-15,Los Angeles Sparks at Tulsa Shock,Los Angeles Sparks,92,Tulsa Shock,87,,0,False
+300814019,2010-08-15,Atlanta Dream at Chicago Sky,Atlanta Dream,98,Chicago Sky,74,,0,False
+300815008,2010-08-15,San Antonio Silver Stars at Minnesota Lynx,San Antonio Silver Stars,78,Minnesota Lynx,84,Target Center,0,False
+300815016,2010-08-15,Seattle Storm at Washington Mystics,Seattle Storm,71,Washington Mystics,80,,0,False
+300815018,2010-08-15,Indiana Fever at Connecticut Sun,Indiana Fever,79,Connecticut Sun,66,Mohegan Sun Arena,0,False
+300817009,2010-08-17,Indiana Fever at New York Liberty,Indiana Fever,57,New York Liberty,78,Madison Square Garden,0,False
+300817018,2010-08-17,Tulsa Shock at Connecticut Sun,Tulsa Shock,62,Connecticut Sun,90,Mohegan Sun Arena,0,False
+300817020,2010-08-17,Chicago Sky at Atlanta Dream,Chicago Sky,84,Atlanta Dream,79,,0,False
+300817006,2010-08-18,Phoenix Mercury at Los Angeles Sparks,Phoenix Mercury,90,Los Angeles Sparks,84,crypto.com Arena,0,False
+300817014,2010-08-18,Minnesota Lynx at Seattle Storm,Minnesota Lynx,64,Seattle Storm,68,KeyArena,0,False
+300817017,2010-08-18,Washington Mystics at San Antonio Silver Stars,Washington Mystics,76,San Antonio Silver Stars,66,,0,False
+300819009,2010-08-19,Tulsa Shock at New York Liberty,Tulsa Shock,85,New York Liberty,95,Madison Square Garden,0,False
+300820016,2010-08-20,New York Liberty at Washington Mystics,New York Liberty,74,Washington Mystics,75,,0,False
+300820006,2010-08-21,Minnesota Lynx at Los Angeles Sparks,Minnesota Lynx,91,Los Angeles Sparks,98,crypto.com Arena,0,False
+300820011,2010-08-21,Seattle Storm at Phoenix Mercury,Seattle Storm,78,Phoenix Mercury,73,,0,False
+300820017,2010-08-21,Indiana Fever at San Antonio Silver Stars,Indiana Fever,61,San Antonio Silver Stars,75,,0,False
+300820019,2010-08-21,Connecticut Sun at Chicago Sky,Connecticut Sun,78,Chicago Sky,71,,0,False
+300821003,2010-08-22,Chicago Sky at Tulsa Shock,Chicago Sky,71,Tulsa Shock,84,,0,False
+300821014,2010-08-22,Los Angeles Sparks at Seattle Storm,Los Angeles Sparks,75,Seattle Storm,76,KeyArena,0,False
+300822005,2010-08-22,Minnesota Lynx at Indiana Fever,Minnesota Lynx,83,Indiana Fever,79,,0,True
+300822009,2010-08-22,Connecticut Sun at New York Liberty,Connecticut Sun,87,New York Liberty,88,Madison Square Garden,0,True
+300822017,2010-08-22,Phoenix Mercury at San Antonio Silver Stars,Phoenix Mercury,82,San Antonio Silver Stars,83,,0,False
+300822020,2010-08-22,Washington Mystics at Atlanta Dream,Washington Mystics,90,Atlanta Dream,81,,0,False

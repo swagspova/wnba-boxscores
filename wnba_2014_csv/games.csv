@@ -1,0 +1,206 @@
+﻿GameID,Date,Name,Away,AwayScore,Home,HomeScore,Venue,Attendance,Overtime
+400539461,2014-05-16,New York Liberty at Connecticut Sun,New York Liberty,75,Connecticut Sun,54,Mohegan Sun Arena,6039,False
+400539462,2014-05-16,Minnesota Lynx at Washington Mystics,Minnesota Lynx,89,Washington Mystics,77,Capital One Arena,7395,False
+400539463,2014-05-16,San Antonio Stars at Atlanta Dream,San Antonio Stars,75,Atlanta Dream,79,State Farm Arena,4575,False
+400539464,2014-05-17,Indiana Fever at Chicago Sky,Indiana Fever,71,Chicago Sky,74,Allstate Arena,6721,False
+400539465,2014-05-17,Los Angeles Sparks at Seattle Storm,Los Angeles Sparks,80,Seattle Storm,69,KeyArena,8749,False
+400539466,2014-05-17,Atlanta Dream at Indiana Fever,Atlanta Dream,90,Indiana Fever,88,Gainbridge Fieldhouse,8275,True
+400539467,2014-05-18,Chicago Sky at New York Liberty,Chicago Sky,79,New York Liberty,65,Madison Square Garden,9131,False
+400539468,2014-05-18,Tulsa Shock at San Antonio Stars,Tulsa Shock,76,San Antonio Stars,80,Frost Bank Center,7665,False
+400539469,2014-05-18,Seattle Storm at Phoenix Mercury,Seattle Storm,64,Phoenix Mercury,81,Mortgage Matchup Center,10200,False
+400539470,2014-05-18,Connecticut Sun at Minnesota Lynx,Connecticut Sun,87,Minnesota Lynx,90,Target Center,9434,True
+400539471,2014-05-19,Phoenix Mercury at Los Angeles Sparks,Phoenix Mercury,74,Los Angeles Sparks,69,crypto.com Arena,10138,False
+400539472,2014-05-21,Connecticut Sun at Chicago Sky,Connecticut Sun,68,Chicago Sky,78,Allstate Arena,4951,False
+400539473,2014-05-23,Seattle Storm at Connecticut Sun,Seattle Storm,59,Connecticut Sun,71,Mohegan Sun Arena,6573,False
+400539474,2014-05-23,Washington Mystics at Indiana Fever,Washington Mystics,79,Indiana Fever,63,Gainbridge Fieldhouse,5632,False
+400539475,2014-05-24,Minnesota Lynx at Tulsa Shock,Minnesota Lynx,94,Tulsa Shock,93,BOK Center,6845,False
+400539476,2014-05-24,San Antonio Stars at Phoenix Mercury,San Antonio Stars,78,Phoenix Mercury,74,Mortgage Matchup Center,9171,False
+400539477,2014-05-24,Seattle Storm at Washington Mystics,Seattle Storm,73,Washington Mystics,65,Capital One Arena,5847,False
+400539478,2014-05-25,Atlanta Dream at Chicago Sky,Atlanta Dream,73,Chicago Sky,87,Allstate Arena,4136,False
+400539479,2014-05-25,New York Liberty at Minnesota Lynx,New York Liberty,82,Minnesota Lynx,87,Target Center,8323,False
+400539480,2014-05-25,San Antonio Stars at Los Angeles Sparks,San Antonio Stars,62,Los Angeles Sparks,83,crypto.com Arena,5317,False
+400539481,2014-05-25,Indiana Fever at Atlanta Dream,Indiana Fever,82,Atlanta Dream,77,State Farm Arena,5517,True
+400539482,2014-05-26,Minnesota Lynx at Chicago Sky,Minnesota Lynx,75,Chicago Sky,72,Allstate Arena,6058,False
+400539483,2014-05-27,Seattle Storm at New York Liberty,Seattle Storm,64,New York Liberty,70,Madison Square Garden,7259,False
+400539484,2014-05-29,Tulsa Shock at San Antonio Stars,Tulsa Shock,79,San Antonio Stars,82,Frost Bank Center,5286,False
+400539485,2014-05-29,Connecticut Sun at Indiana Fever,Connecticut Sun,65,Indiana Fever,79,Gainbridge Fieldhouse,6305,False
+400539486,2014-05-30,New York Liberty at Washington Mystics,New York Liberty,60,Washington Mystics,68,Capital One Arena,7395,False
+400539487,2014-05-30,Seattle Storm at Atlanta Dream,Seattle Storm,69,Atlanta Dream,80,State Farm Arena,5486,False
+400539488,2014-05-31,San Antonio Stars at Minnesota Lynx,San Antonio Stars,72,Minnesota Lynx,88,Target Center,8734,False
+400539489,2014-05-31,Connecticut Sun at Chicago Sky,Connecticut Sun,82,Chicago Sky,101,Allstate Arena,5693,False
+400539490,2014-05-31,Tulsa Shock at Phoenix Mercury,Tulsa Shock,78,Phoenix Mercury,100,Mortgage Matchup Center,7923,False
+400539491,2014-05-31,New York Liberty at Indiana Fever,New York Liberty,66,Indiana Fever,70,Gainbridge Fieldhouse,7025,False
+400539492,2014-06-01,Atlanta Dream at Connecticut Sun,Atlanta Dream,76,Connecticut Sun,85,Mohegan Sun Arena,6071,False
+400539493,2014-06-01,Los Angeles Sparks at Washington Mystics,Los Angeles Sparks,84,Washington Mystics,92,Capital One Arena,5828,True
+400539494,2014-06-01,Minnesota Lynx at San Antonio Stars,Minnesota Lynx,87,San Antonio Stars,79,Frost Bank Center,5098,False
+400539495,2014-06-02,Tulsa Shock at Seattle Storm,Tulsa Shock,60,Seattle Storm,62,KeyArena,6128,False
+400539496,2014-06-03,Los Angeles Sparks at Atlanta Dream,Los Angeles Sparks,85,Atlanta Dream,93,State Farm Arena,5409,False
+400539497,2014-06-04,Seattle Storm at Phoenix Mercury,Seattle Storm,72,Phoenix Mercury,87,Mortgage Matchup Center,8206,False
+400539498,2014-06-05,Washington Mystics at Connecticut Sun,Washington Mystics,74,Connecticut Sun,66,Mohegan Sun Arena,5014,False
+400539499,2014-06-05,San Antonio Stars at New York Liberty,San Antonio Stars,87,New York Liberty,75,Madison Square Garden,7983,False
+400539500,2014-06-06,Indiana Fever at Washington Mystics,Indiana Fever,64,Washington Mystics,61,Capital One Arena,7155,False
+400539501,2014-06-07,Phoenix Mercury at Tulsa Shock,Phoenix Mercury,78,Tulsa Shock,94,BOK Center,4975,False
+400539502,2014-06-07,Los Angeles Sparks at Chicago Sky,Los Angeles Sparks,102,Chicago Sky,88,Allstate Arena,6681,False
+400539503,2014-06-07,Minnesota Lynx at Seattle Storm,Minnesota Lynx,62,Seattle Storm,65,KeyArena,6836,False
+400539504,2014-06-07,Chicago Sky at Atlanta Dream,Chicago Sky,59,Atlanta Dream,97,State Farm Arena,5458,False
+400539505,2014-06-07,Indiana Fever at Connecticut Sun,Indiana Fever,71,Connecticut Sun,88,Mohegan Sun Arena,5105,False
+400539506,2014-06-08,Phoenix Mercury at San Antonio Stars,Phoenix Mercury,91,San Antonio Stars,79,Frost Bank Center,5808,True
+400539507,2014-06-08,Washington Mystics at New York Liberty,Washington Mystics,64,New York Liberty,81,Madison Square Garden,8747,False
+400539508,2014-06-08,Minnesota Lynx at Los Angeles Sparks,Minnesota Lynx,85,Los Angeles Sparks,72,crypto.com Arena,8770,False
+400539509,2014-06-10,New York Liberty at Tulsa Shock,New York Liberty,57,Tulsa Shock,72,BOK Center,4542,False
+400539510,2014-06-10,Phoenix Mercury at Washington Mystics,Phoenix Mercury,81,Washington Mystics,66,Capital One Arena,7281,False
+400539511,2014-06-11,Seattle Storm at Chicago Sky,Seattle Storm,80,Chicago Sky,76,Allstate Arena,3958,False
+400539512,2014-06-11,Seattle Storm at Indiana Fever,Seattle Storm,68,Indiana Fever,76,Gainbridge Fieldhouse,7925,False
+400539513,2014-06-12,Phoenix Mercury at Connecticut Sun,Phoenix Mercury,95,Connecticut Sun,96,Mohegan Sun Arena,5760,False
+400539514,2014-06-13,Chicago Sky at Washington Mystics,Chicago Sky,68,Washington Mystics,79,Capital One Arena,7198,False
+400539515,2014-06-13,Minnesota Lynx at Atlanta Dream,Minnesota Lynx,82,Atlanta Dream,85,State Farm Arena,6684,False
+400539516,2014-06-13,Connecticut Sun at New York Liberty,Connecticut Sun,83,New York Liberty,75,Madison Square Garden,7911,False
+400539517,2014-06-14,Seattle Storm at San Antonio Stars,Seattle Storm,79,San Antonio Stars,72,Frost Bank Center,5012,False
+400539518,2014-06-14,Los Angeles Sparks at Tulsa Shock,Los Angeles Sparks,67,Tulsa Shock,69,BOK Center,5058,False
+400539519,2014-06-15,Los Angeles Sparks at San Antonio Stars,Los Angeles Sparks,74,San Antonio Stars,101,Frost Bank Center,6242,False
+400539520,2014-06-15,Phoenix Mercury at Minnesota Lynx,Phoenix Mercury,80,Minnesota Lynx,72,Target Center,8957,False
+400539521,2014-06-15,New York Liberty at Connecticut Sun,New York Liberty,72,Connecticut Sun,76,Mohegan Sun Arena,5480,False
+400539522,2014-06-15,Atlanta Dream at Washington Mystics,Atlanta Dream,75,Washington Mystics,67,Capital One Arena,7229,False
+400539523,2014-06-15,Seattle Storm at Tulsa Shock,Seattle Storm,79,Tulsa Shock,85,BOK Center,4141,False
+400539524,2014-06-17,Indiana Fever at Connecticut Sun,Indiana Fever,67,Connecticut Sun,89,Mohegan Sun Arena,4356,False
+400539525,2014-06-18,Minnesota Lynx at Los Angeles Sparks,Minnesota Lynx,94,Los Angeles Sparks,77,crypto.com Arena,9636,False
+400539526,2014-06-18,Washington Mystics at Atlanta Dream,Washington Mystics,73,Atlanta Dream,83,State Farm Arena,8895,False
+400539527,2014-06-18,New York Liberty at Chicago Sky,New York Liberty,100,Chicago Sky,105,Allstate Arena,6716,True
+400539528,2014-06-19,Minnesota Lynx at Phoenix Mercury,Minnesota Lynx,79,Phoenix Mercury,92,Mortgage Matchup Center,8963,False
+400539529,2014-06-20,San Antonio Stars at Seattle Storm,San Antonio Stars,87,Seattle Storm,82,KeyArena,5376,True
+400539530,2014-06-20,Tulsa Shock at Los Angeles Sparks,Tulsa Shock,77,Los Angeles Sparks,87,crypto.com Arena,8953,False
+400539531,2014-06-20,New York Liberty at Atlanta Dream,New York Liberty,64,Atlanta Dream,85,State Farm Arena,6129,False
+400539532,2014-06-21,Washington Mystics at Minnesota Lynx,Washington Mystics,65,Minnesota Lynx,75,Target Center,8813,False
+400539533,2014-06-21,Indiana Fever at Chicago Sky,Indiana Fever,83,Chicago Sky,75,Allstate Arena,6488,False
+400539534,2014-06-21,Tulsa Shock at Phoenix Mercury,Tulsa Shock,80,Phoenix Mercury,91,Mortgage Matchup Center,9098,False
+400539535,2014-06-22,Tulsa Shock at Chicago Sky,Tulsa Shock,105,Chicago Sky,99,Allstate Arena,6711,True
+400539536,2014-06-22,Atlanta Dream at New York Liberty,Atlanta Dream,78,New York Liberty,85,Madison Square Garden,8112,False
+400539537,2014-06-22,San Antonio Stars at Los Angeles Sparks,San Antonio Stars,72,Los Angeles Sparks,69,crypto.com Arena,7751,False
+400539538,2014-06-22,Indiana Fever at Minnesota Lynx,Indiana Fever,77,Minnesota Lynx,83,Target Center,8704,False
+400539539,2014-06-23,Washington Mystics at Seattle Storm,Washington Mystics,86,Seattle Storm,89,KeyArena,5421,True
+400539540,2014-06-24,Washington Mystics at San Antonio Stars,Washington Mystics,81,San Antonio Stars,70,Frost Bank Center,10973,False
+400539541,2014-06-24,Seattle Storm at Los Angeles Sparks,Seattle Storm,57,Los Angeles Sparks,65,crypto.com Arena,8593,False
+400539542,2014-06-25,Chicago Sky at Connecticut Sun,Chicago Sky,69,Connecticut Sun,79,Mohegan Sun Arena,5881,False
+400539543,2014-06-25,Tulsa Shock at Indiana Fever,Tulsa Shock,107,Indiana Fever,102,Gainbridge Fieldhouse,7367,True
+400539544,2014-06-27,Atlanta Dream at San Antonio Stars,Atlanta Dream,81,San Antonio Stars,79,Frost Bank Center,6371,False
+400539545,2014-06-27,Phoenix Mercury at Indiana Fever,Phoenix Mercury,81,Indiana Fever,76,Gainbridge Fieldhouse,7762,False
+400539546,2014-06-27,Connecticut Sun at Washington Mystics,Connecticut Sun,63,Washington Mystics,69,Capital One Arena,7119,False
+400539547,2014-06-27,Chicago Sky at New York Liberty,Chicago Sky,73,New York Liberty,69,Madison Square Garden,7911,False
+400539548,2014-06-28,Minnesota Lynx at Seattle Storm,Minnesota Lynx,71,Seattle Storm,81,KeyArena,6547,False
+400539549,2014-06-28,Los Angeles Sparks at Tulsa Shock,Los Angeles Sparks,92,Tulsa Shock,89,BOK Center,5136,True
+400539550,2014-06-29,Connecticut Sun at New York Liberty,Connecticut Sun,65,New York Liberty,67,Madison Square Garden,7023,False
+400539551,2014-06-29,San Antonio Stars at Washington Mystics,San Antonio Stars,73,Washington Mystics,65,Capital One Arena,7203,False
+400539552,2014-06-29,Phoenix Mercury at Tulsa Shock,Phoenix Mercury,80,Tulsa Shock,77,BOK Center,5939,False
+400539553,2014-06-29,Atlanta Dream at Indiana Fever,Atlanta Dream,76,Indiana Fever,68,Gainbridge Fieldhouse,8014,False
+400539554,2014-06-29,Seattle Storm at Minnesota Lynx,Seattle Storm,69,Minnesota Lynx,74,Target Center,8814,False
+400539555,2014-07-01,San Antonio Stars at Connecticut Sun,San Antonio Stars,74,Connecticut Sun,71,Mohegan Sun Arena,4873,False
+400539556,2014-07-01,Tulsa Shock at New York Liberty,Tulsa Shock,74,New York Liberty,90,Madison Square Garden,7414,False
+400539557,2014-07-02,Indiana Fever at Atlanta Dream,Indiana Fever,77,Atlanta Dream,70,State Farm Arena,5037,False
+400539558,2014-07-02,Chicago Sky at Los Angeles Sparks,Chicago Sky,90,Los Angeles Sparks,83,crypto.com Arena,7201,False
+400539559,2014-07-02,Indiana Fever at Washington Mystics,Indiana Fever,80,Washington Mystics,77,Capital One Arena,7096,False
+400539560,2014-07-03,Chicago Sky at Phoenix Mercury,Chicago Sky,69,Phoenix Mercury,87,Mortgage Matchup Center,7845,False
+400539561,2014-07-03,Tulsa Shock at Connecticut Sun,Tulsa Shock,96,Connecticut Sun,83,Mohegan Sun Arena,5396,False
+400539562,2014-07-04,San Antonio Stars at Minnesota Lynx,San Antonio Stars,84,Minnesota Lynx,91,Target Center,7622,False
+400539563,2014-07-04,Los Angeles Sparks at Seattle Storm,Los Angeles Sparks,70,Seattle Storm,56,KeyArena,5288,False
+400539564,2014-07-05,San Antonio Stars at Indiana Fever,San Antonio Stars,71,Indiana Fever,70,Gainbridge Fieldhouse,8531,False
+400539565,2014-07-05,Washington Mystics at Atlanta Dream,Washington Mystics,73,Atlanta Dream,86,State Farm Arena,6382,False
+400539566,2014-07-06,Connecticut Sun at Tulsa Shock,Connecticut Sun,78,Tulsa Shock,76,BOK Center,5943,False
+400539567,2014-07-06,Chicago Sky at Seattle Storm,Chicago Sky,73,Seattle Storm,80,KeyArena,6387,False
+400539568,2014-07-06,Minnesota Lynx at New York Liberty,Minnesota Lynx,80,New York Liberty,87,Madison Square Garden,8151,False
+400539569,2014-07-06,Phoenix Mercury at Los Angeles Sparks,Phoenix Mercury,94,Los Angeles Sparks,89,crypto.com Arena,8064,False
+400539570,2014-07-08,Connecticut Sun at Atlanta Dream,Connecticut Sun,71,Atlanta Dream,83,McCamish Pavilion,3496,False
+400539571,2014-07-09,Indiana Fever at Tulsa Shock,Indiana Fever,78,Tulsa Shock,76,BOK Center,4107,False
+400539572,2014-07-09,Los Angeles Sparks at Minnesota Lynx,Los Angeles Sparks,72,Minnesota Lynx,83,Target Center,7920,False
+400539573,2014-07-09,Washington Mystics at Chicago Sky,Washington Mystics,72,Chicago Sky,65,Allstate Arena,16402,False
+400539574,2014-07-09,Seattle Storm at Phoenix Mercury,Seattle Storm,58,Phoenix Mercury,78,Mortgage Matchup Center,9155,False
+400539575,2014-07-10,New York Liberty at San Antonio Stars,New York Liberty,66,San Antonio Stars,80,Frost Bank Center,5917,False
+400539576,2014-07-10,Connecticut Sun at Indiana Fever,Connecticut Sun,68,Indiana Fever,72,Gainbridge Fieldhouse,10440,False
+400539577,2014-07-11,Minnesota Lynx at Tulsa Shock,Minnesota Lynx,91,Tulsa Shock,85,BOK Center,4961,False
+400539578,2014-07-11,Los Angeles Sparks at New York Liberty,Los Angeles Sparks,68,New York Liberty,54,Madison Square Garden,9632,False
+400539579,2014-07-12,Seattle Storm at San Antonio Stars,Seattle Storm,88,San Antonio Stars,67,Frost Bank Center,12117,False
+400539580,2014-07-12,Phoenix Mercury at Chicago Sky,Phoenix Mercury,72,Chicago Sky,66,Allstate Arena,7076,False
+400539581,2014-07-12,Atlanta Dream at Indiana Fever,Atlanta Dream,93,Indiana Fever,74,Gainbridge Fieldhouse,8562,False
+400539582,2014-07-13,Washington Mystics at Tulsa Shock,Washington Mystics,91,Tulsa Shock,74,BOK Center,5958,False
+400539583,2014-07-13,Los Angeles Sparks at Connecticut Sun,Los Angeles Sparks,90,Connecticut Sun,64,Mohegan Sun Arena,6817,False
+400539584,2014-07-13,Seattle Storm at Minnesota Lynx,Seattle Storm,60,Minnesota Lynx,77,Target Center,9114,False
+400539585,2014-07-13,San Antonio Stars at Phoenix Mercury,San Antonio Stars,61,Phoenix Mercury,90,Mortgage Matchup Center,9044,False
+400539586,2014-07-13,Chicago Sky at Atlanta Dream,Chicago Sky,79,Atlanta Dream,81,McCamish Pavilion,4118,True
+400539587,2014-07-15,Connecticut Sun at Seattle Storm,Connecticut Sun,86,Seattle Storm,63,KeyArena,8782,False
+400539588,2014-07-16,Los Angeles Sparks at Indiana Fever,Los Angeles Sparks,86,Indiana Fever,78,Gainbridge Fieldhouse,7835,False
+400539589,2014-07-16,Washington Mystics at Phoenix Mercury,Washington Mystics,78,Phoenix Mercury,90,Mortgage Matchup Center,8229,False
+400539590,2014-07-16,Atlanta Dream at New York Liberty,Atlanta Dream,75,New York Liberty,77,Madison Square Garden,17252,False
+400539591,2014-07-16,Tulsa Shock at Minnesota Lynx,Tulsa Shock,82,Minnesota Lynx,93,Target Center,16413,False
+400539592,2014-07-17,San Antonio Stars at Tulsa Shock,San Antonio Stars,90,Tulsa Shock,95,BOK Center,6165,False
+400539593,2014-07-17,Chicago Sky at Indiana Fever,Chicago Sky,64,Indiana Fever,82,Gainbridge Fieldhouse,8333,False
+400539594,2014-07-18,Connecticut Sun at Phoenix Mercury,Connecticut Sun,85,Phoenix Mercury,101,Mortgage Matchup Center,9400,False
+400539595,2014-07-18,Washington Mystics at Los Angeles Sparks,Washington Mystics,79,Los Angeles Sparks,75,crypto.com Arena,7240,False
+400562214,2014-07-19,Eastern Conf East at Western Conf West,EAST,125,WEST,124,Mortgage Matchup Center,14685,True
+400539596,2014-07-23,Indiana Fever at Chicago Sky,Indiana Fever,57,Chicago Sky,60,Allstate Arena,5891,False
+400539597,2014-07-23,Tulsa Shock at San Antonio Stars,Tulsa Shock,93,San Antonio Stars,95,Frost Bank Center,6041,False
+400539598,2014-07-23,Phoenix Mercury at Seattle Storm,Phoenix Mercury,89,Seattle Storm,71,KeyArena,7429,False
+400539599,2014-07-23,Atlanta Dream at Minnesota Lynx,Atlanta Dream,108,Minnesota Lynx,112,Target Center,9332,True
+400539600,2014-07-23,Connecticut Sun at Washington Mystics,Connecticut Sun,75,Washington Mystics,89,Capital One Arena,16028,False
+400539601,2014-07-24,New York Liberty at Los Angeles Sparks,New York Liberty,66,Los Angeles Sparks,64,crypto.com Arena,9089,False
+400539602,2014-07-25,New York Liberty at Seattle Storm,New York Liberty,84,Seattle Storm,80,KeyArena,4863,True
+400539603,2014-07-25,Phoenix Mercury at Los Angeles Sparks,Phoenix Mercury,93,Los Angeles Sparks,73,crypto.com Arena,10047,False
+400539604,2014-07-25,Tulsa Shock at Washington Mystics,Tulsa Shock,77,Washington Mystics,82,Capital One Arena,8616,False
+400539605,2014-07-25,Chicago Sky at Atlanta Dream,Chicago Sky,79,Atlanta Dream,75,McCamish Pavilion,4544,False
+400539606,2014-07-26,San Antonio Stars at Minnesota Lynx,San Antonio Stars,78,Minnesota Lynx,88,Target Center,9104,False
+400539609,2014-07-26,Los Angeles Sparks at Seattle Storm,Los Angeles Sparks,77,Seattle Storm,69,KeyArena,5546,False
+400539607,2014-07-27,Indiana Fever at San Antonio Stars,Indiana Fever,75,San Antonio Stars,68,Frost Bank Center,7649,False
+400539608,2014-07-27,New York Liberty at Phoenix Mercury,New York Liberty,63,Phoenix Mercury,78,Mortgage Matchup Center,9527,False
+400539610,2014-07-27,Minnesota Lynx at Connecticut Sun,Minnesota Lynx,76,Connecticut Sun,65,Mohegan Sun Arena,8019,False
+400539611,2014-07-27,Atlanta Dream at Washington Mystics,Atlanta Dream,67,Washington Mystics,77,Capital One Arena,8137,False
+400539612,2014-07-27,Chicago Sky at Tulsa Shock,Chicago Sky,69,Tulsa Shock,79,BOK Center,5540,False
+400539613,2014-07-29,Indiana Fever at Los Angeles Sparks,Indiana Fever,73,Los Angeles Sparks,77,crypto.com Arena,6413,False
+400539614,2014-07-29,Connecticut Sun at Atlanta Dream,Connecticut Sun,80,Atlanta Dream,89,State Farm Arena,4308,False
+400539615,2014-07-29,Washington Mystics at New York Liberty,Washington Mystics,76,New York Liberty,80,Madison Square Garden,8946,True
+400539616,2014-07-30,Chicago Sky at San Antonio Stars,Chicago Sky,74,San Antonio Stars,92,Frost Bank Center,8986,False
+400539617,2014-07-30,Seattle Storm at Tulsa Shock,Seattle Storm,74,Tulsa Shock,80,BOK Center,4735,False
+400539618,2014-07-30,Los Angeles Sparks at Phoenix Mercury,Los Angeles Sparks,69,Phoenix Mercury,90,Mortgage Matchup Center,8983,False
+400539619,2014-08-01,New York Liberty at Chicago Sky,New York Liberty,74,Chicago Sky,87,Allstate Arena,6043,False
+400539620,2014-08-01,Phoenix Mercury at Minnesota Lynx,Phoenix Mercury,67,Minnesota Lynx,75,Target Center,9513,False
+400539621,2014-08-01,Atlanta Dream at Tulsa Shock,Atlanta Dream,85,Tulsa Shock,75,BOK Center,6841,False
+400539622,2014-08-01,Indiana Fever at Seattle Storm,Indiana Fever,76,Seattle Storm,67,KeyArena,6179,False
+400539623,2014-08-02,Connecticut Sun at San Antonio Stars,Connecticut Sun,89,San Antonio Stars,79,Frost Bank Center,8816,False
+400539624,2014-08-03,Minnesota Lynx at Tulsa Shock,Minnesota Lynx,84,Tulsa Shock,75,BOK Center,6339,False
+400539625,2014-08-03,Indiana Fever at Phoenix Mercury,Indiana Fever,69,Phoenix Mercury,79,Mortgage Matchup Center,9239,False
+400539626,2014-08-03,New York Liberty at Atlanta Dream,New York Liberty,83,Atlanta Dream,76,State Farm Arena,6547,False
+400539627,2014-08-03,Connecticut Sun at Los Angeles Sparks,Connecticut Sun,69,Los Angeles Sparks,70,crypto.com Arena,8110,False
+400539628,2014-08-03,Washington Mystics at Chicago Sky,Washington Mystics,65,Chicago Sky,76,Allstate Arena,6107,False
+400539629,2014-08-04,San Antonio Stars at Seattle Storm,San Antonio Stars,65,Seattle Storm,71,KeyArena,5736,False
+400539630,2014-08-05,Chicago Sky at Connecticut Sun,Chicago Sky,82,Connecticut Sun,66,Mohegan Sun Arena,5343,False
+400539631,2014-08-05,Minnesota Lynx at Indiana Fever,Minnesota Lynx,66,Indiana Fever,64,Gainbridge Fieldhouse,6556,False
+400539632,2014-08-05,New York Liberty at Washington Mystics,New York Liberty,46,Washington Mystics,79,Capital One Arena,7105,False
+400539633,2014-08-06,Atlanta Dream at Phoenix Mercury,Atlanta Dream,67,Phoenix Mercury,75,Mortgage Matchup Center,12346,False
+400539634,2014-08-06,Tulsa Shock at Los Angeles Sparks,Tulsa Shock,96,Los Angeles Sparks,90,crypto.com Arena,7832,False
+400539635,2014-08-08,Chicago Sky at Minnesota Lynx,Chicago Sky,64,Minnesota Lynx,74,Target Center,9222,False
+400539636,2014-08-08,Phoenix Mercury at San Antonio Stars,Phoenix Mercury,78,San Antonio Stars,73,Frost Bank Center,7022,True
+400539637,2014-08-08,Atlanta Dream at Seattle Storm,Atlanta Dream,68,Seattle Storm,88,KeyArena,9686,False
+400539638,2014-08-08,Washington Mystics at Indiana Fever,Washington Mystics,74,Indiana Fever,61,Gainbridge Fieldhouse,7089,False
+400539639,2014-08-08,Connecticut Sun at New York Liberty,Connecticut Sun,66,New York Liberty,71,Madison Square Garden,9125,False
+400539640,2014-08-09,San Antonio Stars at Tulsa Shock,San Antonio Stars,62,Tulsa Shock,79,BOK Center,6990,False
+400539641,2014-08-09,Atlanta Dream at Los Angeles Sparks,Atlanta Dream,77,Los Angeles Sparks,80,crypto.com Arena,8100,True
+400539642,2014-08-10,Minnesota Lynx at Phoenix Mercury,Minnesota Lynx,80,Phoenix Mercury,82,Mortgage Matchup Center,12379,False
+400539643,2014-08-10,Washington Mystics at Connecticut Sun,Washington Mystics,81,Connecticut Sun,89,Mohegan Sun Arena,7348,True
+400539644,2014-08-10,Indiana Fever at New York Liberty,Indiana Fever,90,New York Liberty,76,Madison Square Garden,8482,False
+400539645,2014-08-10,Los Angeles Sparks at San Antonio Stars,Los Angeles Sparks,76,San Antonio Stars,82,Frost Bank Center,9573,False
+400539646,2014-08-10,Atlanta Dream at Chicago Sky,Atlanta Dream,69,Chicago Sky,80,Allstate Arena,6021,False
+400539647,2014-08-11,Tulsa Shock at Seattle Storm,Tulsa Shock,68,Seattle Storm,74,KeyArena,6079,False
+400539648,2014-08-12,Phoenix Mercury at New York Liberty,Phoenix Mercury,76,New York Liberty,64,Madison Square Garden,9617,False
+400539649,2014-08-13,Los Angeles Sparks at Minnesota Lynx,Los Angeles Sparks,71,Minnesota Lynx,63,Target Center,9132,False
+400539650,2014-08-13,Chicago Sky at Washington Mystics,Chicago Sky,72,Washington Mystics,69,Capital One Arena,16117,False
+400539651,2014-08-13,Phoenix Mercury at Atlanta Dream,Phoenix Mercury,82,Atlanta Dream,96,State Farm Arena,7663,False
+400539652,2014-08-14,New York Liberty at Indiana Fever,New York Liberty,63,Indiana Fever,76,Gainbridge Fieldhouse,8030,False
+400539653,2014-08-15,Washington Mystics at Connecticut Sun,Washington Mystics,71,Connecticut Sun,67,Mohegan Sun Arena,5898,False
+400539654,2014-08-15,Tulsa Shock at Atlanta Dream,Tulsa Shock,76,Atlanta Dream,92,State Farm Arena,9439,False
+400539655,2014-08-16,Minnesota Lynx at San Antonio Stars,Minnesota Lynx,76,San Antonio Stars,92,Frost Bank Center,12659,False
+400539656,2014-08-16,Seattle Storm at Los Angeles Sparks,Seattle Storm,65,Los Angeles Sparks,77,crypto.com Arena,9647,False
+400539657,2014-08-16,Chicago Sky at Indiana Fever,Chicago Sky,67,Indiana Fever,71,Gainbridge Fieldhouse,10625,False
+400539658,2014-08-16,New York Liberty at Washington Mystics,New York Liberty,73,Washington Mystics,61,Capital One Arena,9664,False
+400539659,2014-08-17,Los Angeles Sparks at Phoenix Mercury,Los Angeles Sparks,69,Phoenix Mercury,76,Mortgage Matchup Center,12756,False
+400539660,2014-08-17,Atlanta Dream at Connecticut Sun,Atlanta Dream,55,Connecticut Sun,84,Mohegan Sun Arena,7689,False
+400539661,2014-08-17,San Antonio Stars at Chicago Sky,San Antonio Stars,84,Chicago Sky,72,Allstate Arena,7987,False
+400539662,2014-08-17,Indiana Fever at New York Liberty,Indiana Fever,61,New York Liberty,73,Madison Square Garden,9432,False
+400544875,2014-08-17,Tulsa Shock at Minnesota Lynx,Tulsa Shock,63,Minnesota Lynx,80,Target Center,9505,False
+400539664,2014-08-18,Phoenix Mercury at Seattle Storm,Phoenix Mercury,78,Seattle Storm,65,KeyArena,9149,False

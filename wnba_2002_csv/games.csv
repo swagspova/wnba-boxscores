@@ -1,0 +1,258 @@
+﻿GameID,Date,Name,Away,AwayScore,Home,HomeScore,Venue,Attendance,Overtime
+220525006,2002-05-25,New York Liberty at Los Angeles Sparks,New York Liberty,64,Los Angeles Sparks,72,crypto.com Arena,0,False
+220525008,2002-05-26,Utah Starzz at Minnesota Lynx,Utah Starzz,79,Minnesota Lynx,75,Target Center,0,False
+220527004,2002-05-27,Los Angeles Sparks at Houston Comets,Los Angeles Sparks,68,Houston Comets,55,,0,False
+220528007,2002-05-28,Minnesota Lynx at Miami Sol,Minnesota Lynx,66,Miami Sol,63,AmericanAirlines Arena,0,False
+220529004,2002-05-30,Phoenix Mercury at Houston Comets,Phoenix Mercury,56,Houston Comets,61,,0,False
+220529012,2002-05-30,New York Liberty at Portland Fire,New York Liberty,84,Portland Fire,62,Moda Center,0,False
+220530007,2002-05-30,Los Angeles Sparks at Miami Sol,Los Angeles Sparks,69,Miami Sol,65,AmericanAirlines Arena,0,False
+220530010,2002-05-30,Detroit Shock at Orlando Miracle,Detroit Shock,66,Orlando Miracle,80,,0,False
+220530014,2002-05-31,New York Liberty at Seattle Storm,New York Liberty,78,Seattle Storm,61,KeyArena,0,False
+220530015,2002-05-31,Portland Fire at Utah Starzz,Portland Fire,64,Utah Starzz,69,,0,False
+220601002,2002-06-01,Houston Comets at Cleveland Rockers,Houston Comets,69,Cleveland Rockers,65,Quicken Loans Arena,0,False
+220601016,2002-06-01,Orlando Miracle at Washington Mystics,Orlando Miracle,82,Washington Mystics,93,Capital One Arena,0,False
+220601001,2002-06-02,Los Angeles Sparks at Charlotte Sting,Los Angeles Sparks,87,Charlotte Sting,94,,0,False
+220601005,2002-06-02,Detroit Shock at Indiana Fever,Detroit Shock,62,Indiana Fever,79,,0,False
+220601011,2002-06-02,Utah Starzz at Phoenix Mercury,Utah Starzz,66,Phoenix Mercury,71,Mortgage Matchup Center,0,False
+220601013,2002-06-02,Minnesota Lynx at Sacramento Monarchs,Minnesota Lynx,63,Sacramento Monarchs,61,,0,False
+220602003,2002-06-02,Indiana Fever at Detroit Shock,Indiana Fever,78,Detroit Shock,65,The Palace of Auburn Hills,0,False
+220602009,2002-06-02,Miami Sol at New York Liberty,Miami Sol,52,New York Liberty,58,Madison Square Garden,0,False
+220602012,2002-06-02,Seattle Storm at Portland Fire,Seattle Storm,57,Portland Fire,47,Moda Center,0,False
+220603001,2002-06-03,Houston Comets at Charlotte Sting,Houston Comets,52,Charlotte Sting,67,,0,False
+220603006,2002-06-04,Portland Fire at Los Angeles Sparks,Portland Fire,72,Los Angeles Sparks,89,crypto.com Arena,0,False
+220603011,2002-06-04,Washington Mystics at Phoenix Mercury,Washington Mystics,65,Phoenix Mercury,71,Mortgage Matchup Center,0,False
+220604007,2002-06-04,Orlando Miracle at Miami Sol,Orlando Miracle,71,Miami Sol,69,AmericanAirlines Arena,0,False
+220604014,2002-06-05,Minnesota Lynx at Seattle Storm,Minnesota Lynx,68,Seattle Storm,78,KeyArena,0,False
+220604015,2002-06-05,Washington Mystics at Utah Starzz,Washington Mystics,97,Utah Starzz,89,,0,False
+220605009,2002-06-05,Detroit Shock at New York Liberty,Detroit Shock,59,New York Liberty,60,Madison Square Garden,0,False
+220605005,2002-06-06,Houston Comets at Indiana Fever,Houston Comets,56,Indiana Fever,45,,0,False
+220606002,2002-06-06,Detroit Shock at Cleveland Rockers,Detroit Shock,55,Cleveland Rockers,72,Quicken Loans Arena,0,False
+220606012,2002-06-07,Sacramento Monarchs at Portland Fire,Sacramento Monarchs,73,Portland Fire,86,Moda Center,0,False
+220606014,2002-06-07,Charlotte Sting at Seattle Storm,Charlotte Sting,59,Seattle Storm,65,KeyArena,0,False
+220607016,2002-06-07,Indiana Fever at Washington Mystics,Indiana Fever,68,Washington Mystics,89,Capital One Arena,0,False
+220608010,2002-06-08,Cleveland Rockers at Orlando Miracle,Cleveland Rockers,99,Orlando Miracle,103,,0,True
+220608005,2002-06-09,New York Liberty at Indiana Fever,New York Liberty,62,Indiana Fever,71,,0,False
+220608008,2002-06-09,Los Angeles Sparks at Minnesota Lynx,Los Angeles Sparks,76,Minnesota Lynx,72,Target Center,0,False
+220608015,2002-06-09,Charlotte Sting at Utah Starzz,Charlotte Sting,64,Utah Starzz,69,,0,False
+220609003,2002-06-09,New York Liberty at Detroit Shock,New York Liberty,70,Detroit Shock,63,The Palace of Auburn Hills,0,False
+220609004,2002-06-09,Sacramento Monarchs at Houston Comets,Sacramento Monarchs,62,Houston Comets,75,,0,False
+220609016,2002-06-09,Miami Sol at Washington Mystics,Miami Sol,67,Washington Mystics,76,Capital One Arena,0,False
+220609011,2002-06-10,Charlotte Sting at Phoenix Mercury,Charlotte Sting,77,Phoenix Mercury,80,Mortgage Matchup Center,0,False
+220609014,2002-06-10,Utah Starzz at Seattle Storm,Utah Starzz,71,Seattle Storm,68,KeyArena,0,False
+220611007,2002-06-11,Cleveland Rockers at Miami Sol,Cleveland Rockers,65,Miami Sol,74,AmericanAirlines Arena,0,False
+220611010,2002-06-11,Indiana Fever at Orlando Miracle,Indiana Fever,75,Orlando Miracle,69,,0,False
+220611015,2002-06-11,New York Liberty at Utah Starzz,New York Liberty,71,Utah Starzz,68,,0,False
+220611004,2002-06-12,Charlotte Sting at Houston Comets,Charlotte Sting,66,Houston Comets,78,,0,False
+220611006,2002-06-12,Detroit Shock at Los Angeles Sparks,Detroit Shock,80,Los Angeles Sparks,90,crypto.com Arena,0,False
+220611008,2002-06-12,Sacramento Monarchs at Minnesota Lynx,Sacramento Monarchs,63,Minnesota Lynx,72,Target Center,0,False
+220611014,2002-06-12,Portland Fire at Seattle Storm,Portland Fire,70,Seattle Storm,63,KeyArena,0,False
+220613001,2002-06-13,Indiana Fever at Charlotte Sting,Indiana Fever,64,Charlotte Sting,75,,0,False
+220613016,2002-06-13,Houston Comets at Washington Mystics,Houston Comets,64,Washington Mystics,70,Capital One Arena,0,False
+220613008,2002-06-14,Portland Fire at Minnesota Lynx,Portland Fire,46,Minnesota Lynx,60,Target Center,0,False
+220613011,2002-06-14,Detroit Shock at Phoenix Mercury,Detroit Shock,67,Phoenix Mercury,70,Mortgage Matchup Center,0,False
+220613013,2002-06-14,New York Liberty at Sacramento Monarchs,New York Liberty,77,Sacramento Monarchs,78,,0,False
+220614002,2002-06-14,Washington Mystics at Cleveland Rockers,Washington Mystics,69,Cleveland Rockers,63,Quicken Loans Arena,0,False
+220614011,2002-06-15,Seattle Storm at Phoenix Mercury,Seattle Storm,90,Phoenix Mercury,82,Mortgage Matchup Center,0,False
+220615010,2002-06-15,Miami Sol at Orlando Miracle,Miami Sol,69,Orlando Miracle,65,,0,False
+220615013,2002-06-15,Los Angeles Sparks at Sacramento Monarchs,Los Angeles Sparks,72,Sacramento Monarchs,66,,0,False
+220615004,2002-06-16,Minnesota Lynx at Houston Comets,Minnesota Lynx,50,Houston Comets,51,,0,False
+220615005,2002-06-16,Cleveland Rockers at Indiana Fever,Cleveland Rockers,79,Indiana Fever,68,,0,False
+220615012,2002-06-16,Detroit Shock at Portland Fire,Detroit Shock,60,Portland Fire,67,Moda Center,0,False
+220615015,2002-06-16,Seattle Storm at Utah Starzz,Seattle Storm,54,Utah Starzz,61,,0,False
+220616009,2002-06-16,Charlotte Sting at New York Liberty,Charlotte Sting,53,New York Liberty,54,Madison Square Garden,0,False
+220618007,2002-06-18,Houston Comets at Miami Sol,Houston Comets,53,Miami Sol,46,AmericanAirlines Arena,0,False
+220618009,2002-06-18,Orlando Miracle at New York Liberty,Orlando Miracle,71,New York Liberty,62,Madison Square Garden,0,False
+220618016,2002-06-18,Detroit Shock at Washington Mystics,Detroit Shock,67,Washington Mystics,75,Capital One Arena,0,False
+220618011,2002-06-19,Sacramento Monarchs at Phoenix Mercury,Sacramento Monarchs,63,Phoenix Mercury,78,Mortgage Matchup Center,0,False
+220618012,2002-06-19,Minnesota Lynx at Portland Fire,Minnesota Lynx,51,Portland Fire,59,Moda Center,0,False
+220618014,2002-06-19,Los Angeles Sparks at Seattle Storm,Los Angeles Sparks,80,Seattle Storm,68,KeyArena,0,False
+220618015,2002-06-19,Indiana Fever at Utah Starzz,Indiana Fever,71,Utah Starzz,79,,0,False
+220619001,2002-06-19,Washington Mystics at Charlotte Sting,Washington Mystics,64,Charlotte Sting,78,,0,False
+220619002,2002-06-19,Orlando Miracle at Cleveland Rockers,Orlando Miracle,66,Cleveland Rockers,62,Quicken Loans Arena,0,False
+220620012,2002-06-21,Indiana Fever at Portland Fire,Indiana Fever,81,Portland Fire,72,Moda Center,0,False
+220620013,2002-06-21,Seattle Storm at Sacramento Monarchs,Seattle Storm,64,Sacramento Monarchs,72,,0,False
+220621003,2002-06-21,Orlando Miracle at Detroit Shock,Orlando Miracle,80,Detroit Shock,59,The Palace of Auburn Hills,0,False
+220621007,2002-06-21,Washington Mystics at Miami Sol,Washington Mystics,65,Miami Sol,60,AmericanAirlines Arena,0,False
+220621002,2002-06-22,New York Liberty at Cleveland Rockers,New York Liberty,69,Cleveland Rockers,80,Quicken Loans Arena,0,False
+220621004,2002-06-22,Phoenix Mercury at Houston Comets,Phoenix Mercury,59,Houston Comets,61,,0,False
+220621006,2002-06-22,Minnesota Lynx at Los Angeles Sparks,Minnesota Lynx,64,Los Angeles Sparks,73,crypto.com Arena,0,False
+220621014,2002-06-22,Indiana Fever at Seattle Storm,Indiana Fever,51,Seattle Storm,63,KeyArena,0,False
+220622001,2002-06-22,Miami Sol at Charlotte Sting,Miami Sol,63,Charlotte Sting,76,,0,False
+220622013,2002-06-22,Utah Starzz at Sacramento Monarchs,Utah Starzz,77,Sacramento Monarchs,61,,0,False
+220623010,2002-06-23,New York Liberty at Orlando Miracle,New York Liberty,65,Orlando Miracle,77,,0,False
+220623012,2002-06-23,Houston Comets at Portland Fire,Houston Comets,71,Portland Fire,58,Moda Center,0,False
+220623016,2002-06-23,Cleveland Rockers at Washington Mystics,Cleveland Rockers,45,Washington Mystics,63,Capital One Arena,0,False
+220623011,2002-06-24,Minnesota Lynx at Phoenix Mercury,Minnesota Lynx,61,Phoenix Mercury,70,Mortgage Matchup Center,0,False
+220623014,2002-06-24,Sacramento Monarchs at Seattle Storm,Sacramento Monarchs,60,Seattle Storm,86,KeyArena,0,False
+220625002,2002-06-25,Miami Sol at Cleveland Rockers,Miami Sol,50,Cleveland Rockers,71,Quicken Loans Arena,0,False
+220625009,2002-06-25,Indiana Fever at New York Liberty,Indiana Fever,55,New York Liberty,74,Madison Square Garden,0,False
+220625006,2002-06-26,Phoenix Mercury at Los Angeles Sparks,Phoenix Mercury,66,Los Angeles Sparks,89,crypto.com Arena,0,False
+220625008,2002-06-26,Houston Comets at Minnesota Lynx,Houston Comets,73,Minnesota Lynx,55,Target Center,0,False
+220625013,2002-06-26,Washington Mystics at Sacramento Monarchs,Washington Mystics,87,Sacramento Monarchs,86,,0,False
+220625015,2002-06-26,Portland Fire at Utah Starzz,Portland Fire,83,Utah Starzz,86,,0,False
+220626003,2002-06-26,Charlotte Sting at Detroit Shock,Charlotte Sting,80,Detroit Shock,73,The Palace of Auburn Hills,0,False
+220626011,2002-06-27,Seattle Storm at Phoenix Mercury,Seattle Storm,53,Phoenix Mercury,62,Mortgage Matchup Center,0,False
+220626012,2002-06-27,Orlando Miracle at Portland Fire,Orlando Miracle,57,Portland Fire,64,Moda Center,0,False
+220627002,2002-06-28,Sacramento Monarchs at Cleveland Rockers,Sacramento Monarchs,50,Cleveland Rockers,73,Quicken Loans Arena,0,False
+220627006,2002-06-28,Washington Mystics at Los Angeles Sparks,Washington Mystics,69,Los Angeles Sparks,73,crypto.com Arena,0,False
+220627014,2002-06-28,Orlando Miracle at Seattle Storm,Orlando Miracle,71,Seattle Storm,73,KeyArena,0,False
+220628003,2002-06-28,Miami Sol at Detroit Shock,Miami Sol,78,Detroit Shock,74,The Palace of Auburn Hills,0,False
+220628009,2002-06-28,Cleveland Rockers at New York Liberty,Cleveland Rockers,67,New York Liberty,58,Madison Square Garden,0,False
+220628004,2002-06-29,Utah Starzz at Houston Comets,Utah Starzz,57,Houston Comets,73,,0,False
+220628005,2002-06-29,Sacramento Monarchs at Indiana Fever,Sacramento Monarchs,60,Indiana Fever,67,,0,False
+220628011,2002-06-29,Los Angeles Sparks at Phoenix Mercury,Los Angeles Sparks,84,Phoenix Mercury,72,Mortgage Matchup Center,0,False
+220628012,2002-06-29,Washington Mystics at Portland Fire,Washington Mystics,66,Portland Fire,72,Moda Center,0,False
+220629008,2002-06-30,Orlando Miracle at Minnesota Lynx,Orlando Miracle,59,Minnesota Lynx,67,Target Center,0,False
+220630002,2002-06-30,Utah Starzz at Cleveland Rockers,Utah Starzz,79,Cleveland Rockers,62,Quicken Loans Arena,0,False
+220630003,2002-06-30,Sacramento Monarchs at Detroit Shock,Sacramento Monarchs,60,Detroit Shock,71,The Palace of Auburn Hills,0,False
+220630006,2002-06-30,Houston Comets at Los Angeles Sparks,Houston Comets,60,Los Angeles Sparks,58,crypto.com Arena,0,False
+220630007,2002-06-30,Indiana Fever at Miami Sol,Indiana Fever,59,Miami Sol,65,AmericanAirlines Arena,0,False
+220630009,2002-06-30,Portland Fire at New York Liberty,Portland Fire,54,New York Liberty,44,Madison Square Garden,0,False
+220630016,2002-06-30,Charlotte Sting at Washington Mystics,Charlotte Sting,55,Washington Mystics,56,Capital One Arena,0,False
+220701001,2002-07-01,Phoenix Mercury at Charlotte Sting,Phoenix Mercury,68,Charlotte Sting,90,,0,False
+220701008,2002-07-02,Detroit Shock at Minnesota Lynx,Detroit Shock,80,Minnesota Lynx,85,Target Center,0,False
+220702002,2002-07-02,Portland Fire at Cleveland Rockers,Portland Fire,68,Cleveland Rockers,64,Quicken Loans Arena,0,False
+220702009,2002-07-02,Seattle Storm at New York Liberty,Seattle Storm,63,New York Liberty,74,Madison Square Garden,0,False
+220703001,2002-07-03,Portland Fire at Charlotte Sting,Portland Fire,76,Charlotte Sting,73,,0,False
+220703007,2002-07-03,Phoenix Mercury at Miami Sol,Phoenix Mercury,61,Miami Sol,86,AmericanAirlines Arena,0,False
+220703010,2002-07-03,Indiana Fever at Orlando Miracle,Indiana Fever,71,Orlando Miracle,79,,0,False
+220703008,2002-07-04,Washington Mystics at Minnesota Lynx,Washington Mystics,64,Minnesota Lynx,63,Target Center,0,False
+220703015,2002-07-04,Houston Comets at Utah Starzz,Houston Comets,78,Utah Starzz,67,,0,False
+220705002,2002-07-05,Seattle Storm at Cleveland Rockers,Seattle Storm,73,Cleveland Rockers,65,Quicken Loans Arena,0,False
+220705007,2002-07-05,Charlotte Sting at Miami Sol,Charlotte Sting,72,Miami Sol,68,AmericanAirlines Arena,0,False
+220705006,2002-07-06,Sacramento Monarchs at Los Angeles Sparks,Sacramento Monarchs,65,Los Angeles Sparks,87,crypto.com Arena,0,False
+220705015,2002-07-06,Minnesota Lynx at Utah Starzz,Minnesota Lynx,56,Utah Starzz,87,,0,False
+220706001,2002-07-06,Cleveland Rockers at Charlotte Sting,Cleveland Rockers,67,Charlotte Sting,78,,0,False
+220706010,2002-07-06,Phoenix Mercury at Orlando Miracle,Phoenix Mercury,70,Orlando Miracle,72,,0,False
+220706004,2002-07-07,Detroit Shock at Houston Comets,Detroit Shock,40,Houston Comets,61,,0,False
+220706005,2002-07-07,Washington Mystics at Indiana Fever,Washington Mystics,45,Indiana Fever,50,,0,False
+220707007,2002-07-07,Seattle Storm at Miami Sol,Seattle Storm,61,Miami Sol,65,AmericanAirlines Arena,0,False
+220707006,2002-07-08,Utah Starzz at Los Angeles Sparks,Utah Starzz,75,Los Angeles Sparks,102,crypto.com Arena,0,False
+220707012,2002-07-08,Sacramento Monarchs at Portland Fire,Sacramento Monarchs,59,Portland Fire,74,Moda Center,0,False
+220708009,2002-07-08,Phoenix Mercury at New York Liberty,Phoenix Mercury,71,New York Liberty,77,Madison Square Garden,0,False
+220708010,2002-07-08,Washington Mystics at Orlando Miracle,Washington Mystics,63,Orlando Miracle,51,,0,False
+220708005,2002-07-09,Cleveland Rockers at Indiana Fever,Cleveland Rockers,59,Indiana Fever,68,,0,False
+220708015,2002-07-09,Detroit Shock at Utah Starzz,Detroit Shock,76,Utah Starzz,94,,0,False
+220709001,2002-07-09,Miami Sol at Charlotte Sting,Miami Sol,66,Charlotte Sting,55,,0,False
+220709016,2002-07-09,Phoenix Mercury at Washington Mystics,Phoenix Mercury,54,Washington Mystics,68,Capital One Arena,0,False
+220709004,2002-07-10,Seattle Storm at Houston Comets,Seattle Storm,59,Houston Comets,67,,0,False
+220710003,2002-07-10,New York Liberty at Detroit Shock,New York Liberty,63,Detroit Shock,66,The Palace of Auburn Hills,0,False
+220710005,2002-07-10,Utah Starzz at Indiana Fever,Utah Starzz,82,Indiana Fever,69,,0,False
+220710008,2002-07-10,Portland Fire at Minnesota Lynx,Portland Fire,75,Minnesota Lynx,72,Target Center,0,False
+220711013,2002-07-11,Cleveland Rockers at Sacramento Monarchs,Cleveland Rockers,69,Sacramento Monarchs,71,,0,False
+220711011,2002-07-12,Houston Comets at Phoenix Mercury,Houston Comets,52,Phoenix Mercury,58,Mortgage Matchup Center,0,False
+220711014,2002-07-12,Los Angeles Sparks at Seattle Storm,Los Angeles Sparks,60,Seattle Storm,79,KeyArena,0,False
+220712003,2002-07-12,Minnesota Lynx at Detroit Shock,Minnesota Lynx,69,Detroit Shock,72,The Palace of Auburn Hills,0,False
+220712010,2002-07-12,Charlotte Sting at Orlando Miracle,Charlotte Sting,72,Orlando Miracle,67,,0,False
+220712005,2002-07-13,Miami Sol at Indiana Fever,Miami Sol,68,Indiana Fever,62,,0,False
+220712012,2002-07-13,Los Angeles Sparks at Portland Fire,Los Angeles Sparks,82,Portland Fire,76,Moda Center,0,False
+220712013,2002-07-13,Houston Comets at Sacramento Monarchs,Houston Comets,74,Sacramento Monarchs,60,,0,False
+220712014,2002-07-13,Cleveland Rockers at Seattle Storm,Cleveland Rockers,62,Seattle Storm,58,KeyArena,0,False
+220713001,2002-07-13,Minnesota Lynx at Charlotte Sting,Minnesota Lynx,60,Charlotte Sting,63,,0,False
+220713007,2002-07-13,Orlando Miracle at Miami Sol,Orlando Miracle,56,Miami Sol,70,AmericanAirlines Arena,0,False
+220713015,2002-07-13,Phoenix Mercury at Utah Starzz,Phoenix Mercury,66,Utah Starzz,75,,0,False
+220713016,2002-07-13,New York Liberty at Washington Mystics,New York Liberty,67,Washington Mystics,53,Capital One Arena,0,False
+220715098,2002-07-15,Western Conf West at Eastern Conf East,WEST,81,EAST,76,,0,False
+220717001,2002-07-17,Orlando Miracle at Charlotte Sting,Orlando Miracle,62,Charlotte Sting,89,,0,False
+220717007,2002-07-17,Sacramento Monarchs at Miami Sol,Sacramento Monarchs,78,Miami Sol,62,AmericanAirlines Arena,0,False
+220717012,2002-07-17,Phoenix Mercury at Portland Fire,Phoenix Mercury,61,Portland Fire,73,Moda Center,0,False
+220717005,2002-07-18,Los Angeles Sparks at Indiana Fever,Los Angeles Sparks,73,Indiana Fever,58,,0,False
+220717008,2002-07-18,Cleveland Rockers at Minnesota Lynx,Cleveland Rockers,58,Minnesota Lynx,48,Target Center,0,False
+220717015,2002-07-18,Houston Comets at Utah Starzz,Houston Comets,67,Utah Starzz,75,,0,False
+220718016,2002-07-18,Detroit Shock at Washington Mystics,Detroit Shock,59,Washington Mystics,63,Capital One Arena,0,False
+220718009,2002-07-19,Los Angeles Sparks at New York Liberty,Los Angeles Sparks,59,New York Liberty,72,Madison Square Garden,0,False
+220719001,2002-07-19,Sacramento Monarchs at Charlotte Sting,Sacramento Monarchs,51,Charlotte Sting,70,,0,False
+220719010,2002-07-19,Utah Starzz at Orlando Miracle,Utah Starzz,73,Orlando Miracle,84,,0,False
+220719005,2002-07-20,New York Liberty at Indiana Fever,New York Liberty,70,Indiana Fever,62,,0,False
+220719008,2002-07-20,Miami Sol at Minnesota Lynx,Miami Sol,61,Minnesota Lynx,58,Target Center,0,False
+220719012,2002-07-20,Houston Comets at Portland Fire,Houston Comets,60,Portland Fire,70,Moda Center,0,False
+220719014,2002-07-20,Phoenix Mercury at Seattle Storm,Phoenix Mercury,48,Seattle Storm,89,KeyArena,0,False
+220720002,2002-07-20,Los Angeles Sparks at Cleveland Rockers,Los Angeles Sparks,63,Cleveland Rockers,50,Quicken Loans Arena,0,False
+220720003,2002-07-20,Miami Sol at Detroit Shock,Miami Sol,48,Detroit Shock,69,The Palace of Auburn Hills,0,False
+220720016,2002-07-20,Utah Starzz at Washington Mystics,Utah Starzz,83,Washington Mystics,73,Capital One Arena,0,False
+220720014,2002-07-21,Houston Comets at Seattle Storm,Houston Comets,56,Seattle Storm,54,KeyArena,0,False
+220721011,2002-07-22,Portland Fire at Phoenix Mercury,Portland Fire,87,Phoenix Mercury,75,Mortgage Matchup Center,0,False
+220721013,2002-07-22,Orlando Miracle at Sacramento Monarchs,Orlando Miracle,60,Sacramento Monarchs,62,,0,False
+220722009,2002-07-22,Cleveland Rockers at New York Liberty,Cleveland Rockers,52,New York Liberty,73,Madison Square Garden,0,False
+220722005,2002-07-23,Charlotte Sting at Indiana Fever,Charlotte Sting,72,Indiana Fever,73,,0,False
+220722006,2002-07-23,Orlando Miracle at Los Angeles Sparks,Orlando Miracle,84,Los Angeles Sparks,92,crypto.com Arena,0,False
+220723003,2002-07-23,Utah Starzz at Detroit Shock,Utah Starzz,86,Detroit Shock,75,The Palace of Auburn Hills,0,False
+220723007,2002-07-23,New York Liberty at Miami Sol,New York Liberty,46,Miami Sol,54,AmericanAirlines Arena,0,False
+220723004,2002-07-24,Seattle Storm at Houston Comets,Seattle Storm,54,Houston Comets,66,,0,False
+220724002,2002-07-24,Charlotte Sting at Cleveland Rockers,Charlotte Sting,73,Cleveland Rockers,66,Quicken Loans Arena,0,False
+220724006,2002-07-24,Portland Fire at Los Angeles Sparks,Portland Fire,69,Los Angeles Sparks,73,crypto.com Arena,0,False
+220724008,2002-07-25,Utah Starzz at Minnesota Lynx,Utah Starzz,62,Minnesota Lynx,70,Target Center,0,False
+220725001,2002-07-25,Cleveland Rockers at Charlotte Sting,Cleveland Rockers,83,Charlotte Sting,73,,0,False
+220725003,2002-07-25,Washington Mystics at Detroit Shock,Washington Mystics,58,Detroit Shock,64,The Palace of Auburn Hills,0,False
+220725010,2002-07-25,Seattle Storm at Orlando Miracle,Seattle Storm,79,Orlando Miracle,76,,0,False
+220725004,2002-07-26,Miami Sol at Houston Comets,Miami Sol,60,Houston Comets,69,,0,False
+220725013,2002-07-26,Portland Fire at Sacramento Monarchs,Portland Fire,80,Sacramento Monarchs,81,,0,False
+220726005,2002-07-26,Minnesota Lynx at Indiana Fever,Minnesota Lynx,63,Indiana Fever,73,,0,False
+220726015,2002-07-27,Phoenix Mercury at Utah Starzz,Phoenix Mercury,61,Utah Starzz,74,,0,False
+220727001,2002-07-27,Detroit Shock at Charlotte Sting,Detroit Shock,74,Charlotte Sting,66,,0,False
+220727016,2002-07-27,Seattle Storm at Washington Mystics,Seattle Storm,80,Washington Mystics,71,Capital One Arena,0,False
+220727011,2002-07-28,Sacramento Monarchs at Phoenix Mercury,Sacramento Monarchs,79,Phoenix Mercury,64,Mortgage Matchup Center,0,False
+220727012,2002-07-28,Miami Sol at Portland Fire,Miami Sol,61,Portland Fire,71,Moda Center,0,False
+220728002,2002-07-28,Orlando Miracle at Cleveland Rockers,Orlando Miracle,76,Cleveland Rockers,70,Quicken Loans Arena,0,False
+220728003,2002-07-28,Seattle Storm at Detroit Shock,Seattle Storm,72,Detroit Shock,59,The Palace of Auburn Hills,0,False
+220728006,2002-07-28,Indiana Fever at Los Angeles Sparks,Indiana Fever,62,Los Angeles Sparks,80,crypto.com Arena,0,False
+220728009,2002-07-28,Houston Comets at New York Liberty,Houston Comets,56,New York Liberty,62,Madison Square Garden,0,False
+220728013,2002-07-29,Minnesota Lynx at Sacramento Monarchs,Minnesota Lynx,56,Sacramento Monarchs,66,,0,False
+220729011,2002-07-30,Minnesota Lynx at Phoenix Mercury,Minnesota Lynx,45,Phoenix Mercury,57,Mortgage Matchup Center,0,False
+220730016,2002-07-30,Orlando Miracle at Washington Mystics,Orlando Miracle,70,Washington Mystics,55,Capital One Arena,0,False
+220730004,2002-07-31,Portland Fire at Houston Comets,Portland Fire,59,Houston Comets,89,,0,False
+220730006,2002-07-31,Miami Sol at Los Angeles Sparks,Miami Sol,82,Los Angeles Sparks,73,crypto.com Arena,0,False
+220730013,2002-07-31,Indiana Fever at Sacramento Monarchs,Indiana Fever,65,Sacramento Monarchs,74,,0,False
+220731014,2002-07-31,Minnesota Lynx at Seattle Storm,Minnesota Lynx,63,Seattle Storm,75,KeyArena,0,False
+220731011,2002-08-01,Indiana Fever at Phoenix Mercury,Indiana Fever,58,Phoenix Mercury,56,Mortgage Matchup Center,0,False
+220731015,2002-08-01,Miami Sol at Utah Starzz,Miami Sol,76,Utah Starzz,81,,0,False
+220801003,2002-08-01,Cleveland Rockers at Detroit Shock,Cleveland Rockers,68,Detroit Shock,66,The Palace of Auburn Hills,0,False
+220801010,2002-08-01,Charlotte Sting at Orlando Miracle,Charlotte Sting,63,Orlando Miracle,65,,0,False
+220801006,2002-08-02,Seattle Storm at Los Angeles Sparks,Seattle Storm,81,Los Angeles Sparks,76,crypto.com Arena,0,False
+220801013,2002-08-02,Utah Starzz at Sacramento Monarchs,Utah Starzz,71,Sacramento Monarchs,80,,0,False
+220802009,2002-08-02,Miami Sol at New York Liberty,Miami Sol,54,New York Liberty,66,Madison Square Garden,0,False
+220802016,2002-08-02,Portland Fire at Washington Mystics,Portland Fire,67,Washington Mystics,65,Capital One Arena,0,False
+220802008,2002-08-03,Phoenix Mercury at Minnesota Lynx,Phoenix Mercury,51,Minnesota Lynx,75,Target Center,0,False
+220803002,2002-08-03,Detroit Shock at Cleveland Rockers,Detroit Shock,68,Cleveland Rockers,57,Quicken Loans Arena,0,False
+220803013,2002-08-03,Los Angeles Sparks at Sacramento Monarchs,Los Angeles Sparks,81,Sacramento Monarchs,71,,0,False
+220803004,2002-08-04,Orlando Miracle at Houston Comets,Orlando Miracle,62,Houston Comets,69,,0,False
+220803005,2002-08-04,Charlotte Sting at Indiana Fever,Charlotte Sting,48,Indiana Fever,69,,0,False
+220804001,2002-08-04,New York Liberty at Charlotte Sting,New York Liberty,71,Charlotte Sting,58,,0,False
+220804003,2002-08-04,Phoenix Mercury at Detroit Shock,Phoenix Mercury,75,Detroit Shock,91,The Palace of Auburn Hills,0,False
+220804007,2002-08-04,Washington Mystics at Miami Sol,Washington Mystics,50,Miami Sol,55,AmericanAirlines Arena,0,False
+220804008,2002-08-04,Seattle Storm at Minnesota Lynx,Seattle Storm,60,Minnesota Lynx,73,Target Center,0,False
+220804010,2002-08-04,Portland Fire at Orlando Miracle,Portland Fire,61,Orlando Miracle,63,,0,False
+220804006,2002-08-05,Utah Starzz at Los Angeles Sparks,Utah Starzz,86,Los Angeles Sparks,90,crypto.com Arena,0,False
+220806003,2002-08-06,Charlotte Sting at Detroit Shock,Charlotte Sting,76,Detroit Shock,65,The Palace of Auburn Hills,0,False
+220806009,2002-08-06,Minnesota Lynx at New York Liberty,Minnesota Lynx,52,New York Liberty,49,Madison Square Garden,0,False
+220806016,2002-08-06,Indiana Fever at Washington Mystics,Indiana Fever,64,Washington Mystics,55,Capital One Arena,0,False
+220806004,2002-08-07,Cleveland Rockers at Houston Comets,Cleveland Rockers,54,Houston Comets,67,,0,False
+220806012,2002-08-07,Utah Starzz at Portland Fire,Utah Starzz,82,Portland Fire,69,Moda Center,0,False
+220806013,2002-08-07,Phoenix Mercury at Sacramento Monarchs,Phoenix Mercury,70,Sacramento Monarchs,73,,0,False
+220807005,2002-08-08,Orlando Miracle at Indiana Fever,Orlando Miracle,63,Indiana Fever,70,,0,False
+220807011,2002-08-08,Cleveland Rockers at Phoenix Mercury,Cleveland Rockers,57,Phoenix Mercury,59,Mortgage Matchup Center,0,False
+220808009,2002-08-08,Washington Mystics at New York Liberty,Washington Mystics,65,New York Liberty,54,Madison Square Garden,0,False
+220808010,2002-08-08,Sacramento Monarchs at Orlando Miracle,Sacramento Monarchs,82,Orlando Miracle,72,,0,False
+220808006,2002-08-09,Houston Comets at Los Angeles Sparks,Houston Comets,67,Los Angeles Sparks,64,crypto.com Arena,0,False
+220809003,2002-08-09,Indiana Fever at Detroit Shock,Indiana Fever,54,Detroit Shock,55,The Palace of Auburn Hills,0,False
+220809016,2002-08-09,New York Liberty at Washington Mystics,New York Liberty,74,Washington Mystics,66,Capital One Arena,0,False
+220809007,2002-08-10,Cleveland Rockers at Miami Sol,Cleveland Rockers,59,Miami Sol,65,AmericanAirlines Arena,0,False
+220809008,2002-08-10,Charlotte Sting at Minnesota Lynx,Charlotte Sting,68,Minnesota Lynx,62,Target Center,0,False
+220809014,2002-08-10,Portland Fire at Seattle Storm,Portland Fire,74,Seattle Storm,83,KeyArena,0,False
+220809015,2002-08-10,Los Angeles Sparks at Utah Starzz,Los Angeles Sparks,85,Utah Starzz,77,,0,False
+220810004,2002-08-10,Sacramento Monarchs at Houston Comets,Sacramento Monarchs,61,Houston Comets,59,,0,False
+220811002,2002-08-11,Washington Mystics at Cleveland Rockers,Washington Mystics,60,Cleveland Rockers,54,Quicken Loans Arena,0,False
+220811008,2002-08-11,Los Angeles Sparks at Minnesota Lynx,Los Angeles Sparks,69,Minnesota Lynx,58,Target Center,0,False
+220811009,2002-08-11,Charlotte Sting at New York Liberty,Charlotte Sting,71,New York Liberty,58,Madison Square Garden,0,False
+220811010,2002-08-11,Detroit Shock at Orlando Miracle,Detroit Shock,58,Orlando Miracle,71,,0,False
+220811005,2002-08-12,Miami Sol at Indiana Fever,Miami Sol,63,Indiana Fever,77,,0,False
+220811012,2002-08-12,Phoenix Mercury at Portland Fire,Phoenix Mercury,73,Portland Fire,70,Moda Center,0,False
+220811014,2002-08-12,Utah Starzz at Seattle Storm,Utah Starzz,57,Seattle Storm,74,KeyArena,0,False
+220812015,2002-08-13,Sacramento Monarchs at Utah Starzz,Sacramento Monarchs,79,Utah Starzz,81,,0,False
+220813001,2002-08-13,Washington Mystics at Charlotte Sting,Washington Mystics,57,Charlotte Sting,67,,0,False
+220813002,2002-08-13,Indiana Fever at Cleveland Rockers,Indiana Fever,60,Cleveland Rockers,56,Quicken Loans Arena,0,False
+220813007,2002-08-13,Detroit Shock at Miami Sol,Detroit Shock,56,Miami Sol,61,AmericanAirlines Arena,0,False
+220813010,2002-08-13,New York Liberty at Orlando Miracle,New York Liberty,63,Orlando Miracle,70,,0,False
+220813004,2002-08-14,Minnesota Lynx at Houston Comets,Minnesota Lynx,51,Houston Comets,63,,0,False
+220813011,2002-08-14,Los Angeles Sparks at Phoenix Mercury,Los Angeles Sparks,63,Phoenix Mercury,56,Mortgage Matchup Center,0,False
+220813013,2002-08-14,Seattle Storm at Sacramento Monarchs,Seattle Storm,51,Sacramento Monarchs,59,,0,False
