@@ -1,3 +1,4 @@
 WNBA/
 .DS_Store
 __pycache__/
+debug_*.json

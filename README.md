@@ -4,6 +4,7 @@ Python scripts that pull WNBA regular-season data from ESPN's public API and sav
 
 - **Part 1: Game box scores.** One script per season, saving game, player and team box scores.
 - **Part 2: Player season stats.** One script that saves every player's season stats for each season.
+- **Part 3: Player career stats.** One script that saves every player's career stats.
 
 ## Repository layout
 
@@ -14,6 +15,7 @@ Code/
     ...
     wnba_boxscores_2026.py
     wnba_player_season_stats_api.py # Part 2
+    wnba_player_career_stats_api.py # Part 3
 wnba_2002_csv/                      # Part 1 output: one folder per season
     games.csv
     player_stats.csv
@@ -28,6 +30,8 @@ player_season_stats_api/            # Part 2 output
     ...
     player_season_stats_2026.csv
     player_season_stats_all.csv
+player_career_stats/                # Part 3 output
+    player_career_stats.csv
 README.md
 ```
 
@@ -128,11 +132,56 @@ python Code/wnba_player_season_stats_api.py --start 2024 --end 2024 --debug
 
 ---
 
+## Part 3: Player career stats
+
+`Code/wnba_player_career_stats_api.py` pulls career stats for every player from ESPN's athlete statistics API. It takes the list of player IDs from the Part 2 output, so **run Part 2 first**.
+
+### What it produces
+
+`player_career_stats/player_career_stats.csv` has one row per player:
+
+| Columns | Contents |
+|---------|----------|
+| `PlayerID`, `Player`, `Position` | Player identity, taken from the Part 2 file |
+| `FirstSeason`, `LastSeason`, `SeasonsPlayed` | Seasons the player appears in, taken from the Part 2 file |
+| Stat columns | Career averages and career totals as returned by ESPN. Where the same stat name appears in more than one category, the column is prefixed with the category (for example `averages.gamesPlayed`) |
+
+### Usage
+
+```bash
+python Code/wnba_player_career_stats_api.py
+```
+
+Try a few players first, or pull specific ones:
+
+```bash
+python Code/wnba_player_career_stats_api.py --limit 3 --debug
+python Code/wnba_player_career_stats_api.py --ids 4433403,2998928
+```
+
+| Flag | Default | Description |
+|------|---------|-------------|
+| `--season-file` | `player_season_stats_api/player_season_stats_all.csv` | Part 2 combined file, used for player IDs and seasons played |
+| `--ids` | none | Comma-separated ESPN player IDs (overrides `--season-file`) |
+| `--out-dir` | `player_career_stats` | Output folder |
+| `--workers` | `6` | Number of parallel requests |
+| `--limit` | none | Only fetch the first N players (for testing) |
+| `--debug` | off | Saves ESPN's raw responses for the first 3 players to `debug_<id>.json` |
+
+### How it works
+
+1. Reads the player IDs and seasons played from the Part 2 combined file.
+2. Requests ESPN's `athletes/<id>/stats` endpoint for each player and takes the career line from each stat category.
+3. Writes one CSV. Players ESPN has no career data for are listed at the end of the run and left out of the file.
+
+---
+
 ## Notes
 
 - The 2020 season was shortened and played in a single location because of the pandemic, so it has far fewer games than other seasons.
 - ESPN's coverage of older seasons is less complete. If ESPN has no player or team box scores for a season, the Part 1 script prints a warning and skips that CSV, and some stat columns may be empty for early years. Part 2 may likewise return fewer columns or players for early seasons.
-- `debug_<year>.json` files are only for troubleshooting and don't need to be committed.
+- `debug_*.json` files are only for troubleshooting and don't need to be committed.
+- A handful of players, typically from the earliest seasons, may have no career data on ESPN and are skipped in Part 3.
 
 ## Data source
 
@@ -141,5 +190,6 @@ ESPN's unofficial public API:
 - `https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/scoreboard`
 - `https://site.api.espn.com/apis/site/v2/sports/basketball/wnba/summary`
 - `https://site.web.api.espn.com/apis/common/v3/sports/basketball/wnba/statistics/byathlete`
+- `https://site.web.api.espn.com/apis/common/v3/sports/basketball/wnba/athletes/<id>/stats`
 
 This API is undocumented and may change without notice. Please use the data responsibly and respect ESPN's terms of use.
